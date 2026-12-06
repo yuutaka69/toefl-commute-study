@@ -85,7 +85,26 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
 .transcript { margin-top: .9rem; }
 .transcript .segment + .segment { margin-top: .85rem; }
 .segment .speaker { color: var(--muted); font-size: .75rem; font-weight: 700; }
-.segment [lang="en"] { font: 1.12rem/1.65 Georgia, serif; }
+.transcript-line p[lang="en"] { font: 1.12rem/1.65 Georgia, serif; }
+.transcript-line + .transcript-line { margin-top: .65rem; }
+.transcript-gloss {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .75rem;
+  margin: .16rem 0 0;
+  padding-inline-start: .52rem;
+  border-inline-start: 2px solid var(--border);
+  color: var(--muted);
+  font-size: .82rem;
+}
+.transcript-gloss div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.transcript-gloss dt, .transcript-gloss dd { display: inline; }
+.transcript-gloss dt { font-weight: 650; }
+.transcript-gloss dd { margin-inline-start: .3rem; }
+.current-line .transcript-gloss { border-inline-start-color: var(--accent); }
 .segment .translation { color: var(--muted); font-size: .92rem; margin-top: .2rem; }
 .focus { margin-top: .85rem; color: var(--accent); font-size: .84rem; }
 .practice { margin-top: .9rem; }

@@ -31,6 +31,7 @@ const settings = {
   repeat: ["1", "3", "5", "infinite"].includes(stored.repeat) ? stored.repeat : "1",
   auto: stored.auto === true,
   english: stored.english === true,
+  gloss: stored.gloss !== false,
   japanese: stored.japanese === true,
 };
 
@@ -95,16 +96,18 @@ function highlightTranscript(followAfterSeek = false) {
   const cue = audio.ended ? null : transcriptCues.find(entry => time >= entry.start && time < entry.end);
   if (cue !== activeCue) {
     activeCue?.node.classList.remove("spoken");
+    activeCue?.line.classList.remove("current-line");
     activeCue = cue;
     cue?.node.classList.add("spoken");
+    cue?.line.classList.add("current-line");
   } else if (!followAfterSeek) return;
   if (!cue) return;
-  if (audio.paused || !byId("follow-transcript").checked) return;
+  if ((audio.paused && !followAfterSeek) || !byId("follow-transcript").checked) return;
   const panel = byId("transcript");
   const visible = panel.getBoundingClientRect();
-  const sentence = cue.node.getBoundingClientRect();
-  if (sentence.top < visible.top || sentence.bottom > visible.bottom) {
-    panel.scrollTop += sentence.top - visible.top - 12;
+  const line = cue.line.getBoundingClientRect();
+  if (line.top < visible.top || line.bottom > visible.bottom) {
+    panel.scrollTop += line.top - visible.top - 12;
   }
 }
 
@@ -165,11 +168,40 @@ function renderList() {
   byId("next").disabled = index < 0 || index >= shown.length - 1;
 }
 
+function appendEnglishLine(block, text, glosses, timing) {
+  const line = make("div", "", "transcript-line");
+  const english = make("p");
+  english.lang = "en";
+  const sentence = make("span", text, "transcript-sentence");
+  english.append(sentence);
+  line.append(english);
+  if (timing) transcriptCues.push({node: sentence, line, start: timing[3], end: timing[4]});
+
+  const matching = settings.gloss ? glosses.filter(entry => text.includes(entry.en)) : [];
+  if (matching.length) {
+    const notes = make("dl", "", "transcript-gloss");
+    for (const {en, ja} of matching) {
+      const entry = make("div");
+      const term = make("dt", en);
+      term.lang = "en";
+      entry.append(term, make("dd", ja));
+      notes.append(entry);
+    }
+    line.append(notes);
+  }
+  block.append(line);
+}
+
 function renderTranscript() {
   const transcript = byId("transcript");
   transcriptCues = [];
   activeCue = null;
   byId("english-toggle").setAttribute("aria-pressed", String(settings.english));
+  const gloss = byId("gloss-toggle");
+  if (gloss) {
+    gloss.hidden = !settings.english;
+    gloss.setAttribute("aria-pressed", String(settings.gloss));
+  }
   byId("japanese-toggle").setAttribute("aria-pressed", String(settings.japanese));
   byId("follow-control").hidden = !settings.english;
   transcript.hidden = !settings.english && !settings.japanese;
@@ -185,24 +217,19 @@ function renderTranscript() {
       block.append(make("p", segment.speaker, "speaker"));
     }
     if (settings.english) {
-      const english = make("p");
-      english.lang = "en";
-      let position = 0;
-      for (const [index, from, to, start, end] of timing) {
-        if (index !== i) continue;
-        english.append(segment.en.slice(position, from));
-        const node = make("span", segment.en.slice(from, to), "transcript-sentence");
-        english.append(node);
-        transcriptCues.push({node, start, end});
-        position = to;
+      const sentences = timing.filter(cue => cue[0] === i);
+      if (sentences.length) {
+        for (const cue of sentences) {
+          appendEnglishLine(block, segment.en.slice(cue[1], cue[2]), segment.gloss ?? [], cue);
+        }
+      } else {
+        appendEnglishLine(block, segment.en, segment.gloss ?? []);
       }
-      english.append(segment.en.slice(position));
-      block.append(english);
     }
     if (settings.japanese) block.append(make("p", segment.ja, "translation"));
     return block;
   }), make("p", current.focus, "focus"));
-  if (audio.getAttribute("src")?.split("?")[0] === trackPath()) highlightTranscript();
+  if (audio.getAttribute("src")?.split("?")[0] === trackPath()) highlightTranscript(true);
 }
 
 function renderPractice() {
@@ -446,8 +473,8 @@ byId("autoplay").addEventListener("change", event => {
   settings.auto = event.target.checked;
   persist();
 });
-[["english-toggle", "english"], ["japanese-toggle", "japanese"]].forEach(([id, key]) => {
-  byId(id).addEventListener("click", () => {
+[["english-toggle", "english"], ["gloss-toggle", "gloss"], ["japanese-toggle", "japanese"]].forEach(([id, key]) => {
+  byId(id)?.addEventListener("click", () => {
     settings[key] = !settings[key];
     renderTranscript();
     persist();

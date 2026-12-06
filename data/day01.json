@@ -18,21 +18,119 @@
           "voice": "en-US-JennyNeural",
           "en": "Imagine walking down two streets on the same summer afternoon. One is lined with mature trees, while the other has almost no shade. Your phone might give you the same weather report on both streets, yet the second walk feels considerably hotter. Why? A weather report gives you air temperature for a broader area. What you feel also depends on the heat you receive from the sun and from surfaces around you.",
           "ja": "同じ夏の午後に二つの通りを歩くと想像してください。一方には大きく育った街路樹が並び、もう一方にはほとんど日陰がありません。携帯の天気予報はどちらも同じかもしれませんが、後者を歩く方がかなり暑く感じます。なぜでしょう。予報が示すのはより広い地域の気温です。体感には日光や周囲の表面から受ける熱も関係します。",
-          "rate": "-4%"
+          "rate": "-4%",
+          "gloss": [
+            {
+              "en": "Imagine walking down",
+              "ja": "～を歩くところを想像する"
+            },
+            {
+              "en": "is lined with",
+              "ja": "～が沿道に並んでいる"
+            },
+            {
+              "en": "mature trees",
+              "ja": "大きく育った木"
+            },
+            {
+              "en": "the second walk",
+              "ja": "後者を歩くこと"
+            },
+            {
+              "en": "considerably hotter",
+              "ja": "かなり暑く"
+            },
+            {
+              "en": "a broader area",
+              "ja": "より広い地域"
+            },
+            {
+              "en": "depends on",
+              "ja": "～によって変わる"
+            },
+            {
+              "en": "the heat you receive",
+              "ja": "自分が受ける熱"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-US-JennyNeural",
           "en": "Trees change those conditions in two ways. First, their leaves intercept sunlight before it reaches the pavement. A shaded sidewalk therefore absorbs less solar energy than an exposed one. Evapotranspiration, by contrast, cools the surrounding air as water evaporates from soil and is released as vapor through leaves. In other words, some energy that could warm the area is used to turn liquid water into vapor.",
           "ja": "木はこの条件を二つの方法で変えます。まず葉が、舗装面に届く前の日光を遮ります。そのため日陰の歩道は日なたの歩道ほど太陽エネルギーを吸収しません。一方、蒸発散では、土から水が蒸発し、葉からも水蒸気が出ることで、周囲の空気が冷えます。つまり、辺りを暖め得るエネルギーの一部が水を水蒸気に変えるために使われます。",
-          "rate": "-4%"
+          "rate": "-4%",
+          "gloss": [
+            {
+              "en": "in two ways",
+              "ja": "二つの方法で"
+            },
+            {
+              "en": "intercept sunlight",
+              "ja": "日光を遮る"
+            },
+            {
+              "en": "the pavement",
+              "ja": "舗装面"
+            },
+            {
+              "en": "absorbs less solar energy",
+              "ja": "吸収する太陽エネルギーが少ない"
+            },
+            {
+              "en": "an exposed one",
+              "ja": "日なたの歩道"
+            },
+            {
+              "en": "Evapotranspiration",
+              "ja": "蒸発散"
+            },
+            {
+              "en": "by contrast",
+              "ja": "それに対して"
+            },
+            {
+              "en": "is released as vapor",
+              "ja": "水蒸気として放出される"
+            },
+            {
+              "en": "In other words",
+              "ja": "つまり、言い換えると"
+            },
+            {
+              "en": "turn liquid water into vapor",
+              "ja": "液体の水を水蒸気に変える"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-US-JennyNeural",
           "en": "Now, imagine the city wants to know whether a planting program is working. If researchers compare a shady park in the morning with an open parking lot at noon, they cannot tell how much of the difference is due to the trees. They should measure comparable locations at similar times. They should also record air temperature and surface temperature separately, because those measurements tell us different things.",
           "ja": "では、市が植樹事業の効果を確かめたいとします。午前中の日陰の公園と正午の開けた駐車場を比べても、温度差のうちどれほどが木のおかげかは分かりません。条件の似た場所を似た時刻に測るべきです。また、気温と表面温度は意味が異なるため、別々に記録する必要があります。",
-          "rate": "-4%"
+          "rate": "-4%",
+          "gloss": [
+            {
+              "en": "whether a planting program is working",
+              "ja": "植樹事業に効果があるかどうか"
+            },
+            {
+              "en": "is due to the trees",
+              "ja": "木の影響による"
+            },
+            {
+              "en": "comparable locations",
+              "ja": "条件が似ていて比較できる場所"
+            },
+            {
+              "en": "surface temperature",
+              "ja": "表面温度"
+            },
+            {
+              "en": "separately",
+              "ja": "それぞれ別に"
+            }
+          ]
         }
       ],
       "questions": [
@@ -94,21 +192,119 @@
           "voice": "en-AU-NatashaNeural",
           "en": "When rain carries fertilizer from a field into a stream, the water may look perfectly clear. Yet clear water can still contain dissolved nitrate, a form of nitrogen. A constructed wetland can reduce the amount of nitrate that reaches the stream. To see how, we need to distinguish between a physical process and a biological one.",
           "ja": "雨が畑の肥料を小川に運ぶとき、水は完全に澄んで見えることがあります。それでも澄んだ水には、窒素の一形態である硝酸イオンが溶けていることがあります。人工湿地は、小川に届く硝酸イオンの量を減らせる場合があります。その仕組みを知るには、物理的な過程と生物学的な過程を区別する必要があります。",
-          "rate": "+6%"
+          "rate": "+6%",
+          "gloss": [
+            {
+              "en": "carries fertilizer",
+              "ja": "肥料を運ぶ"
+            },
+            {
+              "en": "perfectly clear",
+              "ja": "すっかり澄んだ"
+            },
+            {
+              "en": "dissolved nitrate",
+              "ja": "水に溶けた硝酸イオン"
+            },
+            {
+              "en": "a form of nitrogen",
+              "ja": "窒素の一形態"
+            },
+            {
+              "en": "A constructed wetland",
+              "ja": "人工的に造った湿地"
+            },
+            {
+              "en": "distinguish between",
+              "ja": "～を区別する"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-AU-NatashaNeural",
           "en": "As water spreads across a wetland and slows down, suspended particles can settle. That makes the water look clearer, whereas dissolved nitrate can remain in the water even when nearly all the visible sediment has settled. In some wetland soils, though, oxygen is scarce. Under those conditions, certain microorganisms can use nitrate in place of oxygen. Given suitable conditions, this process can convert nitrate into nitrogen gas, which can escape into the atmosphere.",
           "ja": "水が湿地に広がって流れが緩やかになると、浮遊していた粒子が沈むことがあります。その結果、水の見た目は澄みますが、目に見える土砂のほとんどが沈んでも、溶けた硝酸イオンは水に残り得ます。しかし、湿地の土壌には酸素が乏しい場所があります。そうした条件では一部の微生物が酸素の代わりに硝酸イオンを利用できます。適切な条件では、この過程で硝酸イオンが窒素ガスへと変わり、大気中に出ていきます。",
-          "rate": "+6%"
+          "rate": "+6%",
+          "gloss": [
+            {
+              "en": "suspended particles",
+              "ja": "水中に浮遊する粒子"
+            },
+            {
+              "en": "can settle",
+              "ja": "沈むことがある"
+            },
+            {
+              "en": "whereas",
+              "ja": "それに対して"
+            },
+            {
+              "en": "dissolved nitrate",
+              "ja": "水に溶けた硝酸イオン"
+            },
+            {
+              "en": "visible sediment",
+              "ja": "目に見える土砂"
+            },
+            {
+              "en": "oxygen is scarce",
+              "ja": "酸素が乏しい"
+            },
+            {
+              "en": "in place of oxygen",
+              "ja": "酸素の代わりに"
+            },
+            {
+              "en": "Given suitable conditions",
+              "ja": "適切な条件がそろえば"
+            },
+            {
+              "en": "escape into the atmosphere",
+              "ja": "大気中へ出ていく"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-AU-NatashaNeural",
           "en": "Suppose the water moves through the wetland very quickly after a storm. It may leave before these microorganisms have had much time to act. To assess performance, researchers might sample water entering and leaving the wetland during both calm periods and storms. They also need to track water flow. Otherwise, a drop in concentration caused by dilution could be mistaken for a drop in the total amount of nitrate carried out.",
           "ja": "嵐の後、水が湿地を急速に通り抜けるとしましょう。微生物が十分に働く前に水が流出するかもしれません。効果を評価するなら、平常時と嵐の両方で、流入水と流出水のサンプルを採る方法があります。流量も追う必要があります。そうしないと、希釈による濃度の低下を、流れ出た硝酸イオンの総量の低下と取り違える可能性があるからです。",
-          "rate": "+6%"
+          "rate": "+6%",
+          "gloss": [
+            {
+              "en": "Suppose",
+              "ja": "～だと仮定する"
+            },
+            {
+              "en": "have had much time to act",
+              "ja": "働く時間が十分にあった"
+            },
+            {
+              "en": "To assess performance",
+              "ja": "効果を評価するために"
+            },
+            {
+              "en": "sample water",
+              "ja": "水の試料を採る"
+            },
+            {
+              "en": "track water flow",
+              "ja": "流量を継続して測る"
+            },
+            {
+              "en": "a drop in concentration",
+              "ja": "濃度の低下"
+            },
+            {
+              "en": "dilution",
+              "ja": "希釈"
+            },
+            {
+              "en": "could be mistaken for",
+              "ja": "～と取り違えるおそれがある"
+            }
+          ]
         }
       ],
       "questions": [
@@ -170,21 +366,103 @@
           "voice": "en-US-GuyNeural",
           "en": "Let's consider what happens when an electric train approaches a station. With friction brakes, some of the train's kinetic energy is converted into heat. Many electric trains can also slow down using their motors as generators. In that mode, the motion of the train drives the motors, producing electricity. We call this regenerative braking because some of the energy can be recovered and used again.",
           "ja": "電車が駅に近づくときに何が起きるか考えてみましょう。摩擦ブレーキでは、列車の運動エネルギーの一部が熱に変わります。多くの電車はモーターを発電機として使い、減速することもできます。その場合、列車の動きでモーターが回り、電気が生まれます。エネルギーの一部を回収して再利用できるので、これを回生ブレーキと呼びます。",
-          "rate": "-4%"
+          "rate": "-4%",
+          "gloss": [
+            {
+              "en": "approaches a station",
+              "ja": "駅に近づく"
+            },
+            {
+              "en": "friction brakes",
+              "ja": "摩擦ブレーキ"
+            },
+            {
+              "en": "kinetic energy",
+              "ja": "運動エネルギー"
+            },
+            {
+              "en": "using their motors as generators",
+              "ja": "モーターを発電機として使って"
+            },
+            {
+              "en": "drives the motors",
+              "ja": "モーターを回す"
+            },
+            {
+              "en": "regenerative braking",
+              "ja": "回生ブレーキ"
+            },
+            {
+              "en": "be recovered and used again",
+              "ja": "回収して再利用できる"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-US-GuyNeural",
           "en": "Here's the catch: the electricity needs somewhere to go. If another train on the same electrical section is accelerating at that moment, it may be able to use some of the power. If no train nearby needs it, a system designed to store the energy could save it for later. The amount actually reused depends on the equipment and on what else is happening on the line.",
           "ja": "ここに注意点があります。電気には行き先が必要です。同じ電力供給区間で別の列車がちょうど加速していれば、その電力の一部を使える場合があります。近くに必要とする列車がなければ、蓄電用の設備が後のために貯めることもできます。実際の再利用量は、設備と路線上で同時に起きていることによって変わります。",
-          "rate": "-4%"
+          "rate": "-4%",
+          "gloss": [
+            {
+              "en": "Here's the catch",
+              "ja": "ここに注意点がある"
+            },
+            {
+              "en": "the same electrical section",
+              "ja": "同じ電力供給区間"
+            },
+            {
+              "en": "a system designed to store the energy",
+              "ja": "エネルギーを蓄えるよう設計した設備"
+            },
+            {
+              "en": "The amount actually reused",
+              "ja": "実際に再利用される量"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-US-GuyNeural",
           "en": "That distinction matters when comparing projects. Imagine that two lines produce the same amount of electricity during braking. On a busy line, accelerating and braking often overlap. On a quieter line, those events may rarely occur together. A report on electricity generated alone could make the lines look equally efficient. To estimate the benefit, engineers would need to measure how much of that electricity was actually reused and compare similar operating conditions.",
           "ja": "この違いは事業を比較するときに重要です。二つの路線が減速時に同じ量の電気を作るとします。列車の多い路線では加速と減速が重なりやすく、本数の少ない路線ではめったに重ならないかもしれません。発電量だけを示した報告では、二つの路線が同程度に効率的に見えることがあります。効果を見積もるには、実際に再利用された電力量を測り、似た運行条件を比べる必要があります。",
-          "rate": "-4%"
+          "rate": "-4%",
+          "gloss": [
+            {
+              "en": "That distinction matters",
+              "ja": "その違いが重要になる"
+            },
+            {
+              "en": "during braking",
+              "ja": "減速中に"
+            },
+            {
+              "en": "often overlap",
+              "ja": "よく時間が重なる"
+            },
+            {
+              "en": "may rarely occur together",
+              "ja": "同時に起こることがまれかもしれない"
+            },
+            {
+              "en": "generated alone",
+              "ja": "発電された分だけ"
+            },
+            {
+              "en": "equally efficient",
+              "ja": "同程度に効率がよい"
+            },
+            {
+              "en": "To estimate the benefit",
+              "ja": "効果を見積もるために"
+            },
+            {
+              "en": "similar operating conditions",
+              "ja": "似た運行条件"
+            }
+          ]
         }
       ],
       "questions": [
@@ -245,19 +523,93 @@
           "speaker": "講師",
           "voice": "en-US-AriaNeural",
           "en": "A streetlight makes a path easier to see at night. For some insects, however, that same light changes where they fly and how long they remain in one place. If you have ever seen moths circling a porch light, you have seen one small example of this effect. Ecologists are interested in what happens when many lights are left on across an entire neighborhood.",
-          "ja": "街灯があると、夜に道が見やすくなります。しかし一部の昆虫にとって、その同じ光は飛ぶ場所や一か所にとどまる時間を変えます。玄関灯の周りを蛾が飛び回るのを見たことがあれば、それがこの影響の身近な例です。生態学者は、地区全体で多くの照明がつけっぱなしになると何が起きるかに関心を持っています。"
+          "ja": "街灯があると、夜に道が見やすくなります。しかし一部の昆虫にとって、その同じ光は飛ぶ場所や一か所にとどまる時間を変えます。玄関灯の周りを蛾が飛び回るのを見たことがあれば、それがこの影響の身近な例です。生態学者は、地区全体で多くの照明がつけっぱなしになると何が起きるかに関心を持っています。",
+          "gloss": [
+            {
+              "en": "easier to see",
+              "ja": "見やすく"
+            },
+            {
+              "en": "remain in one place",
+              "ja": "一か所にとどまる"
+            },
+            {
+              "en": "moths circling a porch light",
+              "ja": "玄関灯の周りを飛ぶ蛾"
+            },
+            {
+              "en": "are left on",
+              "ja": "つけっぱなしになる"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-US-AriaNeural",
           "en": "One possible consequence involves pollination. Some moths carry pollen as they move from flower to flower at night. If artificial light draws them away from flowering plants, those plants may receive fewer visits. Given that different species respond differently to light, though, we should be careful about assuming that all flowers near a lamp will be affected in the same way.",
-          "ja": "考えられる影響の一つは受粉に関わるものです。夜に花から花へ移る際に、花粉を運ぶ蛾もいます。人工照明に引かれて花をつけた植物から離れれば、その植物には虫が訪れにくくなるかもしれません。ただし、種によって光への反応が違うため、照明の近くにあるすべての花が同じ影響を受けると考えるのは慎重であるべきです。"
+          "ja": "考えられる影響の一つは受粉に関わるものです。夜に花から花へ移る際に、花粉を運ぶ蛾もいます。人工照明に引かれて花をつけた植物から離れれば、その植物には虫が訪れにくくなるかもしれません。ただし、種によって光への反応が違うため、照明の近くにあるすべての花が同じ影響を受けると考えるのは慎重であるべきです。",
+          "gloss": [
+            {
+              "en": "One possible consequence",
+              "ja": "考えられる影響の一つ"
+            },
+            {
+              "en": "pollination",
+              "ja": "受粉"
+            },
+            {
+              "en": "carry pollen",
+              "ja": "花粉を運ぶ"
+            },
+            {
+              "en": "draws them away from",
+              "ja": "～から引き離す"
+            },
+            {
+              "en": "flowering plants",
+              "ja": "花をつけた植物"
+            },
+            {
+              "en": "Given that",
+              "ja": "～であることを考えると"
+            },
+            {
+              "en": "be careful about assuming",
+              "ja": "～と決めつけないよう注意する"
+            }
+          ]
         },
         {
           "speaker": "講師",
           "voice": "en-US-AriaNeural",
           "en": "How could you test this? Instead of comparing a brightly lit shopping street with a distant meadow, you could start with two similar patches of plants. For instance, you might light one patch and leave the other dark for the same hours, then compare the number of insect visits. You would repeat the observations on several nights because wind and rain also affect how much insects fly. The idea is to vary the lighting while keeping as many other conditions as similar as possible.",
-          "ja": "どう検証できるでしょうか。明るい商店街と離れた草地を比べる代わりに、似た二つの植生区画から始めます。たとえば同じ時間帯に片方を照らし、もう片方は暗いままにして、昆虫が訪れる回数を比べます。風や雨も昆虫の飛び方に影響するため、何晩か観察を繰り返します。要は、照明だけを変え、ほかの条件をできる限りそろえることです。"
+          "ja": "どう検証できるでしょうか。明るい商店街と離れた草地を比べる代わりに、似た二つの植生区画から始めます。たとえば同じ時間帯に片方を照らし、もう片方は暗いままにして、昆虫が訪れる回数を比べます。風や雨も昆虫の飛び方に影響するため、何晩か観察を繰り返します。要は、照明だけを変え、ほかの条件をできる限りそろえることです。",
+          "gloss": [
+            {
+              "en": "Instead of comparing",
+              "ja": "～を比べる代わりに"
+            },
+            {
+              "en": "a distant meadow",
+              "ja": "離れた草地"
+            },
+            {
+              "en": "leave the other dark",
+              "ja": "もう一方は暗いままにする"
+            },
+            {
+              "en": "repeat the observations",
+              "ja": "観察を繰り返す"
+            },
+            {
+              "en": "while keeping",
+              "ja": "～を保ちながら"
+            },
+            {
+              "en": "as similar as possible",
+              "ja": "できるだけ同じ条件に"
+            }
+          ]
         }
       ],
       "questions": [
@@ -318,37 +670,105 @@
           "speaker": "学生",
           "voice": "en-US-JennyNeural",
           "en": "I'm comparing ridership before and after the university added a weekend shuttle. The total went up, so can I say the shuttle attracted more people?",
-          "ja": "大学が週末のシャトル便を増やした前後で利用状況を比べています。合計が増えたので、シャトルがより多くの人を呼び込んだと言えますか？"
+          "ja": "大学が週末のシャトル便を増やした前後で利用状況を比べています。合計が増えたので、シャトルがより多くの人を呼び込んだと言えますか？",
+          "gloss": [
+            {
+              "en": "ridership",
+              "ja": "乗客の利用状況"
+            },
+            {
+              "en": "a weekend shuttle",
+              "ja": "週末のシャトル便"
+            },
+            {
+              "en": "went up",
+              "ja": "増えた"
+            },
+            {
+              "en": "attracted more people",
+              "ja": "より多くの利用者を呼び込んだ"
+            }
+          ]
         },
         {
           "speaker": "指導教員",
           "voice": "en-US-GuyNeural",
           "en": "Maybe. What exactly did you count?",
-          "ja": "そうかもしれません。具体的に何を数えましたか？"
+          "ja": "そうかもしれません。具体的に何を数えましたか？",
+          "gloss": [
+            {
+              "en": "What exactly did you count",
+              "ja": "具体的に何を数えましたか"
+            }
+          ]
         },
         {
           "speaker": "学生",
           "voice": "en-US-JennyNeural",
           "en": "Boardings. Oh, I see. Someone who changes buses could be counted twice.",
-          "ja": "乗車回数です。あ、そうか。バスを乗り継いだ人は二回数えられますね。"
+          "ja": "乗車回数です。あ、そうか。バスを乗り継いだ人は二回数えられますね。",
+          "gloss": [
+            {
+              "en": "Boardings",
+              "ja": "乗車回数"
+            },
+            {
+              "en": "changes buses",
+              "ja": "バスを乗り継ぐ"
+            },
+            {
+              "en": "be counted twice",
+              "ja": "二重に数えられる"
+            }
+          ]
         },
         {
           "speaker": "指導教員",
           "voice": "en-US-GuyNeural",
           "en": "Right. And was there anything unusual on the comparison weekends?",
-          "ja": "そうです。それと、比較した週末に何か特別なことはありましたか？"
+          "ja": "そうです。それと、比較した週末に何か特別なことはありましたか？",
+          "gloss": [
+            {
+              "en": "anything unusual",
+              "ja": "何か普段と違うこと"
+            }
+          ]
         },
         {
           "speaker": "学生",
           "voice": "en-US-JennyNeural",
           "en": "The second weekend was move-in weekend. In that case, I'll add a note and look for another pair of weekends.",
-          "ja": "後の週末は入寮日でした。それなら注記を加えて、別の週末の組み合わせを探します。"
+          "ja": "後の週末は入寮日でした。それなら注記を加えて、別の週末の組み合わせを探します。",
+          "gloss": [
+            {
+              "en": "move-in weekend",
+              "ja": "入寮・引っ越しの週末"
+            },
+            {
+              "en": "In that case",
+              "ja": "それなら"
+            },
+            {
+              "en": "another pair of weekends",
+              "ja": "別の二つの週末の組み合わせ"
+            }
+          ]
         },
         {
           "speaker": "指導教員",
           "voice": "en-US-GuyNeural",
           "en": "Good. Keep the original figures in your notes so you can explain why the comparison changed.",
-          "ja": "いいですね。比較を変えた理由を説明できるように、元の数字はメモに残してください。"
+          "ja": "いいですね。比較を変えた理由を説明できるように、元の数字はメモに残してください。",
+          "gloss": [
+            {
+              "en": "the original figures",
+              "ja": "元の数値"
+            },
+            {
+              "en": "so you can explain",
+              "ja": "説明できるように"
+            }
+          ]
         }
       ],
       "questions": [
@@ -389,31 +809,89 @@
           "speaker": "学生",
           "voice": "en-US-GuyNeural",
           "en": "Hi, I booked a study room for two, but our project meeting might run until four. Can I keep the room longer?",
-          "ja": "こんにちは。2時に自習室を予約したのですが、グループ課題の打ち合わせが4時までかかりそうです。長く使ってもいいですか？"
+          "ja": "こんにちは。2時に自習室を予約したのですが、グループ課題の打ち合わせが4時までかかりそうです。長く使ってもいいですか？",
+          "gloss": [
+            {
+              "en": "booked a study room",
+              "ja": "自習室を予約した"
+            },
+            {
+              "en": "might run until four",
+              "ja": "4時まで長引くかもしれない"
+            },
+            {
+              "en": "keep the room longer",
+              "ja": "部屋をもう少し長く使う"
+            }
+          ]
         },
         {
           "speaker": "図書館員",
           "voice": "en-GB-SoniaNeural",
           "en": "You can extend it as long as nobody has the next slot. Let me check. Oh, there's a booking at three.",
-          "ja": "次の枠に予約がなければ延長できます。確認しますね。あ、3時に予約が入っています。"
+          "ja": "次の枠に予約がなければ延長できます。確認しますね。あ、3時に予約が入っています。",
+          "gloss": [
+            {
+              "en": "extend it as long as",
+              "ja": "～であれば延長できる"
+            },
+            {
+              "en": "the next slot",
+              "ja": "次の時間枠"
+            },
+            {
+              "en": "Let me check",
+              "ja": "確認しますね"
+            },
+            {
+              "en": "a booking at three",
+              "ja": "3時の予約"
+            }
+          ]
         },
         {
           "speaker": "学生",
           "voice": "en-US-GuyNeural",
           "en": "Is there another space where we can talk without disturbing people?",
-          "ja": "ほかに人の邪魔をせずに話せる場所はありますか？"
+          "ja": "ほかに人の邪魔をせずに話せる場所はありますか？",
+          "gloss": [
+            {
+              "en": "without disturbing people",
+              "ja": "ほかの人の邪魔をせずに"
+            }
+          ]
         },
         {
           "speaker": "図書館員",
           "voice": "en-GB-SoniaNeural",
           "en": "Try the tables near the café. If you need a screen, though, I can reserve a room across the hall from three thirty.",
-          "ja": "カフェの近くのテーブルを使ってみてください。ただ、画面が必要なら、3時半から廊下の向かいの部屋を予約できますよ。"
+          "ja": "カフェの近くのテーブルを使ってみてください。ただ、画面が必要なら、3時半から廊下の向かいの部屋を予約できますよ。",
+          "gloss": [
+            {
+              "en": "tables near the café",
+              "ja": "カフェの近くのテーブル"
+            },
+            {
+              "en": "across the hall",
+              "ja": "廊下の向かいに"
+            }
+          ]
         },
         {
           "speaker": "学生",
           "voice": "en-US-GuyNeural",
           "en": "The tables should work. We'll do the slides first, then move downstairs.",
-          "ja": "テーブルで大丈夫そうです。スライドを先に確認してから下の階へ移動します。"
+          "ja": "テーブルで大丈夫そうです。スライドを先に確認してから下の階へ移動します。",
+          "gloss": [
+            {
+              "en": "should work",
+              "ja": "それでよさそう"
+            },
+            {
+              "en": "move downstairs",
+              "ja": "下の階へ移動する"
+            }
+          ]
         }
       ],
       "questions": [
@@ -454,25 +932,77 @@
           "speaker": "学生",
           "voice": "en-US-AriaNeural",
           "en": "Some photos from our inspection exercise are so blurry that I can't tell whether there's a crack. Should I tag those as normal?",
-          "ja": "点検の演習で撮った写真が何枚かひどくぼやけていて、ひびがあるか分かりません。正常とタグを付ければいいですか？"
+          "ja": "点検の演習で撮った写真が何枚かひどくぼやけていて、ひびがあるか分かりません。正常とタグを付ければいいですか？",
+          "gloss": [
+            {
+              "en": "inspection exercise",
+              "ja": "点検の演習"
+            },
+            {
+              "en": "so blurry that",
+              "ja": "ひどくぼやけていて、その結果～"
+            },
+            {
+              "en": "can't tell whether",
+              "ja": "～かどうか判断できない"
+            },
+            {
+              "en": "tag those as normal",
+              "ja": "それらに「正常」のラベルを付ける"
+            }
+          ]
         },
         {
           "speaker": "研究助手",
           "voice": "en-US-AndrewNeural",
           "en": "I'd give them their own label. If we call them normal, the model may learn that a blurry image never needs a second look.",
-          "ja": "別のラベルを付けますね。正常とすると、モデルが、ぼやけた写真は見直す必要がないと学習しかねません。"
+          "ja": "別のラベルを付けますね。正常とすると、モデルが、ぼやけた写真は見直す必要がないと学習しかねません。",
+          "gloss": [
+            {
+              "en": "their own label",
+              "ja": "その画像用の別のラベル"
+            },
+            {
+              "en": "a second look",
+              "ja": "もう一度よく確認すること"
+            }
+          ]
         },
         {
           "speaker": "学生",
           "voice": "en-US-AriaNeural",
           "en": "So you mean we should separate uncertain images before training?",
-          "ja": "つまり、学習の前に判断できない画像を分けておくべきということですか？"
+          "ja": "つまり、学習の前に判断できない画像を分けておくべきということですか？",
+          "gloss": [
+            {
+              "en": "So you mean",
+              "ja": "つまり～ということですね"
+            },
+            {
+              "en": "uncertain images",
+              "ja": "判定できない画像"
+            },
+            {
+              "en": "before training",
+              "ja": "モデルの学習前に"
+            }
+          ]
         },
         {
           "speaker": "研究助手",
           "voice": "en-US-AndrewNeural",
           "en": "Exactly. And keep a few examples to show the next team what counts as too blurry to judge.",
-          "ja": "そのとおりです。それから、どの程度のぼやけだと判定できないのか、次のチームに示せる例を数枚残してください。"
+          "ja": "そのとおりです。それから、どの程度のぼやけだと判定できないのか、次のチームに示せる例を数枚残してください。",
+          "gloss": [
+            {
+              "en": "what counts as",
+              "ja": "何が～に当たるか"
+            },
+            {
+              "en": "too blurry to judge",
+              "ja": "ぼやけ過ぎて判断できない"
+            }
+          ]
         }
       ],
       "questions": [
@@ -513,25 +1043,77 @@
           "speaker": "学生",
           "voice": "en-US-AndrewNeural",
           "en": "Does the westbound campus bus stop by the science building? I mean the new building behind the library.",
-          "ja": "西行きの学内バスは理学部棟に止まりますか？ 図書館裏の新しい棟のことです。"
+          "ja": "西行きの学内バスは理学部棟に止まりますか？ 図書館裏の新しい棟のことです。",
+          "gloss": [
+            {
+              "en": "the westbound campus bus",
+              "ja": "西行きの学内バス"
+            },
+            {
+              "en": "stop by the science building",
+              "ja": "理学部棟のそばに停まる"
+            },
+            {
+              "en": "I mean",
+              "ja": "つまり～のことです（言い直し）"
+            }
+          ]
         },
         {
           "speaker": "案内係",
           "voice": "en-US-JennyNeural",
           "en": "The westbound route goes past the old building. For the new one, take the eastbound bus and get off at Oak Street.",
-          "ja": "西行きは旧棟を通ります。新棟なら東行きに乗って、オーク通りで降りてください。"
+          "ja": "西行きは旧棟を通ります。新棟なら東行きに乗って、オーク通りで降りてください。",
+          "gloss": [
+            {
+              "en": "goes past",
+              "ja": "～の前を通り過ぎる"
+            },
+            {
+              "en": "the eastbound bus",
+              "ja": "東行きのバス"
+            },
+            {
+              "en": "get off at",
+              "ja": "～で降りる"
+            }
+          ]
         },
         {
           "speaker": "学生",
           "voice": "en-US-AndrewNeural",
           "en": "My class starts in fifteen minutes. Is waiting for the bus still worth it?",
-          "ja": "授業は15分後に始まります。今からでもバスを待った方がいいですか？"
+          "ja": "授業は15分後に始まります。今からでもバスを待った方がいいですか？",
+          "gloss": [
+            {
+              "en": "in fifteen minutes",
+              "ja": "今から15分後に"
+            },
+            {
+              "en": "still worth it",
+              "ja": "今でもそうする価値がある"
+            }
+          ]
         },
         {
           "speaker": "案内係",
           "voice": "en-US-JennyNeural",
           "en": "I'd walk. Even if the bus arrives now, it circles the dorms before it reaches your stop.",
-          "ja": "私なら歩きます。今バスが来たとしても、目的の停留所に着く前に寮の周りを回るので。"
+          "ja": "私なら歩きます。今バスが来たとしても、目的の停留所に着く前に寮の周りを回るので。",
+          "gloss": [
+            {
+              "en": "I'd walk",
+              "ja": "私なら歩く"
+            },
+            {
+              "en": "Even if",
+              "ja": "たとえ～でも"
+            },
+            {
+              "en": "circles the dorms",
+              "ja": "学生寮の周りを回る"
+            }
+          ]
         }
       ],
       "questions": [
@@ -572,7 +1154,45 @@
           "speaker": "担当者",
           "voice": "en-GB-SoniaNeural",
           "en": "A quick update for students in Thursday's water sampling lab. The path beside the pond is closed for repairs, so meet outside the greenhouse at the usual time. We'll provide clean bottles for the samples. If you already picked up a bottle from the lab, please bring it back empty. Before you leave, check that your sample label includes the site and time of collection. You'll need both when comparing your results next week.",
-          "ja": "木曜の採水実習に参加する学生へお知らせです。池のそばの道が補修で通れないため、いつもの時刻に温室の外に集まってください。サンプル用の清潔なボトルはこちらで用意します。すでに実験室からボトルを受け取った人は、空のまま返却してください。帰る前に、サンプルのラベルに採取場所と時刻が記載されているか確認してください。来週結果を比較するときに両方必要です。"
+          "ja": "木曜の採水実習に参加する学生へお知らせです。池のそばの道が補修で通れないため、いつもの時刻に温室の外に集まってください。サンプル用の清潔なボトルはこちらで用意します。すでに実験室からボトルを受け取った人は、空のまま返却してください。帰る前に、サンプルのラベルに採取場所と時刻が記載されているか確認してください。来週結果を比較するときに両方必要です。",
+          "gloss": [
+            {
+              "en": "A quick update",
+              "ja": "簡単なお知らせ"
+            },
+            {
+              "en": "water sampling lab",
+              "ja": "採水実習"
+            },
+            {
+              "en": "is closed for repairs",
+              "ja": "修理のため通れない"
+            },
+            {
+              "en": "at the usual time",
+              "ja": "いつもの時刻に"
+            },
+            {
+              "en": "provide clean bottles",
+              "ja": "清潔なボトルを用意する"
+            },
+            {
+              "en": "picked up a bottle",
+              "ja": "ボトルを受け取った"
+            },
+            {
+              "en": "bring it back empty",
+              "ja": "空の状態で返却する"
+            },
+            {
+              "en": "the site and time of collection",
+              "ja": "採取場所と採取時刻"
+            },
+            {
+              "en": "comparing your results",
+              "ja": "実習結果を比較すること"
+            }
+          ]
         }
       ],
       "questions": [
@@ -613,7 +1233,45 @@
           "speaker": "担当者",
           "voice": "en-US-GuyNeural",
           "en": "Attention, passengers using the campus shuttle from Central Station. Starting Monday, the shuttle will board on Pine Avenue while crews replace the shelter outside the main entrance. The departure times will stay the same. The temporary stop is beside the bicycle racks, about a two-minute walk from the station doors. Please use that stop until Friday unless a station notice says the main stop has reopened. City buses will continue to use their regular bays.",
-          "ja": "中央駅から学内シャトルをご利用の方にお知らせします。正面入口前の待合所を交換するため、月曜からシャトルの乗り場はパイン通りに移ります。発車時刻は従来どおりです。仮の停留所は自転車置き場の横で、駅の出入口から徒歩約2分です。駅のお知らせで元の停留所が再開したと案内されない限り、金曜まで仮の停留所をご利用ください。市バスの乗り場は従来どおりです。"
+          "ja": "中央駅から学内シャトルをご利用の方にお知らせします。正面入口前の待合所を交換するため、月曜からシャトルの乗り場はパイン通りに移ります。発車時刻は従来どおりです。仮の停留所は自転車置き場の横で、駅の出入口から徒歩約2分です。駅のお知らせで元の停留所が再開したと案内されない限り、金曜まで仮の停留所をご利用ください。市バスの乗り場は従来どおりです。",
+          "gloss": [
+            {
+              "en": "the campus shuttle",
+              "ja": "学内シャトル"
+            },
+            {
+              "en": "Starting Monday",
+              "ja": "月曜日から"
+            },
+            {
+              "en": "crews replace the shelter",
+              "ja": "作業員が待合所を交換する"
+            },
+            {
+              "en": "will stay the same",
+              "ja": "変わらない"
+            },
+            {
+              "en": "The temporary stop",
+              "ja": "仮の停留所"
+            },
+            {
+              "en": "bicycle racks",
+              "ja": "駐輪ラック"
+            },
+            {
+              "en": "unless a station notice says",
+              "ja": "駅のお知らせに～とない限り"
+            },
+            {
+              "en": "has reopened",
+              "ja": "再開した"
+            },
+            {
+              "en": "their regular bays",
+              "ja": "通常の乗り場"
+            }
+          ]
         }
       ],
       "questions": [
@@ -654,7 +1312,13 @@
           "speaker": "話者",
           "voice": "en-US-JennyNeural",
           "en": "Is anyone sitting here?",
-          "ja": "ここは誰か座っていますか？"
+          "ja": "ここは誰か座っていますか？",
+          "gloss": [
+            {
+              "en": "sitting here",
+              "ja": "ここに座っている"
+            }
+          ]
         }
       ],
       "questions": [
@@ -685,7 +1349,13 @@
           "speaker": "話者",
           "voice": "en-US-GuyNeural",
           "en": "Has the shuttle left yet?",
-          "ja": "シャトルはもう出発しましたか？"
+          "ja": "シャトルはもう出発しましたか？",
+          "gloss": [
+            {
+              "en": "left yet",
+              "ja": "もう出発した"
+            }
+          ]
         }
       ],
       "questions": [
@@ -716,7 +1386,13 @@
           "speaker": "話者",
           "voice": "en-GB-SoniaNeural",
           "en": "Did you submit our proposal?",
-          "ja": "私たちの企画書、提出しましたか？"
+          "ja": "私たちの企画書、提出しましたか？",
+          "gloss": [
+            {
+              "en": "submit our proposal",
+              "ja": "私たちの企画書を提出する"
+            }
+          ]
         }
       ],
       "questions": [
@@ -747,7 +1423,17 @@
           "speaker": "話者",
           "voice": "en-AU-NatashaNeural",
           "en": "Please refrigerate these samples.",
-          "ja": "このサンプルを冷蔵してください。"
+          "ja": "このサンプルを冷蔵してください。",
+          "gloss": [
+            {
+              "en": "refrigerate",
+              "ja": "冷蔵する"
+            },
+            {
+              "en": "these samples",
+              "ja": "これらの試料"
+            }
+          ]
         }
       ],
       "questions": [
@@ -778,7 +1464,17 @@
           "speaker": "話者",
           "voice": "en-US-AriaNeural",
           "en": "Could I borrow your charger?",
-          "ja": "充電器を借りてもいいですか？"
+          "ja": "充電器を借りてもいいですか？",
+          "gloss": [
+            {
+              "en": "Could I borrow",
+              "ja": "借りてもいいですか"
+            },
+            {
+              "en": "charger",
+              "ja": "充電器"
+            }
+          ]
         }
       ],
       "questions": [
@@ -809,7 +1505,17 @@
           "speaker": "話者",
           "voice": "en-US-AndrewNeural",
           "en": "Why not take the express?",
-          "ja": "快速に乗ったらどうですか？"
+          "ja": "快速に乗ったらどうですか？",
+          "gloss": [
+            {
+              "en": "Why not take",
+              "ja": "～に乗ったらどうですか"
+            },
+            {
+              "en": "the express",
+              "ja": "快速列車"
+            }
+          ]
         }
       ],
       "questions": [
@@ -841,49 +1547,99 @@
           "voice": "en-US-JennyNeural",
           "en": "Come inside, please.",
           "ja": "どうぞ中へお入りください。",
-          "pauseSeconds": 8
+          "pauseSeconds": 8,
+          "gloss": [
+            {
+              "en": "Come inside",
+              "ja": "中に入る"
+            }
+          ]
         },
         {
           "speaker": "係員",
           "voice": "en-US-JennyNeural",
           "en": "Leave your bags by the benches.",
           "ja": "かばんはベンチのそばに置いてください。",
-          "pauseSeconds": 8
+          "pauseSeconds": 8,
+          "gloss": [
+            {
+              "en": "by the benches",
+              "ja": "ベンチのそばに"
+            }
+          ]
         },
         {
           "speaker": "係員",
           "voice": "en-US-JennyNeural",
           "en": "This room stays warm throughout the year.",
           "ja": "この部屋は一年を通して暖かいです。",
-          "pauseSeconds": 9
+          "pauseSeconds": 9,
+          "gloss": [
+            {
+              "en": "throughout the year",
+              "ja": "一年を通して"
+            }
+          ]
         },
         {
           "speaker": "係員",
           "voice": "en-US-JennyNeural",
           "en": "The plants beside the window need plenty of light.",
           "ja": "窓のそばの植物には十分な光が必要です。",
-          "pauseSeconds": 9
+          "pauseSeconds": 9,
+          "gloss": [
+            {
+              "en": "plenty of light",
+              "ja": "十分な光"
+            }
+          ]
         },
         {
           "speaker": "係員",
           "voice": "en-US-JennyNeural",
           "en": "If the glass looks wet, it's because the air is humid.",
           "ja": "ガラスが濡れて見えるなら、それは空気の湿度が高いからです。",
-          "pauseSeconds": 10
+          "pauseSeconds": 10,
+          "gloss": [
+            {
+              "en": "the air is humid",
+              "ja": "空気の湿度が高い"
+            }
+          ]
         },
         {
           "speaker": "係員",
           "voice": "en-US-JennyNeural",
           "en": "The sensors above the door record temperature even when the building is closed.",
           "ja": "ドアの上のセンサーは、建物が閉まっているときも温度を記録します。",
-          "pauseSeconds": 11
+          "pauseSeconds": 11,
+          "gloss": [
+            {
+              "en": "record temperature",
+              "ja": "温度を記録する"
+            },
+            {
+              "en": "even when the building is closed",
+              "ja": "建物が閉まっているときも"
+            }
+          ]
         },
         {
           "speaker": "係員",
           "voice": "en-US-JennyNeural",
           "en": "Before you leave, return the clipboard that you borrowed at the entrance to the front desk.",
           "ja": "帰る前に、入口で借りたクリップボードを受付に返してください。",
-          "pauseSeconds": 12
+          "pauseSeconds": 12,
+          "gloss": [
+            {
+              "en": "clipboard",
+              "ja": "クリップボード"
+            },
+            {
+              "en": "the front desk",
+              "ja": "受付"
+            }
+          ]
         }
       ],
       "context": "温室の見学案内を担当する想定で、係員の文を一文ずつ復唱します。"
@@ -904,49 +1660,95 @@
           "voice": "en-GB-SoniaNeural",
           "en": "Pick up a map.",
           "ja": "地図を一枚取ってください。",
-          "pauseSeconds": 8
+          "pauseSeconds": 8,
+          "gloss": [
+            {
+              "en": "Pick up a map",
+              "ja": "地図を一枚取る"
+            }
+          ]
         },
         {
           "speaker": "担当者",
           "voice": "en-GB-SoniaNeural",
           "en": "The photographs are on your left.",
           "ja": "写真は左手にあります。",
-          "pauseSeconds": 8
+          "pauseSeconds": 8,
+          "gloss": [
+            {
+              "en": "on your left",
+              "ja": "左手に"
+            }
+          ]
         },
         {
           "speaker": "担当者",
           "voice": "en-GB-SoniaNeural",
           "en": "You can hear the recordings through these headphones.",
           "ja": "このヘッドホンで録音が聞けます。",
-          "pauseSeconds": 9
+          "pauseSeconds": 9,
+          "gloss": [
+            {
+              "en": "through these headphones",
+              "ja": "このヘッドホンを通して"
+            }
+          ]
         },
         {
           "speaker": "担当者",
           "voice": "en-GB-SoniaNeural",
           "en": "This display shows how the station looked fifty years ago.",
           "ja": "この展示は、50年前の駅の様子を示しています。",
-          "pauseSeconds": 9
+          "pauseSeconds": 9,
+          "gloss": [
+            {
+              "en": "how the station looked",
+              "ja": "駅がどんな様子だったか"
+            }
+          ]
         },
         {
           "speaker": "担当者",
           "voice": "en-GB-SoniaNeural",
           "en": "The model near the window shows where passengers used to change trains.",
           "ja": "窓の近くの模型は、かつて乗客がどこで乗り換えていたかを示しています。",
-          "pauseSeconds": 10
+          "pauseSeconds": 10,
+          "gloss": [
+            {
+              "en": "used to change trains",
+              "ja": "かつては列車を乗り換えていた"
+            }
+          ]
         },
         {
           "speaker": "担当者",
           "voice": "en-GB-SoniaNeural",
           "en": "If you miss the guided tour, you can still watch the short film upstairs.",
           "ja": "ガイドツアーに間に合わなくても、上の階で短い映画を見ることができます。",
-          "pauseSeconds": 11
+          "pauseSeconds": 11,
+          "gloss": [
+            {
+              "en": "miss the guided tour",
+              "ja": "ガイドツアーに間に合わない"
+            }
+          ]
         },
         {
           "speaker": "担当者",
           "voice": "en-GB-SoniaNeural",
           "en": "Anyone who would like to try the simulator after the talk should sign up at the desk.",
           "ja": "講演後にシミュレーターを試したい方は、受付で申し込んでください。",
-          "pauseSeconds": 12
+          "pauseSeconds": 12,
+          "gloss": [
+            {
+              "en": "try the simulator",
+              "ja": "シミュレーターを試す"
+            },
+            {
+              "en": "sign up at the desk",
+              "ja": "受付で申し込む"
+            }
+          ]
         }
       ],
       "context": "大学の公共交通展示で来場者を案内する想定で、担当者の文を復唱します。"
@@ -966,50 +1768,214 @@
           "speaker": "面接官",
           "voice": "en-US-AriaNeural",
           "en": "To start, think about the last time you had to learn something difficult. What did you do to understand it, and why did that approach help?",
-          "ja": "まず、最近、難しいことを学ばなければならなかったときのことを思い出してください。理解するために何をしましたか。その方法が役立った理由は何ですか？"
+          "ja": "まず、最近、難しいことを学ばなければならなかったときのことを思い出してください。理解するために何をしましたか。その方法が役立った理由は何ですか？",
+          "gloss": [
+            {
+              "en": "To start",
+              "ja": "まず手始めに"
+            },
+            {
+              "en": "the last time you had to learn something difficult",
+              "ja": "前に難しいことを学ぶ必要があったとき"
+            },
+            {
+              "en": "why did that approach help",
+              "ja": "なぜその方法が役立ちましたか"
+            }
+          ]
         },
         {
           "speaker": "回答例",
           "voice": "en-US-AndrewNeural",
           "en": "When I have to learn a difficult topic, I start by trying to explain one idea in my own words. For instance, imagine I was learning how plants respond to changes in light. I might close my notes and describe what would happen if the light level dropped. If I could not explain a step clearly, I would go back to the relevant section and try again with a simpler example. This approach helps because I can see exactly where my understanding breaks down, instead of assuming that a familiar explanation is something I could actually use.",
           "ja": "難しい内容を学ぶときは、まず一つの考えを自分の言葉で説明してみます。たとえば、光の変化に植物がどう反応するかを学ぶ場合、ノートを閉じて、光が弱まると何が起きるか説明してみます。ある段階をうまく説明できなければ、その部分に戻り、もっと簡単な例でもう一度試します。この方法なら、読んで見覚えがある説明を実際に使えると思い込むことなく、どこで理解が途切れたかを具体的に把握できます。",
-          "rate": "-13%"
+          "rate": "-13%",
+          "gloss": [
+            {
+              "en": "in my own words",
+              "ja": "自分の言葉で"
+            },
+            {
+              "en": "respond to changes in light",
+              "ja": "光の変化に反応する"
+            },
+            {
+              "en": "the light level dropped",
+              "ja": "光の強さが弱まった"
+            },
+            {
+              "en": "the relevant section",
+              "ja": "関係する箇所"
+            },
+            {
+              "en": "where my understanding breaks down",
+              "ja": "どこで自分の理解が途切れるか"
+            },
+            {
+              "en": "a familiar explanation",
+              "ja": "見覚えのある説明"
+            }
+          ]
         },
         {
           "speaker": "面接官",
           "voice": "en-US-AriaNeural",
           "en": "Some students prefer to study alone, while others regularly meet with a study group. For a challenging course, which approach would you prefer, and why?",
-          "ja": "一人で勉強するのを好む学生もいれば、勉強会で定期的に集まる学生もいます。難しい授業なら、どちらを選びますか。その理由は何ですか？"
+          "ja": "一人で勉強するのを好む学生もいれば、勉強会で定期的に集まる学生もいます。難しい授業なら、どちらを選びますか。その理由は何ですか？",
+          "gloss": [
+            {
+              "en": "regularly meet with a study group",
+              "ja": "定期的に勉強グループで集まる"
+            },
+            {
+              "en": "a challenging course",
+              "ja": "難しい授業"
+            }
+          ]
         },
         {
           "speaker": "回答例",
           "voice": "en-US-AndrewNeural",
           "en": "I would study alone first and then meet with a small group. On my own, I can spend extra time on the parts I find confusing, and I can bring specific questions to the meeting. In a group, I may discover that someone understood the same material in a different way. For example, one person might explain an economic concept using a diagram, while another gives a practical example. I would keep the meeting short and ask everyone to bring one question, so we spend the time clarifying ideas rather than reading the chapter together.",
-          "ja": "まず一人で勉強し、その後で少人数の勉強会に参加します。一人なら分かりづらい箇所に時間をかけ、具体的な質問を会に持ち込めます。グループでは、誰かが同じ内容を違う方法で理解したことに気づけます。たとえば、ある人が経済の概念を図で説明し、別の人が実例を挙げるかもしれません。章を一緒に読むのではなく疑問を解消する時間にしたいので、勉強会は短くし、各自に質問を一つ持ってきてもらいます。"
+          "ja": "まず一人で勉強し、その後で少人数の勉強会に参加します。一人なら分かりづらい箇所に時間をかけ、具体的な質問を会に持ち込めます。グループでは、誰かが同じ内容を違う方法で理解したことに気づけます。たとえば、ある人が経済の概念を図で説明し、別の人が実例を挙げるかもしれません。章を一緒に読むのではなく疑問を解消する時間にしたいので、勉強会は短くし、各自に質問を一つ持ってきてもらいます。",
+          "gloss": [
+            {
+              "en": "study alone first",
+              "ja": "まず一人で勉強する"
+            },
+            {
+              "en": "On my own",
+              "ja": "一人で取り組めば"
+            },
+            {
+              "en": "specific questions",
+              "ja": "具体的な質問"
+            },
+            {
+              "en": "in a different way",
+              "ja": "違う方法で"
+            },
+            {
+              "en": "an economic concept",
+              "ja": "経済の概念"
+            },
+            {
+              "en": "a practical example",
+              "ja": "実際の例"
+            },
+            {
+              "en": "clarifying ideas",
+              "ja": "考えや疑問をはっきりさせること"
+            },
+            {
+              "en": "rather than reading the chapter together",
+              "ja": "章を一緒に読むよりも"
+            }
+          ]
         },
         {
           "speaker": "面接官",
           "voice": "en-US-AriaNeural",
           "en": "Now suppose a university is considering recording every lecture so students can review it later. What is one benefit of that idea, and what concern would you raise?",
-          "ja": "今度は、大学がすべての講義を録画し、学生が後から復習できるようにすることを検討しているとします。利点を一つ挙げ、どんな懸念を伝えるか答えてください。"
+          "ja": "今度は、大学がすべての講義を録画し、学生が後から復習できるようにすることを検討しているとします。利点を一つ挙げ、どんな懸念を伝えるか答えてください。",
+          "gloss": [
+            {
+              "en": "is considering recording every lecture",
+              "ja": "すべての講義を録画することを検討している"
+            },
+            {
+              "en": "what concern would you raise",
+              "ja": "どんな懸念を指摘しますか"
+            }
+          ]
         },
         {
           "speaker": "回答例",
           "voice": "en-US-AndrewNeural",
           "en": "One benefit is that students could revisit a part of the lecture that they missed or found difficult. If a professor introduced a complicated chart, for example, a student could pause the recording and work through the labels before continuing. My concern is that some students might put off watching several lectures until just before an exam. To address that, instructors could suggest a short review activity each week and point students to the relevant recording. That would make it easier to use the recording to answer a specific question and to build a regular study habit.",
-          "ja": "利点の一つは、聞き逃した箇所や難しいと感じた箇所を復習できることです。たとえば教授が複雑な図を示したとき、学生は録画を止め、ラベルを確かめてから続きを見られます。懸念は、試験直前まで何回分もの講義を見ずに先延ばしにする学生がいるかもしれないことです。対応策として、授業担当者が毎週、短い復習課題を出し、関連する録画を案内できます。そうすれば、特定の疑問を解消するために録画を使いやすくなり、学習習慣も作りやすくなります。"
+          "ja": "利点の一つは、聞き逃した箇所や難しいと感じた箇所を復習できることです。たとえば教授が複雑な図を示したとき、学生は録画を止め、ラベルを確かめてから続きを見られます。懸念は、試験直前まで何回分もの講義を見ずに先延ばしにする学生がいるかもしれないことです。対応策として、授業担当者が毎週、短い復習課題を出し、関連する録画を案内できます。そうすれば、特定の疑問を解消するために録画を使いやすくなり、学習習慣も作りやすくなります。",
+          "gloss": [
+            {
+              "en": "revisit a part of the lecture",
+              "ja": "講義の一部をもう一度確認する"
+            },
+            {
+              "en": "work through the labels",
+              "ja": "図のラベルを順に理解する"
+            },
+            {
+              "en": "put off watching",
+              "ja": "見るのを先延ばしにする"
+            },
+            {
+              "en": "To address that",
+              "ja": "その問題に対処するために"
+            },
+            {
+              "en": "point students to",
+              "ja": "学生に～を見るよう案内する"
+            },
+            {
+              "en": "build a regular study habit",
+              "ja": "定期的に学ぶ習慣を作る"
+            }
+          ]
         },
         {
           "speaker": "面接官",
           "voice": "en-US-AriaNeural",
           "en": "Finally, imagine that the recordings are popular, but students in some classes are participating less. How should the university decide whether to keep recording classes?",
-          "ja": "最後に、録画は好評ですが、一部の授業では学生の参加が減っているとします。大学は、録画を続けるべきかどう判断すべきでしょうか？"
+          "ja": "最後に、録画は好評ですが、一部の授業では学生の参加が減っているとします。大学は、録画を続けるべきかどう判断すべきでしょうか？",
+          "gloss": [
+            {
+              "en": "are participating less",
+              "ja": "参加が減っている"
+            },
+            {
+              "en": "whether to keep recording classes",
+              "ja": "授業の録画を続けるかどうか"
+            }
+          ]
         },
         {
           "speaker": "回答例",
           "voice": "en-US-AndrewNeural",
           "en": "I would first find out what participation actually means in those classes. If students are speaking less but still ask thoughtful questions in a course forum, the change may be less serious than it appears. If they are falling behind, however, the university should find out why. It could compare similar courses and ask the students how they use the recordings. A useful compromise might be to record lectures while leaving small discussions unrecorded, with notes available to those who miss class. I would judge that approach by whether students are learning and whether they have meaningful ways to participate.",
-          "ja": "まず、該当する授業で「参加」が何を意味しているかを確認します。発言が減っても、授業の掲示板でよく考えた質問をしているなら、見かけほど深刻ではないかもしれません。一方、授業についていけなくなっているなら、大学はその理由を調べるべきです。似た授業を比較し、学生が録画をどう使うかも尋ねられます。妥協案として、講義は録画し、小グループの議論は録画せず、欠席者にはノートを共有する方法があります。学生の学習状況と、内容のある形で参加できているかで、その方法を評価します。"
+          "ja": "まず、該当する授業で「参加」が何を意味しているかを確認します。発言が減っても、授業の掲示板でよく考えた質問をしているなら、見かけほど深刻ではないかもしれません。一方、授業についていけなくなっているなら、大学はその理由を調べるべきです。似た授業を比較し、学生が録画をどう使うかも尋ねられます。妥協案として、講義は録画し、小グループの議論は録画せず、欠席者にはノートを共有する方法があります。学生の学習状況と、内容のある形で参加できているかで、その方法を評価します。",
+          "gloss": [
+            {
+              "en": "what participation actually means",
+              "ja": "参加が実際に何を意味するか"
+            },
+            {
+              "en": "thoughtful questions",
+              "ja": "よく考えられた質問"
+            },
+            {
+              "en": "less serious than it appears",
+              "ja": "見かけほど深刻でない"
+            },
+            {
+              "en": "falling behind",
+              "ja": "授業についていけなくなっている"
+            },
+            {
+              "en": "compare similar courses",
+              "ja": "似た授業を比較する"
+            },
+            {
+              "en": "A useful compromise",
+              "ja": "実用的な折衷案"
+            },
+            {
+              "en": "leaving small discussions unrecorded",
+              "ja": "少人数の議論の録画を控えること"
+            },
+            {
+              "en": "meaningful ways to participate",
+              "ja": "実質的に参加できる手段"
+            }
+          ]
         }
       ],
       "context": "学び方について調査担当者から質問を受けます。質問を聞いたら準備時間なしで45秒を目安に答え、そのあとで回答例を聞きます。",
