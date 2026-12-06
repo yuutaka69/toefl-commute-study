@@ -12,7 +12,7 @@
   };
   const intros = {
     listening: "音声を一度だけ聞き、話者の目的・要点・根拠をつかみます。答え合わせの後で台本を確認できます。",
-    speaking: "初見で声に出し、終わってから台本や回答例を確認します。面接は質問ごとに45秒です。",
+    speaking: "初見で声に出してから、台本や回答例と一緒に聞き直せます。面接は質問ごとに45秒です。",
     reading: "時間を測って解き、答えを判断した根拠を本文の中で確認します。",
     writing: "まず制限時間内に書き、最後に回答例とチェック項目で見直します。",
   };
@@ -57,8 +57,9 @@
   let commute = null;
   let commuteInterval = null;
   let offlineRegistration = null;
+  let activeRecording = null;
   const packCache = "toefl-commute-v1";
-  const packResources = ["./", "style.css?v=layout2", "app.js?v=layout2", "exam.js?v=layout2", "data/exam.json", "data/exam-listening.json",
+  const packResources = ["./", "style.css?v=speaking2", "app.js?v=speaking2", "exam.js?v=speaking2", "data/exam.json", "data/exam-listening.json",
     "data/day01.json", "audio/day01/manifest.json", "audio/exam/manifest.json"];
 
   function button(label, fn, primary = false) {
@@ -163,6 +164,7 @@
   }
 
   function play(element, feedback, onFailure = () => {}) {
+    activeRecording?.pausePlayback();
     feedback.textContent = "";
     void element.play().catch(error => {
       if (error.name === "AbortError" || element !== media) return;
@@ -175,6 +177,8 @@
     const request = ++revision;
     clearTimer();
     stopMedia();
+    activeRecording?.dispose();
+    activeRecording = null;
     body.replaceChildren();
     if (mode === "shadowing") return;
     byId("commute-controls").hidden = !commute;
@@ -663,36 +667,145 @@
     body.append(start, note, time, content, submit);
   }
 
-  function renderRepeat(item) {
-    body.append(make("p", item.context), make("p", "音声が止まったら、聞こえた文を一度そのまま言ってください。"));
-    const note = status();
-    const feedback = make("div");
-    const sound = setupAudio(item.audio);
-    const start = button("復唱を始める", () => {
-      start.disabled = true;
-      play(sound, note, () => { start.disabled = false; });
-    }, true);
-    sound.addEventListener("pause", () => {
-      if (!sound.ended && sound === media) {
-        start.textContent = "再生を再開";
-        start.disabled = false;
+  function attachRecorder(host, config) {
+    activeRecording?.dispose();
+    activeRecording = null;
+    const target = make("div");
+    host.replaceChildren(target);
+    void import("./recording.js?v=1").then(module => {
+      if (target.isConnected) activeRecording = module.mountRecorder(target, {...config, beforePlayback: stopMedia});
+    }).catch(() => {
+      if (target.isConnected) target.append(make("p", "録音機能を読み込めませんでした。", "exam-reason"));
+    });
+  }
+
+  function modelButton(label, path, note, range, accessibleName = label, onPosition = () => {}) {
+    let playing = null;
+    const control = button(label, () => {
+      if (playing && playing === media && !playing.paused) {
+        playing.pause();
+        return;
       }
+      const sound = setupAudio(path);
+      playing = sound;
+      function setLabel(active) {
+        control.textContent = active ? "停止" : label;
+        control.setAttribute("aria-label", active ? "お手本の再生を停止" : accessibleName);
+        control.setAttribute("aria-pressed", String(active));
+        if (!active) onPosition(null);
+      }
+      sound.addEventListener("pause", () => setLabel(false));
+      sound.addEventListener("ended", () => setLabel(false));
+      if (range) sound.currentTime = range.start;
+      sound.addEventListener("timeupdate", () => {
+        if (sound !== media || sound.paused) return;
+        if (range && sound.currentTime >= range.end) sound.pause();
+        else onPosition(sound.currentTime);
+      });
+      setLabel(true);
+      play(sound, note, () => setLabel(false));
     });
-    sound.addEventListener("ended", () => {
-      if (sound !== media) return;
-      start.hidden = true;
-      note.textContent = "7文の復唱が終わりました。";
-      feedback.append(listeningTranscript(item), selfCheck([
-        "冠詞・前置詞・複数形まで再現できた。", "長い文も、意味のまとまりごとに語順を保てた。",
-      ]), button("もう一度", () => void render()));
+    control.setAttribute("aria-label", accessibleName);
+    control.setAttribute("aria-pressed", "false");
+    return control;
+  }
+
+  function reviewPrompt(item, questionIndex = null) {
+    const pronunciation = "発音面は音声から判断できる範囲で、明瞭さ、語強勢、リズムや区切りを見てください。気になった箇所を具体的な語句で示し、改善練習を提案してください。音声を確認できない場合は、発音を推測せずその旨を伝えてください。";
+    if (questionIndex !== null) {
+      const question = item.segments[questionIndex * 2].en;
+      return [
+        "TOEFL Speakingの模擬面接です。添付した音声を聞き、日本語でフィードバックしてください。",
+        "質問　" + question,
+        "内容面は質問に答えているか、結論・理由・例が伝わるかを確認し、改善案を一つ挙げてください。",
+        pronunciation,
+      ].join("\n\n");
+    }
+    return [
+      "TOEFL SpeakingのListen and Repeat練習です。添付した自分の復唱音声を聞き、日本語でフィードバックしてください。",
+      "内容面は下の英文と照合し、録音した文だけについて、抜けた語・置き換え・語順の違いを示してください。録音していない文は評価対象外です。お手本音声が混ざっている場合は私の声だけを評価してください。",
+      pronunciation,
+      "お手本の英文\n" + item.segments.map((segment, index) => (index + 1) + ". " + segment.en).join("\n"),
+    ].join("\n\n");
+  }
+
+  function renderRepeat(item) {
+    const actions = make("div", "", "exam-actions");
+    const note = status();
+    const recorderHost = make("div");
+    const answer = make("section", "", "repeat-review");
+    const cues = audioData.manifest.tracks[item.audio].cues || [];
+    const sentences = make("ol", "", "repeat-sentences");
+    let activeLine = null;
+    function highlightSample(seconds) {
+      const cue = seconds === null ? null : cues.find(entry => entry[3] <= seconds && seconds < entry[4]);
+      const next = cue ? sentences.children[cue[0]] : null;
+      if (next === activeLine) return;
+      activeLine?.classList.remove("playing-sample");
+      activeLine = next;
+      activeLine?.classList.add("playing-sample");
+    }
+    item.segments.forEach((segment, index) => {
+      const row = make("li");
+      const script = make("div");
+      const timing = cues.filter(cue => cue[0] === index);
+      script.append(english("p", segment.en), make("p", segment.ja, "exam-reason"));
+      row.append(script);
+      if (timing.length) {
+        row.append(modelButton("再生", item.audio, note,
+          {start: timing[0][3], end: timing.at(-1)[4]}, "第" + (index + 1) + "文のお手本を再生", highlightSample));
+      }
+      sentences.append(row);
     });
-    body.append(start, note, feedback);
+    answer.append(make("h3", "お手本の英文"), sentences, selfCheck([
+      "冠詞・前置詞・複数形まで再現できた。", "長い文も、意味のまとまりごとに語順を保てた。",
+    ]));
+    const backToTest = button("本番形式でもう一度", showTest);
+    const playAll = modelButton("お手本を通して再生", item.audio, note, null, undefined, highlightSample);
+
+    function showReview(finished = false) {
+      stopMedia();
+      activeRecording?.stop();
+      note.textContent = finished ? "7文の復唱が終わりました。" : "";
+      answer.hidden = false;
+      actions.replaceChildren(playAll, backToTest);
+    }
+
+    function showTest() {
+      stopMedia();
+      note.textContent = "";
+      answer.hidden = true;
+      let sound;
+      const start = button("復唱を始める", () => {
+        if (!sound) {
+          sound = setupAudio(item.audio);
+          sound.addEventListener("pause", () => {
+            if (!sound.ended && sound === media) {
+              start.textContent = "再生を再開";
+              start.disabled = false;
+            }
+          });
+          sound.addEventListener("ended", () => {
+            if (sound === media) showReview(true);
+          });
+        }
+        start.disabled = true;
+        play(sound, note, () => { start.disabled = false; });
+      }, true);
+      actions.replaceChildren(start, button("英文を見て復習", () => showReview()));
+    }
+
+    body.append(make("p", item.context), make("p", "音声が止まったら、聞こえた文を一度そのまま言ってください。"),
+      actions, note, recorderHost, answer);
+    attachRecorder(recorderHost, {key: item.id, prompt: reviewPrompt(item), maxSeconds: 180});
+    showTest();
   }
 
   function renderInterviewExercise(item) {
     body.append(make("p", item.context));
     const stage = make("div");
-    body.append(stage);
+    const recorderHost = make("div");
+    body.append(stage, recorderHost);
 
     function questionAt(index) {
       const note = status();
@@ -703,12 +816,13 @@
       early.hidden = true;
       function finish() {
         clearTimer();
+        activeRecording?.stop();
         early.hidden = true;
         clock.textContent = "回答終了";
         const review = make("details", "", "practice");
         review.append(make("summary", "質問と回答例を確認"),
           block(item.segments[index * 2].en), block(item.segments[index * 2 + 1].en));
-        const listen = button("回答例を再生", () => play(setupAudio(item.pairs[index].answerAudio), note));
+        const listen = modelButton("回答例を再生", item.pairs[index].answerAudio, note);
         review.append(listen, selfCheck(["最初に結論を伝えた。", "理由を述べ、具体例か条件を一つ添えた。"]));
         stage.append(review, index + 1 < item.pairs.length
           ? button("次の質問", () => questionAt(index + 1), true)
@@ -732,6 +846,11 @@
         countdown(clock, item.responseSeconds, finish);
       });
       stage.replaceChildren(make("h3", "質問 " + (index + 1) + " / " + item.pairs.length), start, note, clock, early);
+      attachRecorder(recorderHost, {
+        key: item.id + "-q" + (index + 1),
+        prompt: reviewPrompt(item, index),
+        maxSeconds: 90,
+      });
     }
     questionAt(0);
   }
@@ -749,7 +868,7 @@
     task = types[mode] ? Object.keys(types[mode])[0] : "";
     variant = 0;
     const url = new URL(location.href);
-    if (commute) url.searchParams.set("mode", mode);
+    if (commute || mode === "speaking") url.searchParams.set("mode", mode);
     else url.searchParams.delete("mode");
     history.replaceState(null, "", url);
     tabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.study === mode)));
@@ -761,7 +880,13 @@
   }
 
   tabs.forEach(tab => tab.addEventListener("click", () => selectMode(tab.dataset.study)));
-  window.addEventListener("pagehide", saveCommute);
+  window.addEventListener("pagehide", () => {
+    activeRecording?.stop();
+    saveCommute();
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) activeRecording?.stop();
+  });
   const initial = new URLSearchParams(location.search).get("mode");
-  if (commutePlans[initial]) selectMode(initial);
+  if (commutePlans[initial] || initial === "speaking") selectMode(initial);
 })();

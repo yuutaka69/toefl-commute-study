@@ -55,8 +55,8 @@ let shadowingLoaded = false;
 const menu = byId("navigation");
 const wideLayout = window.matchMedia("(min-width: 900px)");
 const settingsPanel = byId("playback-settings");
-const initialCommute = /^commute-(am|pm)$/.test(new URLSearchParams(location.search).get("mode") || "");
-let menuTab = initialCommute ? "modes" : "materials";
+const initialOtherMode = /^(speaking|commute-(am|pm))$/.test(new URLSearchParams(location.search).get("mode") || "");
+let menuTab = initialOtherMode ? "modes" : "materials";
 
 function updateMenuState() {
   byId("menu-toggle").setAttribute("aria-expanded", String(menu.open));
@@ -660,5 +660,5 @@ audio.addEventListener("ended", () => {
 });
 window.addEventListener("pagehide", persist);
 
-showMenuTab(menuTab, !initialCommute);
+showMenuTab(menuTab, !initialOtherMode);
 if (wideLayout.matches) openMenu(menuTab, false);

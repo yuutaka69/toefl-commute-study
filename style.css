@@ -363,6 +363,30 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
 }
 .exam-choice label input, .exam-checklist input { flex: none; }
 .exam-checklist { margin-top: .35rem; }
+.recording-panel {
+  margin-block: .65rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: var(--tint);
+  padding-inline: .65rem;
+}
+.recording-panel > summary { min-height: 44px; padding-block: .5rem; font-weight: 680; color: var(--accent); }
+.recording-panel[open] { padding-bottom: .7rem; }
+.recording-actions { align-items: center; margin-top: .45rem; }
+.recording-clock { font-variant-numeric: tabular-nums; color: var(--muted); }
+.recording-actions .recording-active { color: #fff; background: #a02e32; border-color: #a02e32; }
+.saved-recordings { padding: 0; margin: 0; list-style: none; }
+.saved-recordings li { padding: .55rem 0; border-top: 1px solid var(--border); }
+.saved-recordings audio { display: block; width: 100%; max-width: 30rem; margin: .35rem 0; }
+.recording-links { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
+.recording-links a { color: var(--accent); }
+.ai-review textarea { display: block; width: 100%; margin-block: .5rem; border-radius: .45rem; padding: .45rem; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--border); }
+.repeat-sentences { padding-inline-start: 1.35rem; margin: .5rem 0; }
+.repeat-sentences li { padding: .55rem .2rem; border-bottom: 1px solid var(--border); }
+.repeat-sentences li > div { display: inline-block; vertical-align: middle; width: calc(100% - 4.25rem); padding-inline-end: .25rem; }
+.repeat-sentences li p[lang="en"] { font: 1.07rem/1.48 Georgia, serif; overflow-wrap: anywhere; }
+.repeat-sentences li button { width: 4.15rem; vertical-align: middle; }
+.repeat-sentences .playing-sample p[lang="en"] { background: #f6dd89; color: #24281a; }
 .exam-status:not(:empty), .exam-result { font-weight: 720; color: var(--accent); margin-top: .35rem; }
 .exam-reason, .exam-word-count { color: var(--muted); font-size: .88rem; }
 .exam-script { margin: .65rem 0; }
