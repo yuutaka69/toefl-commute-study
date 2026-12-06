@@ -54,12 +54,11 @@
   let audioData = null;
   let baseAudioRequest = null;
   let extraAudioRequest = null;
-  let loadedShadowing = !/^commute-(am|pm)$/.test(new URLSearchParams(location.search).get("mode") || "");
   let commute = null;
   let commuteInterval = null;
   let offlineRegistration = null;
   const packCache = "toefl-commute-v1";
-  const packResources = ["./", "style.css", "app.js", "exam.js", "data/exam.json", "data/exam-listening.json",
+  const packResources = ["./", "style.css?v=layout2", "app.js?v=layout2", "exam.js?v=layout2", "data/exam.json", "data/exam-listening.json",
     "data/day01.json", "audio/day01/manifest.json", "audio/exam/manifest.json"];
 
   function button(label, fn, primary = false) {
@@ -738,7 +737,10 @@
   }
 
   function selectMode(next) {
-    if (mode === next) return;
+    if (mode === next) {
+      closeMobileMenu();
+      return;
+    }
     audio.pause();
     saveCommute();
     clearInterval(commuteInterval);
@@ -753,10 +755,8 @@
     tabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.study === mode)));
     byId("shadowing-view").hidden = mode !== "shadowing";
     view.hidden = mode === "shadowing";
-    if (mode === "shadowing" && !loadedShadowing) {
-      loadedShadowing = true;
-      void loadDay(day);
-    }
+    view.scrollTop = 0;
+    syncStudyNavigation(mode);
     void render();
   }
 

@@ -30,7 +30,7 @@ const settings = {
   rate: ["0.75", "0.9", "1", "1.1", "1.25"].includes(stored.rate) ? stored.rate : "1",
   repeat: ["1", "3", "5", "infinite"].includes(stored.repeat) ? stored.repeat : "1",
   auto: stored.auto === true,
-  english: stored.english === true,
+  english: stored.english !== false,
   gloss: stored.gloss !== false,
   japanese: stored.japanese === true,
 };
@@ -50,6 +50,57 @@ let lastSaved = 0;
 let timerId = null;
 let transcriptCues = [];
 let activeCue = null;
+let viewingPractice = false;
+let shadowingLoaded = false;
+const menu = byId("navigation");
+const wideLayout = window.matchMedia("(min-width: 900px)");
+const settingsPanel = byId("playback-settings");
+const initialCommute = /^commute-(am|pm)$/.test(new URLSearchParams(location.search).get("mode") || "");
+let menuTab = initialCommute ? "modes" : "materials";
+
+function updateMenuState() {
+  byId("menu-toggle").setAttribute("aria-expanded", String(menu.open));
+  byId("app-frame").classList.toggle("sidebar-open", wideLayout.matches && menu.open);
+}
+
+function showMenuTab(tab, loadMaterials = true) {
+  menuTab = tab;
+  const materials = tab === "materials";
+  byId("materials-tab").setAttribute("aria-pressed", String(materials));
+  byId("modes-tab").setAttribute("aria-pressed", String(!materials));
+  byId("library").hidden = !materials;
+  byId("mode-menu").hidden = materials;
+  if (materials && loadMaterials) ensureShadowingLoaded();
+}
+
+function openMenu(tab = menuTab, loadMaterials = true) {
+  settingsPanel.open = false;
+  showMenuTab(tab, loadMaterials);
+  if (!menu.open) {
+    if (wideLayout.matches) {
+      const opener = document.activeElement;
+      menu.show();
+      if (opener === document.body) document.activeElement?.blur();
+      else opener?.focus({preventScroll: true});
+    } else menu.showModal();
+  }
+  updateMenuState();
+}
+
+function closeMobileMenu() {
+  if (!wideLayout.matches && menu.open) menu.close();
+}
+
+function syncStudyNavigation(studyMode) {
+  const shadowing = studyMode === "shadowing";
+  closeMobileMenu();
+  byId("day-shortcut").hidden = !shadowing;
+  showMenuTab(shadowing ? "materials" : "modes", shadowing);
+}
+
+function ensureShadowingLoaded() {
+  if (!shadowingLoaded) void loadDay(day);
+}
 
 function make(tag, content, className) {
   const node = document.createElement(tag);
@@ -102,8 +153,8 @@ function highlightTranscript(followAfterSeek = false) {
     cue?.line.classList.add("current-line");
   } else if (!followAfterSeek) return;
   if (!cue) return;
-  if ((audio.paused && !followAfterSeek) || !byId("follow-transcript").checked) return;
-  const panel = byId("transcript");
+  if (viewingPractice || (audio.paused && !followAfterSeek) || !byId("follow-transcript").checked) return;
+  const panel = byId("reading-pane");
   const visible = panel.getBoundingClientRect();
   const line = cue.line.getBoundingClientRect();
   if (line.top < visible.top || line.bottom > visible.bottom) {
@@ -157,9 +208,14 @@ function renderList() {
     if (item === current) button.setAttribute("aria-current", "true");
     button.append(make("small", categories[item.category] + " · " + item.level));
     button.addEventListener("click", () => {
-      if (item === current) return;
-      selectItem(item);
-      byId("play").focus();
+      if (byId("shadowing-view").hidden) document.querySelector('[data-study="shadowing"]').click();
+      if (item !== current) selectItem(item);
+      if (!wideLayout.matches) {
+        closeMobileMenu();
+        byId("play").focus({preventScroll: true});
+      } else {
+        byId("materials").querySelector('[aria-current="true"]')?.focus({preventScroll: true});
+      }
     });
     row.append(button);
     return row;
@@ -233,9 +289,6 @@ function renderTranscript() {
 }
 
 function renderPractice() {
-  const practice = byId("practice");
-  practice.open = current.category === "response";
-  practice.hidden = !current.questions?.length;
   const body = byId("practice-body");
   body.replaceChildren(...(current.questions || []).map((task, i) => {
     const group = make("fieldset");
@@ -260,6 +313,19 @@ function renderPractice() {
     group.append(result);
     return group;
   }));
+  showPractice(current.category === "response");
+}
+
+function showPractice(show) {
+  viewingPractice = Boolean(show && current?.questions?.length);
+  const toggle = byId("practice-toggle");
+  toggle.hidden = !current?.questions?.length;
+  toggle.setAttribute("aria-pressed", String(viewingPractice));
+  toggle.textContent = viewingPractice ? "台本に戻る" : "理解チェック";
+  byId("practice").hidden = !viewingPractice;
+  byId("script-pane").hidden = viewingPractice;
+  byId("reading-pane").scrollTop = 0;
+  if (!viewingPractice) highlightTranscript(true);
 }
 
 function trackPath() {
@@ -306,6 +372,7 @@ async function playAudio() {
 function loadSource(position = 0) {
   sourceNumber += 1;
   audio.pause();
+  byId("reading-pane").scrollTop = 0;
   repetitions = 0;
   resumeAt = position;
   lastSaved = 0;
@@ -374,8 +441,10 @@ function seekTo(seconds) {
 function renderDays() {
   byId("days").replaceChildren(...themes.map((_, index) => {
     const number = index + 1;
-    const button = make("button", "Day " + number);
+    const button = make("button", "Day");
     button.type = "button";
+    button.setAttribute("aria-label", "Day " + number);
+    button.append(make("span", String(number)));
     if (day === number) button.setAttribute("aria-current", "true");
     button.addEventListener("click", () => {
       if (day !== number) {
@@ -388,6 +457,7 @@ function renderDays() {
 }
 
 async function loadDay(number) {
+  shadowingLoaded = true;
   if (current) persist();
   const version = ++requestNumber;
   sourceNumber += 1;
@@ -398,10 +468,19 @@ async function loadDay(number) {
   stopTimer();
   day = number;
   renderDays();
+  byId("day-shortcut").textContent = "Day " + day;
+  byId("day-shortcut").setAttribute("aria-label", "Day " + day + " の教材");
   byId("day-title").textContent = "Day " + day + "  " + themes[day - 1];
+  items = [];
+  byId("materials").replaceChildren();
+  byId("count").textContent = "";
+  byId("category").disabled = true;
   byId("workspace").hidden = true;
-  const status = byId("day-status");
-  status.textContent = "教材を読み込み中…";
+  const setStatus = message => {
+    byId("day-status").textContent = message;
+    byId("library-status").textContent = message;
+  };
+  setStatus("教材を読み込み中…");
   const code = "day" + String(day).padStart(2, "0");
   try {
     const [data, manifest] = await Promise.all([
@@ -410,7 +489,7 @@ async function loadDay(number) {
     ]);
     if (version !== requestNumber) return;
     if (data.status === 404 || manifest.status === 404) {
-      status.textContent = "Day " + day + " の教材と音声は準備中です。";
+      setStatus("Day " + day + " の教材と音声は準備中です。");
       return;
     }
     if (!data.ok || !manifest.ok) throw new Error("Request failed");
@@ -437,10 +516,11 @@ async function loadDay(number) {
     const item = visibleItems().find(entry => entry.id === saved.id) || visibleItems()[0];
     if (!item) throw new Error("Empty category");
     selectItem(item, false, item.id === saved.id ? saved : {});
+    byId("category").disabled = false;
     byId("workspace").hidden = false;
-    status.textContent = "";
+    setStatus("");
   } catch {
-    if (version === requestNumber) status.textContent = "教材または音声を読み込めません。サーバーと教材ファイルを確認してください。";
+    if (version === requestNumber) setStatus("教材または音声を読み込めません。サーバーと教材ファイルを確認してください。");
   }
 }
 
@@ -475,10 +555,50 @@ byId("autoplay").addEventListener("change", event => {
 });
 [["english-toggle", "english"], ["gloss-toggle", "gloss"], ["japanese-toggle", "japanese"]].forEach(([id, key]) => {
   byId(id)?.addEventListener("click", () => {
-    settings[key] = !settings[key];
+    if (viewingPractice) {
+      settings[key] = true;
+      showPractice(false);
+    } else settings[key] = !settings[key];
     renderTranscript();
     persist();
   });
+});
+byId("practice-toggle").addEventListener("click", () => showPractice(!viewingPractice));
+byId("settings-close").addEventListener("click", () => {
+  settingsPanel.open = false;
+  settingsPanel.querySelector("summary").focus({preventScroll: true});
+});
+byId("menu-toggle").addEventListener("click", () => {
+  if (menu.open) menu.close();
+  else openMenu();
+});
+byId("day-shortcut").addEventListener("click", () => openMenu("materials"));
+byId("materials-tab").addEventListener("click", () => showMenuTab("materials"));
+byId("modes-tab").addEventListener("click", () => showMenuTab("modes"));
+byId("menu-close").addEventListener("click", () => {
+  menu.close();
+  byId("menu-toggle").focus();
+});
+menu.addEventListener("click", event => {
+  if (event.target !== menu || wideLayout.matches) return;
+  const bounds = menu.getBoundingClientRect();
+  if (event.clientX >= bounds.right || event.clientX < bounds.left) menu.close();
+});
+menu.addEventListener("close", updateMenuState);
+wideLayout.addEventListener("change", () => {
+  if (menu.open) menu.close();
+  if (wideLayout.matches) openMenu(menuTab, false);
+  else updateMenuState();
+});
+document.addEventListener("pointerdown", event => {
+  if (settingsPanel.open && !settingsPanel.contains(event.target)) settingsPanel.open = false;
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && settingsPanel.open) {
+    settingsPanel.open = false;
+    settingsPanel.querySelector("summary").focus();
+    event.preventDefault();
+  }
 });
 byId("previous").addEventListener("click", () => step(-1, !audio.paused));
 byId("next").addEventListener("click", () => step(1, !audio.paused));
@@ -540,6 +660,5 @@ audio.addEventListener("ended", () => {
 });
 window.addEventListener("pagehide", persist);
 
-if (!/^commute-(am|pm)$/.test(new URLSearchParams(location.search).get("mode") || "")) {
-  void loadDay(day);
-}
+showMenuTab(menuTab, !initialCommute);
+if (wideLayout.matches) openMenu(menuTab, false);
