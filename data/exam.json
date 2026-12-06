@@ -1,0 +1,659 @@
+{
+  "reading": {
+    "cloze": [
+      {
+        "id": "cloze-retrieval",
+        "title": "覚えたことを思い出す練習",
+        "seconds": 180,
+        "passage": "Students often review a chapter by reading it several times. This {0} increase {1} with {2} material, {3} familiarity {4} not {5} mean {6} learner {7} explain {8} ideas {9} help. One alternative is to close the book and answer a few questions from memory. The effort of recalling an idea can make it easier to retrieve later. Checking the answers afterward also reveals which parts need more attention.",
+        "blanks": [
+          [
+            "m",
+            "ay"
+          ],
+          [
+            "famil",
+            "iarity"
+          ],
+          [
+            "t",
+            "he"
+          ],
+          [
+            "b",
+            "ut"
+          ],
+          [
+            "d",
+            "oes"
+          ],
+          [
+            "necess",
+            "arily"
+          ],
+          [
+            "t",
+            "he"
+          ],
+          [
+            "c",
+            "an"
+          ],
+          [
+            "t",
+            "he"
+          ],
+          [
+            "with",
+            "out"
+          ]
+        ]
+      },
+      {
+        "id": "cloze-noise",
+        "title": "海中を伝わる音",
+        "seconds": 180,
+        "passage": "Sound can travel long distances under water. Many {0} animals {1} on {2} to {3} food {4} communicate {5} other {6} of {7} species. {8} ships {9} additional noise, signals that once travelled clearly may become harder to distinguish. Researchers can compare recordings from quiet and busy periods to estimate how much the acoustic environment changes.",
+        "blanks": [
+          [
+            "mar",
+            "ine"
+          ],
+          [
+            "re",
+            "ly"
+          ],
+          [
+            "sou",
+            "nd"
+          ],
+          [
+            "lo",
+            "cate"
+          ],
+          [
+            "a",
+            "nd"
+          ],
+          [
+            "wi",
+            "th"
+          ],
+          [
+            "mem",
+            "bers"
+          ],
+          [
+            "th",
+            "eir"
+          ],
+          [
+            "Wh",
+            "en"
+          ],
+          [
+            "pro",
+            "duce"
+          ]
+        ]
+      }
+    ],
+    "daily": [
+      {
+        "id": "daily-lab",
+        "title": "実験室の利用案内",
+        "seconds": 120,
+        "passage": "Materials Lab · Revised opening hours\n\nThe Materials Lab will open at noon on Thursday while a technician services the ventilation system. Reservations before noon have been canceled. Students with canceled reservations may book a replacement slot through the lab portal starting at 4 p.m. on Wednesday. Other students can book remaining Thursday slots after 9 a.m. on Thursday.\n\nNeed to return a tool? Leave it in the labeled cabinet outside the lab. Do not use the cabinet for samples that must stay cold.",
+        "questions": [
+          {
+            "prompt": "Who can book a Thursday slot on Wednesday afternoon?",
+            "answer": 2,
+            "reason": "水曜16時から予約できるのは午前の予約を取り消された学生です。",
+            "options": [
+              "All students in the course",
+              "Only the ventilation technicians",
+              "Students whose reservations were canceled",
+              "People returning a tool"
+            ]
+          },
+          {
+            "prompt": "What should a student avoid leaving in the cabinet?",
+            "answer": 1,
+            "reason": "最後の文の例外。冷蔵が必要な試料はキャビネットに入れられません。",
+            "options": [
+              "Tools borrowed earlier in the week",
+              "Samples that require refrigeration",
+              "A tool with a label",
+              "Materials reserved for Thursday"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daily-books",
+        "title": "大学図書館の予約メール",
+        "seconds": 120,
+        "passage": "Subject: Your reserved book is ready\n\nYour copy of Methods in Social Research is on the pickup shelf near the library entrance. We will hold it through Friday at 6 p.m. To arrange pickup by another person, reply before noon on Friday with their name. They must show a photo ID when collecting the book.\n\nIf you no longer need this title, please cancel the request through your library account so the next reader can borrow it. The book's due date will be calculated from the day it is checked out.",
+        "questions": [
+          {
+            "prompt": "What is the main purpose of the email?",
+            "answer": 3,
+            "reason": "予約本が受け取り可能になったことと、その手続きを伝えています。",
+            "options": [
+              "To explain a late fee",
+              "To advertise a new book",
+              "To ask the student to return a book",
+              "To tell the student how to collect a reserved book"
+            ]
+          },
+          {
+            "prompt": "What must the student do if a friend will collect the book?",
+            "answer": 0,
+            "reason": "本人は金曜正午までに代理人の名前をメールで知らせます。身分証を提示するのは代理人です。",
+            "options": [
+              "Send the friend's name before the deadline",
+              "Give the friend access to the student's account",
+              "Collect a photo ID from the library",
+              "Extend the loan period online"
+            ]
+          }
+        ]
+      }
+    ],
+    "academic": [
+      {
+        "id": "reading-seeds",
+        "title": "土壌に残る種子",
+        "seconds": 300,
+        "passage": "A meadow may look as though it contains only the plants visible above ground. Beneath the surface, however, lies a store of seeds that can germinate when conditions change. Ecologists call this reserve a soil seed bank. In many species, seeds remain dormant until factors such as temperature, light, or moisture reach a suitable range.\n\nA disturbance can alter several of these factors at once. When tall vegetation is removed, for example, more light reaches the ground and the exposed surface may become warmer. Some seeds respond to these changes by germinating. This helps explain why plants that had been absent from a meadow for years can appear after the area is cleared.\n\nThe presence of a seed bank does not guarantee that a damaged meadow will recover on its own. Some species produce short-lived seeds, and nearby sources may be scarce after years of land-use change. Before starting a restoration project, researchers can collect soil samples from different parts of the site and allow the seeds in them to germinate under several controlled conditions. The results give a better idea of which species are still present and which might need to be introduced. Even so, a species that fails to emerge in the experiment may simply need conditions the researchers did not reproduce.",
+        "questions": [
+          {
+            "prompt": "What is the passage mainly about?",
+            "answer": 1,
+            "reason": "全段落が土壌シードバンクとその回復への役割・限界を説明します。",
+            "options": [
+              "Why meadows cannot be restored",
+              "How a store of buried seeds affects plant recovery",
+              "How light changes the colour of flowers",
+              "Why vegetation removal is always harmful"
+            ]
+          },
+          {
+            "prompt": "The word “dormant” is closest in meaning to",
+            "answer": 3,
+            "reason": "発芽に適した条件がそろうまで活動していない状態です。",
+            "options": [
+              "widely dispersed",
+              "already damaged",
+              "easy to identify",
+              "temporarily inactive"
+            ]
+          },
+          {
+            "prompt": "Why does the author mention the removal of tall vegetation?",
+            "answer": 0,
+            "reason": "地面の光や温度の変化が発芽のきっかけになる具体例です。",
+            "options": [
+              "To illustrate how a disturbance can trigger germination",
+              "To show how seeds move to another meadow",
+              "To advise researchers to remove all plants",
+              "To explain why seeds become shorter lived"
+            ]
+          },
+          {
+            "prompt": "What can be inferred about a soil sample that produces no plants of a particular species?",
+            "answer": 2,
+            "reason": "最終文では、再現していない条件で発芽する可能性を示しています。",
+            "options": [
+              "The species has certainly disappeared from the site.",
+              "The seeds of that species grow only above ground.",
+              "The sample result alone does not prove the species is absent.",
+              "Scientists should stop testing that part of the site."
+            ]
+          },
+          {
+            "prompt": "How does the final paragraph relate to the second paragraph?",
+            "answer": 1,
+            "reason": "第二段落の自然回復の可能性に対し、最終段落は条件と限界を述べます。",
+            "options": [
+              "It gives a competing definition of disturbance.",
+              "It explains limits to the recovery suggested earlier.",
+              "It argues that light never affects germination.",
+              "It repeats the example without adding a new point."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reading-specialization",
+        "title": "都市の職人と分業",
+        "seconds": 300,
+        "passage": "In a small settlement, a potter might make cooking vessels, storage jars, and bowls for the same customers. In a growing city, however, the same craft can support workshops that each concentrate on a narrower range of products. Economic historians often connect this change to the size of the market. A specialist cannot easily earn a living from one product if very few people want to buy it, but a large urban market can generate steady demand for particular designs.\n\nSpecialization can also change the way objects are made. A workshop producing many similar jars can reuse the same tools and organize work around a repeatable sequence. Over time, workers may become faster at the steps they perform most often. Standard sizes can also make vessels easier to stack or ship. However, a specialist may be more exposed to changes in demand if its main product falls out of use.\n\nArchaeologists sometimes use standardized objects as evidence that ancient production became more specialized. Identical-looking containers, though, can also result from shared techniques that independent makers learned from one another. To distinguish between these explanations, researchers may examine where the objects were found alongside evidence from kilns and workshop waste. Together, these sources can reveal patterns that the finished pieces alone cannot.",
+        "questions": [
+          {
+            "prompt": "Why can a growing city support more specialized workshops?",
+            "answer": 2,
+            "reason": "都市の市場では特定の商品にも継続的な需要が見込めます。",
+            "options": [
+              "Its workshops need fewer tools.",
+              "Its products are all the same shape.",
+              "Its market can sustain demand for particular products.",
+              "Its customers are unable to make bowls."
+            ]
+          },
+          {
+            "prompt": "Which benefit of standardized sizes is mentioned?",
+            "answer": 3,
+            "reason": "大きさがそろうと積み重ねや輸送がしやすいとあります。",
+            "options": [
+              "Workers can use more kinds of clay.",
+              "Specialists face fewer changes in demand.",
+              "Warehouses can charge higher prices.",
+              "Vessels can be easier to stack."
+            ]
+          },
+          {
+            "prompt": "The phrase “more exposed to” is closest in meaning to",
+            "answer": 0,
+            "reason": "需要の変化による影響を受けやすいという意味です。",
+            "options": [
+              "more vulnerable to",
+              "better informed about",
+              "less dependent on",
+              "more opposed to"
+            ]
+          },
+          {
+            "prompt": "Why might similar containers come from different workshops?",
+            "answer": 1,
+            "reason": "別の作り手でも習得した技法が同じなら形が似ることがあります。",
+            "options": [
+              "They were purchased by different customers.",
+              "Independent makers may have learned the same techniques.",
+              "Containers are never traded between settlements.",
+              "All specialists must use one city kiln."
+            ]
+          },
+          {
+            "prompt": "What does the final paragraph emphasize?",
+            "answer": 3,
+            "reason": "完成品の形だけでは分業と共通技術を区別できないため、遺物を組み合わせます。",
+            "options": [
+              "The need to make modern copies of the objects",
+              "The advantages of purchasing from a single workshop",
+              "The limited value of studying ancient markets",
+              "The value of combining different kinds of archaeological evidence"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "order": [
+      {
+        "id": "order-1",
+        "prompt": "Could you tell me who received the update?",
+        "before": "The update",
+        "after": ".",
+        "parts": [
+          "was",
+          "all first-year students",
+          "sent to"
+        ],
+        "answer": [
+          0,
+          2,
+          1
+        ],
+        "reason": "受動態 was sent to の後に受け手を置きます。"
+      },
+      {
+        "id": "order-2",
+        "prompt": "Did anyone explain the steps for requesting a locker?",
+        "before": "I wondered",
+        "after": ".",
+        "parts": [
+          "can",
+          "apply",
+          "where",
+          "students"
+        ],
+        "answer": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "reason": "間接疑問は where students can apply のように主語が先です。"
+      },
+      {
+        "id": "order-3",
+        "prompt": "Why are you copying your field notes?",
+        "before": "I'll make a backup",
+        "after": ".",
+        "parts": [
+          "a page",
+          "gets",
+          "in case",
+          "lost"
+        ],
+        "answer": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "reason": "in case の後ろは、備えておきたい可能性を述べます。"
+      },
+      {
+        "id": "order-4",
+        "prompt": "Did Maya meet the visiting researcher?",
+        "before": "She spoke with",
+        "after": ".",
+        "parts": [
+          "who studies",
+          "a scientist",
+          "coastal erosion"
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ],
+        "reason": "who 以下が直前の a scientist を説明します。"
+      },
+      {
+        "id": "order-5",
+        "prompt": "Are electronic copies acceptable?",
+        "before": "Only",
+        "after": "in the correct format.",
+        "parts": [
+          "they",
+          "if",
+          "submitted",
+          "are"
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "reason": "Only if で必要条件。受動態は are submitted。"
+      },
+      {
+        "id": "order-6",
+        "prompt": "Was the room large enough for the workshop?",
+        "before": "It was",
+        "after": ".",
+        "parts": [
+          "entire group",
+          "large enough",
+          "to seat",
+          "the"
+        ],
+        "answer": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "reason": "enough to + 動詞は「〜できるほど十分に」を表します。"
+      },
+      {
+        "id": "order-7",
+        "prompt": "Why couldn't you finish the experiment on Tuesday?",
+        "before": "The readings could not be recorded until",
+        "after": ".",
+        "parts": [
+          "replaced",
+          "the assistant",
+          "the battery",
+          "had"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "reason": "until 以下の出来事が、記録を取れるようになる条件です。"
+      },
+      {
+        "id": "order-8",
+        "prompt": "What should the department do with the empty classroom?",
+        "before": "I suggest",
+        "after": ".",
+        "parts": [
+          "into",
+          "a quiet study area",
+          "turning",
+          "it"
+        ],
+        "answer": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "reason": "suggest の後ろに動名詞を置き、turn A into B で変化を表します。"
+      }
+    ],
+    "email": [
+      {
+        "id": "email-projector",
+        "title": "授業用機材の変更依頼",
+        "seconds": 420,
+        "prompt": "Your group is giving a short presentation on Friday. You reserved a room, but the room has no projector. Write an email to the campus events coordinator.",
+        "requirements": [
+          "Explain why you need a projector.",
+          "Say which room and time you reserved.",
+          "Ask about two possible solutions."
+        ],
+        "example": "Dear Campus Events Coordinator,\n\nMy group has reserved Room B12 from 2 to 3 p.m. on Friday for a short class presentation. We have several diagrams that the audience needs to see, but the room listing says that B12 does not have a projector.\n\nCould we borrow a portable projector for that hour? If none is available, would it be possible to move the reservation to a room with a screen and a projector? We can keep the same time even if the room needs to change.\n\nThank you for your help.\n\nBest regards,\nA student presenter",
+        "checklist": [
+          "相手が予約を特定できる部屋番号と時間を書いた。",
+          "機材が必要な理由を具体的に伝えた。",
+          "お願いを2案提示し、丁寧に締めくくった。"
+        ],
+        "posts": []
+      },
+      {
+        "id": "email-feedback",
+        "title": "欠席した相談会のフォロー",
+        "seconds": 420,
+        "prompt": "You missed a writing center appointment because your previous class ran late. The essay draft is due next week. Write an email to your writing tutor.",
+        "requirements": [
+          "Apologize and briefly explain what happened.",
+          "Say which part of the draft you need help with.",
+          "Propose a new time or a way to get feedback."
+        ],
+        "example": "Dear Writing Tutor,\n\nI’m sorry I missed our appointment this afternoon. My previous class ran late, and I wasn’t able to get to the writing center before our session ended.\n\nMy draft is due next Wednesday. I’m having trouble connecting the examples in the second section to my main argument, so feedback on that section would be especially useful. Are you available on Monday after 3 p.m.? If your schedule is full, I could send the relevant paragraphs and two specific questions by email.\n\nThank you for your time, and I’m sorry for the inconvenience.\n\nBest regards,\nA student",
+        "checklist": [
+          "謝罪と理由が簡潔に書けた。",
+          "締切と、何について助言が欲しいかを具体的に示した。",
+          "候補時刻または別の方法を提示した。"
+        ],
+        "posts": []
+      }
+    ],
+    "discussion": [
+      {
+        "id": "discussion-library",
+        "title": "静かな学習場所と共同作業",
+        "seconds": 600,
+        "prompt": "Professor Ellis: Our university library can convert one floor into either a quiet study space or a group project area. Which option should the library choose, and why?",
+        "requirements": [
+          "State and support your position.",
+          "Respond to or build on a classmate’s idea.",
+          "Aim for at least 100 words."
+        ],
+        "example": "I would make the floor a quiet study space. Mina makes a good point that student groups need somewhere to meet, but groups can often use classrooms when classes have finished. Students who share a room or live on a busy street have fewer places where they can work without interruption. For example, a student preparing for an exam might have a free hour between classes but nowhere to read a difficult chapter carefully. I would also keep a few reservable group rooms on another floor. That would give teams somewhere to work while preserving a reliable quiet area for students who need it.",
+        "checklist": [
+          "冒頭で立場を明確にした。",
+          "他の学生の意見を踏まえ、自分の理由や具体例を加えた。",
+          "例と結論が同じ主張につながっている。"
+        ],
+        "posts": [
+          "Mina: The library should give groups more space. A room where people can talk openly would help students make better progress on team assignments.",
+          "Leo: Quiet areas are more valuable. Some students cannot work at home because they share their room with other people."
+        ]
+      },
+      {
+        "id": "discussion-deadlines",
+        "title": "課題の締切の柔軟性",
+        "seconds": 600,
+        "prompt": "Professor Rivera: Some instructors give every student one automatic 48-hour extension per semester. Should more courses offer this option?",
+        "requirements": [
+          "State and support your opinion.",
+          "Make a distinct contribution to the discussion.",
+          "Aim for at least 100 words."
+        ],
+        "example": "I support offering one short extension, provided that the policy is announced at the beginning of the course. Sam is right that instructors need time to grade, but a known maximum delay is easier to plan for than a series of individual requests. The policy could also be limited to assignments that do not affect anybody else’s work. For instance, I would allow an extension on an individual essay, but not on a draft that a partner must review the next day. This approach gives students some room to deal with unexpected problems while making it clear when a deadline must remain firm.",
+        "checklist": [
+          "賛否と条件を分かりやすい一文で示した。",
+          "別の意見に答え、自分の提案で議論を前に進めた。",
+          "根拠または例が質問の条件に結びついている。"
+        ],
+        "posts": [
+          "Aiko: I support it because unexpected events can disrupt even a student who usually starts early.",
+          "Sam: I worry that flexible deadlines would delay feedback and make it harder for teaching staff to plan their work."
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "response": [
+      [
+        "exam-response",
+        "依頼への返答",
+        [
+          "hold the door は、相手が通れるよう開けたままにしてもらう依頼です。"
+        ]
+      ],
+      [
+        "response-01",
+        "空席への返答",
+        [
+          "No の後の go ahead が、誰も座っていないので座ってよいという許可です。"
+        ]
+      ],
+      [
+        "response-03",
+        "提出の担当",
+        [
+          "I thought you were sending it は、自分では提出せず相手がすると思っていたという返答です。"
+        ]
+      ],
+      [
+        "response-04",
+        "指示への返答",
+        [
+          "already と fridge が、冷蔵する指示は実施済みだと伝えます。"
+        ]
+      ],
+      [
+        "response-05",
+        "借りる許可",
+        [
+          "Sure は許可で、just bring it back by lunch は返す条件です。"
+        ]
+      ]
+    ],
+    "conversation": [
+      [
+        "exam-conversation",
+        "予約の条件と代替案",
+        [
+          "最初に希望した部屋には電動工具に必要なコンセントが足りません。",
+          "実演を先に済ませてから上階に移るという代替案です。"
+        ]
+      ],
+      [
+        "conversation-02",
+        "予約の変更",
+        [
+          "there's a booking at three が延長できない理由です。",
+          "The tables should work と move downstairs から、先にスライドを確認してから移動すると分かります。"
+        ]
+      ],
+      [
+        "conversation-04",
+        "学内の道案内",
+        [
+          "I mean の後で、図書館の裏にある新棟だと言い直します。",
+          "it circles the dorms が、バスは遠回りなので徒歩がよい理由です。"
+        ]
+      ]
+    ],
+    "announcement": [
+      [
+        "exam-announcement",
+        "学習相談の受付変更",
+        [
+          "予約済みの学生には、確認メールを持参するよう案内しています。",
+          "only if の条件があるため、受付で名前を記入しても相談できるとは限りません。"
+        ]
+      ],
+      [
+        "announcement-01",
+        "実習場所の変更",
+        [
+          "the path beside the pond is closed for repairs が集合場所変更の理由です。",
+          "the site and time of collection の両方がラベルにあるか確認します。"
+        ]
+      ],
+      [
+        "announcement-02",
+        "臨時案内",
+        [
+          "board on Pine Avenue が乗り場の変更です。出発時刻はそのままです。",
+          "unless a station notice says … が、予定より早く通常の乗り場に戻る条件です。"
+        ]
+      ]
+    ],
+    "academic": [
+      [
+        "exam-academic",
+        "認知心理学の講義",
+        [
+          "場面の手がかりが記憶の取り出し方に作用するというテーマです。",
+          "身近な例で文脈依存記憶という用語を導入しています。",
+          "騒音・気の散りやすさの差は比較結果を説明する別の要因です。",
+          "practice retrieving the material in several settings が勧めている行動です。"
+        ]
+      ],
+      [
+        "academic-01",
+        "都市の気温と体感",
+        [
+          "冒頭の体感差を起点に、樹木の冷却の仕組みと測り方を説明します。",
+          "intercept sunlight before it reaches the pavement が、舗装面に届くエネルギーが減る根拠です。",
+          "測る場所と時刻が同時に違うと、樹木だけの効果を特定できないという例です。",
+          "record … separately は、表面温度と気温が別のことを測るためです。"
+        ]
+      ],
+      [
+        "academic-02",
+        "水質の変化",
+        [
+          "物理的な沈殿と生物学的な硝酸イオン除去を対比し、測り方まで扱います。",
+          "whereas の後に、土砂が沈んでも溶けた硝酸イオンが残ることが示されます。",
+          "微生物が酸素の代わりに硝酸イオンを使い、条件がそろうと窒素ガスに変えます。",
+          "流量も分からないと、単なる希釈と流出総量の減少を区別できません。"
+        ]
+      ],
+      [
+        "academic-04",
+        "夜の生態系",
+        [
+          "人工照明が夜間の花の訪問と受粉に与えうる影響が主題です。",
+          "carry pollen as they move from flower to flower が根拠です。",
+          "離れた商店街と草地では変数が多く、照明だけを比べられません。",
+          "wind and rain also affect how much insects fly が複数夜観察する理由です。"
+        ]
+      ]
+    ]
+  }
+}

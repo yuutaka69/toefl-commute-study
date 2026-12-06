@@ -1,0 +1,203 @@
+{
+  "items": [
+    {
+      "id": "exam-response",
+      "category": "response",
+      "title": "依頼への返答",
+      "segments": [
+        {
+          "speaker": "学生",
+          "voice": "en-US-JennyNeural",
+          "en": "Could you hold the door for me?",
+          "ja": "ドアを押さえていてもらえますか？"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "It closes at noon.",
+            "Sure, take your time.",
+            "I found it on the desk.",
+            "I didn't bring the key."
+          ],
+          "answer": 1,
+          "reason": "hold the door は、相手が通れるよう開けたままにしてもらう依頼です。"
+        }
+      ],
+      "audio": "audio/exam/exam-response.mp3"
+    },
+    {
+      "id": "exam-conversation",
+      "category": "conversation",
+      "title": "予約の条件と代替案",
+      "segments": [
+        {
+          "speaker": "学生",
+          "voice": "en-US-AndrewNeural",
+          "en": "Hi, I'm planning a repair workshop for our student club. Can we use the room next to the café?",
+          "ja": "こんにちは。学生クラブで修理のワークショップを計画しています。カフェの隣の部屋を使えますか？"
+        },
+        {
+          "speaker": "職員",
+          "voice": "en-GB-SoniaNeural",
+          "en": "You can meet there, but that room doesn't have enough outlets for power tools.",
+          "ja": "集まることはできますが、その部屋には電動工具を使うためのコンセントが十分にありません。"
+        },
+        {
+          "speaker": "学生",
+          "voice": "en-US-AndrewNeural",
+          "en": "We only need power for the demonstrations. Is the workshop in the basement available?",
+          "ja": "電源が必要なのは実演だけです。地下の作業室は空いていますか？"
+        },
+        {
+          "speaker": "職員",
+          "voice": "en-GB-SoniaNeural",
+          "en": "It is, but someone from Facilities needs to be there. I'll check whether anyone can stay until six.",
+          "ja": "空いていますが、施設担当者の立ち会いが必要です。6時まで残れる人がいるか確認します。"
+        },
+        {
+          "speaker": "学生",
+          "voice": "en-US-AndrewNeural",
+          "en": "Thanks. If nobody can stay, we can do the demonstrations first and move upstairs afterward.",
+          "ja": "ありがとうございます。誰も残れないなら、実演を先に済ませて、その後で上の階に移れます。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the employee mention the outlets?",
+          "options": [
+            "To explain why the café is closed",
+            "To explain a limitation of the requested room",
+            "To suggest using fewer tables",
+            "To ask the student to test the equipment"
+          ],
+          "answer": 1,
+          "reason": "最初に希望した部屋には電動工具に必要なコンセントが足りません。"
+        },
+        {
+          "prompt": "What does the student suggest if no employee can stay until six?",
+          "options": [
+            "Cancel the demonstrations",
+            "Ask the café to stay open",
+            "Finish the demonstrations before changing rooms",
+            "Move the event to another day"
+          ],
+          "answer": 2,
+          "reason": "実演を先に済ませてから上階に移るという代替案です。"
+        }
+      ],
+      "audio": "audio/exam/exam-conversation.mp3"
+    },
+    {
+      "id": "exam-announcement",
+      "category": "announcement",
+      "title": "学習相談の受付変更",
+      "segments": [
+        {
+          "speaker": "案内係",
+          "voice": "en-AU-NatashaNeural",
+          "en": "A reminder for anyone visiting the writing center this afternoon. The online booking system is temporarily unavailable. If you already have an appointment, come at your usual time with a copy of your confirmation email. If you still need an appointment, stop by the front desk and add your name to the list. Tutors will see students on that list only if a scheduled appointment ends early or a student does not arrive.",
+          "ja": "今日の午後、ライティングセンターに来る方へお知らせです。オンライン予約システムが一時的に使えません。予約済みの方は、確認メールを持って予約時刻に来てください。これから予約したい方は受付で名前をリストに記入してください。予定の相談が早く終わるか、予約者が来ない場合に限り、講師がリストに載っている方に対応します。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What should students with confirmed appointments bring?",
+          "options": [
+            "A copy of the confirmation email",
+            "A completed signup form",
+            "A printed copy of the schedule",
+            "A list of available tutors"
+          ],
+          "answer": 0,
+          "reason": "予約済みの学生には、確認メールを持参するよう案内しています。"
+        },
+        {
+          "prompt": "What does the speaker imply about joining the list?",
+          "options": [
+            "It guarantees a session before noon.",
+            "It requires using the online system first.",
+            "It is only open to students who already have appointments.",
+            "It does not guarantee that a tutor will be available."
+          ],
+          "answer": 3,
+          "reason": "only if の条件があるため、受付で名前を記入しても相談できるとは限りません。"
+        }
+      ],
+      "audio": "audio/exam/exam-announcement.mp3"
+    },
+    {
+      "id": "exam-academic",
+      "category": "academic",
+      "title": "認知心理学の講義",
+      "segments": [
+        {
+          "speaker": "講師",
+          "voice": "en-US-AriaNeural",
+          "en": "Have you ever walked into a room, forgotten why you went there, and then remembered as soon as you returned to your desk? Psychologists use the term context-dependent memory for cases in which cues from the surroundings help us retrieve something we learned or intended to do. The setting does not contain the answer, of course. Instead, features of the setting can serve as reminders that help bring it to mind.",
+          "ja": "部屋に入ってなぜ来たか忘れ、机に戻った途端に思い出したことはありますか。心理学では、周囲の手がかりが、学んだことやしようとしていたことを思い出しやすくする現象を、文脈依存記憶と呼びます。もちろん環境そのものに答えがあるわけではありません。環境の特徴が、思い出すきっかけになるのです。"
+        },
+        {
+          "speaker": "講師",
+          "voice": "en-US-AriaNeural",
+          "en": "To study this effect, imagine that one group learns a list of unfamiliar words in a small library room. Later, half the group takes a memory test in that same room, while the others take it in a different room. If the first group remembers more words, the rooms may have made a difference. But we would want to make sure that the second room was not noisier or more distracting.",
+          "ja": "この効果を調べるとして、あるグループが図書館の小さな部屋で、知らない単語のリストを覚える場面を想像してください。後で半数が同じ部屋で記憶テストを受け、残りは別の部屋で受けます。前者がより多くの単語を覚えていれば、部屋が結果に影響した可能性があります。ただし、後者の部屋の方がうるさい、あるいは気が散りやすいということがなかったか確かめたいところです。"
+        },
+        {
+          "speaker": "講師",
+          "voice": "en-US-AriaNeural",
+          "en": "So, should you always study in the room where you will take your exam? That is rarely practical. A more useful idea is to practice retrieving the material in several settings. If you can recall an idea at home and again at the library, you have evidence that you can bring it to mind even when the original surroundings are missing.",
+          "ja": "では、試験を受ける部屋でいつも勉強すべきでしょうか。それはたいてい現実的ではありません。むしろ、さまざまな環境で内容を思い出す練習をする方が実用的です。家でも図書館でも同じ考えを思い出せるなら、最初に学んだ環境がなくても思い出せることが分かります。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the main topic of the talk?",
+          "options": [
+            "Why rooms are difficult to remember",
+            "How surroundings can affect the retrieval of information",
+            "How sleep changes vocabulary learning",
+            "Why libraries are the best places to study"
+          ],
+          "answer": 1,
+          "reason": "場面の手がかりが記憶の取り出し方に作用するというテーマです。"
+        },
+        {
+          "prompt": "Why does the speaker begin with the example of forgetting something after entering a room?",
+          "options": [
+            "To introduce an everyday illustration of the phenomenon",
+            "To explain how to design a quiet library",
+            "To argue that people should take fewer notes",
+            "To describe the result of the experiment"
+          ],
+          "answer": 0,
+          "reason": "身近な例で文脈依存記憶という用語を導入しています。"
+        },
+        {
+          "prompt": "Why should the researchers consider how noisy each room is?",
+          "options": [
+            "To decide which word list is more difficult",
+            "To help participants memorize words faster",
+            "To rule out a different explanation for the results",
+            "To determine whether there are enough participants"
+          ],
+          "answer": 2,
+          "reason": "騒音・気の散りやすさの差は比較結果を説明する別の要因です。"
+        },
+        {
+          "prompt": "What does the speaker suggest doing when preparing for an exam?",
+          "options": [
+            "Choose words related to the exam room",
+            "Practice only in the first location",
+            "Change rooms immediately before the exam",
+            "Try recalling what you studied in more than one place"
+          ],
+          "answer": 3,
+          "reason": "practice retrieving the material in several settings が勧めている行動です。"
+        }
+      ],
+      "audio": "audio/exam/exam-academic.mp3"
+    }
+  ]
+}

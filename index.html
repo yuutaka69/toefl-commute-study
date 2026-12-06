@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#163c33" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#152823" media="(prefers-color-scheme: dark)">
+  <title>TOEFL Shadowing</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script src="exam.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="shell top-inner">
+    <a class="brand" href="./">TOEFL <span>Shadowing</span></a>
+    <span class="goal">目標 4.5 / 90</span>
+  </div></header>
+  <main class="shell">
+    <nav id="study-modes" class="study-modes" aria-label="学習モード">
+      <button type="button" data-study="shadowing" aria-pressed="true">シャドーイング</button>
+      <button type="button" data-study="listening" aria-pressed="false">Listening</button>
+      <button type="button" data-study="speaking" aria-pressed="false">Speaking</button>
+      <button type="button" data-study="reading" aria-pressed="false">Reading</button>
+      <button type="button" data-study="writing" aria-pressed="false">Writing</button>
+    </nav>
+    <nav id="commute-modes" class="study-modes commute-modes" aria-label="通勤モード">
+      <button type="button" data-study="commute-am" aria-pressed="false">朝通勤 <span>20分</span></button>
+      <button type="button" data-study="commute-pm" aria-pressed="false">夜通勤 <span>20分</span></button>
+    </nav>
+    <details class="guide daily-plan">
+      <summary>直前対策の学習メニュー · 60〜90分</summary>
+      <ol>
+        <li><b>15分</b> シャドーイング。台本なし → 英文確認 → 音声をまねる</li>
+        <li><b>10分</b> Listening。1回で聞き、目的と根拠を確認</li>
+        <li><b>10分</b> Speaking。復唱7文と面接4問</li>
+        <li><b>10分</b> Reading。語句補完・実用文・学術文</li>
+        <li><b>15分</b> Writing。語順整序とメールまたは議論</li>
+        <li><b>＋15〜30分</b> 別セットか、間違えた問題の解き直し</li>
+      </ol>
+      <p class="commute-note">朝・夜の通勤40分も学習時間に含めるなら、自宅の20〜50分は発話、記述、シャドーイングを優先。</p>
+    </details>
+    <section id="shadowing-view" aria-label="シャドーイング">
+    <section class="intro" aria-labelledby="day-title">
+      <nav id="days" class="days" aria-label="学習日"></nav>
+      <h1 id="day-title">Day 1</h1>
+      <details class="guide">
+        <summary>シャドーイングを中心に行う日のガイド · 60分</summary>
+        <ol>
+          <li><b>5分</b> スクリプトなしで聞く</li>
+          <li><b>10分</b> 英文と意味を確認</li>
+          <li><b>15分</b> 音声と同時に読む</li>
+          <li><b>15分</b> 音声を少し遅れてまねる</li>
+          <li><b>10分</b> Listen and Repeat</li>
+          <li><b>5分</b> Interview</li>
+        </ol>
+      </details>
+    </section>
+    <p id="day-status" role="status"></p>
+    <div id="workspace" class="workspace" hidden>
+      <section class="player panel" aria-label="音声プレイヤー">
+        <div class="track-header">
+          <p class="track-type" id="track-type"></p>
+          <h2 id="track-title"></h2>
+        </div>
+        <p class="context" id="context" hidden></p>
+        <div id="interview" class="interview" hidden>
+          <div id="interview-questions" class="question-tabs" role="group" aria-label="面接の質問番号"></div>
+          <div class="interview-mode" role="group" aria-label="面接音声">
+            <button id="listen-question" type="button">質問を再生</button>
+            <button id="listen-answer" type="button">回答例を再生</button>
+          </div>
+          <p id="timer"></p>
+          <p id="timer-notice" class="sr-only" role="status"></p>
+        </div>
+        <audio id="audio" preload="metadata"></audio>
+        <label class="sr-only" for="seek">再生位置</label>
+        <input id="seek" type="range" min="0" max="0" step="0.01" value="0" disabled>
+        <div class="times"><span id="elapsed">0:00</span><span id="duration">0:00</span></div>
+        <div class="transport" role="group" aria-label="再生操作">
+          <button id="previous" type="button" aria-label="前の教材">‹</button>
+          <button id="back" type="button" aria-label="5秒戻る">−5<span>秒</span></button>
+          <button id="play" class="play" type="button" aria-label="再生">▶</button>
+          <button id="forward" type="button" aria-label="5秒進む">+5<span>秒</span></button>
+          <button id="next" type="button" aria-label="次の教材">›</button>
+        </div>
+        <div class="settings">
+          <label>再生速度
+            <select id="rate"><option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1">1.0×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option></select>
+          </label>
+          <label>リピート
+            <select id="repeat"><option value="1">1回</option><option value="3">3回</option><option value="5">5回</option><option value="infinite">無限</option></select>
+          </label>
+          <label class="autoplay"><input id="autoplay" type="checkbox"> 次を自動再生</label>
+        </div>
+        <p id="audio-status" role="status"></p>
+        <div class="reading">
+          <div class="reading-controls" role="group" aria-label="スクリプトの表示">
+            <button id="english-toggle" type="button">英文</button>
+            <button id="japanese-toggle" type="button">日本語訳</button>
+            <label id="follow-control" hidden><input id="follow-transcript" type="checkbox" checked> 英文を追従</label>
+          </div>
+          <div id="transcript" class="transcript" hidden></div>
+          <details id="practice" class="practice" hidden>
+            <summary>理解チェック</summary>
+            <div id="practice-body"></div>
+          </details>
+        </div>
+      </section>
+      <section class="library panel" aria-labelledby="materials-title">
+        <div class="library-title"><h2 id="materials-title">教材</h2><span id="count"></span></div>
+        <label class="category">カテゴリ<select id="category"></select></label>
+        <ol id="materials" class="materials"></ol>
+      </section>
+    </div>
+    </section>
+    <section id="exam-view" class="exam-view" aria-labelledby="exam-heading" hidden>
+      <h1 id="exam-heading"></h1>
+      <p id="exam-intro" class="exam-intro"></p>
+      <div id="commute-controls" hidden></div>
+      <div id="exam-tasks" class="exam-tasks" role="group" aria-label="出題形式"></div>
+      <div id="exam-body" class="panel exam-panel"></div>
+    </section>
+  </main>
+</body>
+</html>
