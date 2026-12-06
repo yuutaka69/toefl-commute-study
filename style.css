@@ -390,6 +390,18 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
 .exam-status:not(:empty), .exam-result { font-weight: 720; color: var(--accent); margin-top: .35rem; }
 .exam-reason, .exam-word-count { color: var(--muted); font-size: .88rem; }
 .exam-script { margin: .65rem 0; }
+.listening-transcript { margin-block: .5rem; }
+.listening-transcript summary { min-height: 44px; display: list-item; align-content: center; }
+.listening-lines {
+  max-height: min(40dvh, 19rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 .35rem;
+}
+.listening-lines .exam-script + .exam-script {
+  border-top: 1px solid var(--border);
+  padding-top: .6rem;
+}
 .exam-blank { display: inline-block; }
 .exam-blank input {
   margin-left: .08rem;
@@ -399,7 +411,16 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
   border: 1px solid var(--border);
   border-radius: .28rem;
 }
-.exam-blank input.exam-incorrect { outline: 2px solid #cb7944; }
+.cloze-correct, .cloze-correction { border-radius: .2rem; }
+.cloze-correct { background: var(--tint); }
+.cloze-correction { text-decoration: underline 2px #cb7944; text-underline-offset: .2em; }
+.reading-translation {
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: .8rem;
+  margin-block: 1rem;
+  line-height: 1.7;
+}
+.reading-translation p { margin-block: .65rem; white-space: pre-line; }
 .exam-correct { background: var(--tint); outline: 1px solid var(--accent); }
 .exam-order-line { min-height: 44px; align-items: center; margin-block: .35rem; }
 .exam-order-line button { background: var(--tint); }

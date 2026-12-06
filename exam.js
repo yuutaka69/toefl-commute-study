@@ -47,6 +47,7 @@
   let mode = "shadowing";
   let task = "";
   let variant = 0;
+  let examDay = 1;
   let revision = 0;
   let media = null;
   let interval = null;
@@ -54,12 +55,13 @@
   let audioData = null;
   let baseAudioRequest = null;
   let extraAudioRequest = null;
+  const dailyAudioRequests = new Map();
   let commute = null;
   let commuteInterval = null;
   let offlineRegistration = null;
   let activeRecording = null;
   const packCache = "toefl-commute-v1";
-  const packResources = ["./", "style.css?v=speaking2", "app.js?v=speaking2", "exam.js?v=speaking2", "data/exam.json", "data/exam-listening.json",
+  const packResources = ["./", "style.css?v=reading-ja", "app.js?v=speaking2", "exam.js?v=reading-ja", "data/exam.json", "data/exam-listening.json",
     "data/day01.json", "audio/day01/manifest.json", "audio/exam/manifest.json"];
 
   function button(label, fn, primary = false) {
@@ -140,8 +142,26 @@
         });
     }
     const [base, extra] = await Promise.all([baseAudioRequest, includeListening ? extraAudioRequest : null]);
-    audioData = {...audioData, ...base, ...extra};
-    return audioData;
+    return {...base, ...extra};
+  }
+
+  function getDailyAudio(number) {
+    if (!dailyAudioRequests.has(number)) {
+      const code = "day" + String(number).padStart(2, "0");
+      const request = Promise.all([getJSON("data/" + code + ".json"), getJSON("audio/" + code + "/manifest.json")])
+        .then(([day, manifest]) => {
+          if (day.day !== number || !day.items.every(item => {
+            const files = item.pairs?.flatMap(pair => [pair.questionAudio, pair.answerAudio]) || [item.audio];
+            return files.every(path => manifest.tracks[path]?.seconds > 0);
+          })) throw new Error("Incomplete Day " + number);
+          return {day, manifest};
+        }).catch(error => {
+          dailyAudioRequests.delete(number);
+          throw error;
+        });
+      dailyAudioRequests.set(number, request);
+    }
+    return dailyAudioRequests.get(number);
   }
 
   function mediaUrl(path) {
@@ -199,23 +219,43 @@
       element.setAttribute("aria-pressed", String(key === task));
       return element;
     }));
-    body.append(make("p", "教材を読み込み中…"));
+    const audioMode = mode === "speaking" || mode === "listening";
+    if (audioMode) {
+      const label = make("label", "学習日", "exam-variant");
+      const select = make("select");
+      select.setAttribute("aria-label", "学習日");
+      for (let number = 1; number <= 7; number++) select.add(new Option("Day " + number, number));
+      select.value = examDay;
+      select.addEventListener("change", () => {
+        examDay = Number(select.value);
+        variant = 0;
+        void render();
+        body.querySelector(".exam-variant select")?.focus();
+      });
+      label.append(select);
+      body.append(label);
+    }
+    const loading = make("p", "教材を読み込み中…");
+    body.append(loading);
     try {
       if (!practiceData) practiceData = await getJSON("data/exam.json");
       if (request !== revision) return;
-      if (mode === "speaking" || mode === "listening") await getAudioData(mode === "listening");
+      const weekDay = audioMode && examDay > 1;
+      const daily = weekDay ? await getDailyAudio(examDay) : audioMode ? await getAudioData(mode === "listening") : null;
       if (request !== revision) return;
 
-      body.replaceChildren();
+      loading.remove();
+      if (daily) audioData = {...audioData, ...daily};
       if (mode === "writing" && task === "order") {
         renderOrder(practiceData.writing.order);
         return;
       }
-      const items = mode === "speaking" ? spokenSets[task] : practiceData[mode][task];
+      const items = weekDay ? daily.day.items.filter(item => item.category === task).map(item => [item.id, item.title])
+        : mode === "speaking" ? spokenSets[task] : practiceData[mode][task];
       const selected = items[variant];
       if (!selected) throw new Error("Missing exercise");
       addVariant(items);
-      if (mode === "speaking" || mode === "listening") {
+      if (audioMode) {
         const item = listeningItem(selected[0]);
         if (!item) throw new Error("Missing lesson");
         if (mode === "listening") renderListening(item, selected[2]);
@@ -227,8 +267,11 @@
         renderWriting(selected);
       }
     } catch {
-      if (request === revision) body.replaceChildren(make("p", "教材を読み込めません。接続を確認してから再試行してください。"),
-        button("再読み込み", () => void render()));
+      if (request === revision) {
+        loading.remove();
+        body.append(make("p", "教材を読み込めません。接続を確認してから再試行してください。"),
+          button("再読み込み", () => void render()));
+      }
     }
   }
 
@@ -333,11 +376,12 @@
     controls.replaceChildren();
     body.append(make("p", "教材を読み込み中…"));
     try {
-      await Promise.all([
+      const [, dailyAudio] = await Promise.all([
         practiceData ? null : getJSON("data/exam.json").then(data => { practiceData = data; }),
         getAudioData(true),
       ]);
       if (request !== revision) return;
+      audioData = dailyAudio;
       body.replaceChildren();
       if (!step) {
         session.deadline = null;
@@ -406,11 +450,12 @@
     }
     const label = make("label", "教材", "exam-variant");
     const select = make("select");
+    select.setAttribute("aria-label", "教材");
     items.forEach((item, index) => select.add(new Option(Array.isArray(item) ? item[1] : item.title, index)));
     select.value = variant;
     select.addEventListener("change", () => {
       variant = Number(select.value);
-      void render().then(() => body.querySelector(".exam-variant select")?.focus());
+      void render().then(() => body.querySelector(".exam-variant:last-of-type select")?.focus());
     });
     label.append(select);
     body.append(label);
@@ -498,21 +543,20 @@
       input.setAttribute("aria-label", "空欄 " + (index + 1) + " · " + prefix + "で始まる語");
       label.append(input);
       paragraph.append(label);
-      inputs.push({input, prefix, answer});
+      inputs.push({label, input, prefix, answer});
     });
     parent.append(paragraph);
     return () => {
       let total = 0;
-      const wrong = [];
-      inputs.forEach(({input, prefix, answer}, index) => {
+      inputs.forEach(({label, input, prefix, answer}) => {
         const correct = input.value.trim().toLowerCase() === answer.toLowerCase();
         total += Number(correct);
-        if (!correct) wrong.push((index + 1) + ". " + prefix + answer);
-        input.classList.add(correct ? "exam-correct" : "exam-incorrect");
-        input.disabled = true;
+        const word = english("strong", prefix + answer, correct ? "cloze-correct" : "cloze-correction");
+        word.title = correct ? "正解" : "入力した文字: " + (input.value.trim() || "未回答");
+        label.replaceWith(word);
       });
       const result = status();
-      result.textContent = "正解 " + total + " / " + inputs.length + (wrong.length ? " · 復習 " + wrong.join(" / ") : "");
+      result.textContent = "正解 " + total + " / " + inputs.length;
       parent.prepend(result);
     };
   }
@@ -527,7 +571,16 @@
       content.append(block(exercise.passage));
       finish = choices(exercise.questions, content);
     }
-    makeTimed(exercise.seconds, content, finish);
+    makeTimed(exercise.seconds, content, () => {
+      finish();
+      if (exercise.translation) {
+        const translation = make("section", "", "reading-translation");
+        translation.lang = "ja";
+        translation.append(make("h3", "本文の和訳"),
+          ...exercise.translation.split("\n\n").map(paragraph => make("p", paragraph)));
+        content.querySelector(".exam-passage").after(translation);
+      }
+    });
   }
 
   function renderOrder(exercises) {
@@ -620,19 +673,23 @@
   }
 
   function listeningTranscript(item) {
-    const script = make("details", "", "practice");
+    const script = make("details", "", "practice listening-transcript");
     script.append(make("summary", "英文と日本語訳"));
+    const lines = make("div", "", "listening-lines");
+    lines.tabIndex = 0;
     item.segments.forEach(segment => {
       const pair = make("div", "", "exam-script");
       pair.append(english("p", segment.en), make("p", segment.ja, "exam-reason"));
-      script.append(pair);
+      lines.append(pair);
     });
+    script.append(lines);
     return script;
   }
 
   function renderListening(item, reasons) {
     const note = status();
     const content = make("div");
+    const script = listeningTranscript(item);
     const time = make("p", "", "exam-clock");
     time.setAttribute("role", "timer");
     const check = choices(item.questions, content, reasons);
@@ -641,8 +698,11 @@
       if (time.textContent !== "時間終了") time.textContent = "回答終了";
       submit.hidden = true;
       check();
-      body.append(listeningTranscript(item), nextOrRetry());
+      replay.hidden = false;
+      body.append(nextOrRetry());
     }
+    const replay = modelButton("復習でもう一度聞く", item.audio, note);
+    replay.hidden = true;
     const sound = setupAudio(item.audio);
     const start = button("音声を1回だけ再生", () => {
       start.disabled = true;
@@ -664,7 +724,7 @@
     const submit = button("答え合わせ", finish, true);
     content.hidden = true;
     submit.hidden = true;
-    body.append(start, note, time, content, submit);
+    body.append(script, start, replay, note, time, content, submit);
   }
 
   function attachRecorder(host, config) {

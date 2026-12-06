@@ -1,0 +1,1003 @@
+{
+  "day": 6,
+  "title": "地学・天文学と観測データ",
+  "items": [
+    {
+      "id": "day06-academic-01",
+      "day": 6,
+      "category": "academic",
+      "title": "Reading a landscape built by ice",
+      "focus": "地形から過去の過程を推測する",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day06/academic-01.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AndrewNeural",
+          "en": "A visitor hiking across a broad mountain valley might notice boulders that look nothing like the rock in the nearby cliffs. One explanation is that a glacier carried them from another part of the mountain range. Ice moves slowly under its own weight and can transport pieces of rock over considerable distances. When the glacier melts, some of the rock remains where the ice left it. Geologists can compare a boulder with rocks exposed farther up the valley. But the boulder is only one clue. They also look for scratches on bedrock, deposits containing a mixture of particle sizes, and regional patterns in the positions of similar boulders. A large flood can carry heavy stones too, which is why the presence of one large stone cannot settle the question. If scratches and deposits independently suggest movement in the same direction, the case for ice is stronger. In this way, a landscape can serve as a record of a process that is no longer directly visible. The geologist's job is to explain several different features with a history that fits all the evidence.",
+          "ja": "幅広い山間の谷で、近くの崖とは全く違う巨石を見ることがあります。氷河が山地の別の場所から運んだ可能性があります。氷は自重でゆっくり動き、岩を遠くへ運べます。溶けた場所には岩が残ります。地質学者は巨石と谷の上方に露出する岩を比べられますが、石一つは手がかりの一つにすぎません。基盤岩の擦り傷、粒の大きさが混ざる堆積物、似た巨石の広域の位置関係も調べます。大洪水でも重い石を運べるため、一個だけでは決まりません。擦り傷と堆積物が別々に同じ移動方向を示せば、氷の説明がより有力です。地形は直接見られなくなった過程の記録になり、地質学者は複数の特徴を全証拠に合う来歴で説明します。",
+          "gloss": [
+            {
+              "en": "under its own weight",
+              "ja": "自重によって"
+            },
+            {
+              "en": "bedrock",
+              "ja": "基盤岩"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why could the boulders look unlike nearby cliffs?",
+          "options": [
+            "The bedrock cannot change in appearance",
+            "The stones were heated at the valley floor",
+            "Local cliffs are always younger than stones",
+            "Moving ice may have brought them from elsewhere"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why does the lecturer mention floods?",
+          "options": [
+            "To present another mechanism for moving large stones",
+            "To explain how ice increases its weight",
+            "To show that scratches occur only in water",
+            "To illustrate that all valleys once held lakes"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What would make the glacier explanation stronger?",
+          "options": [
+            "A photograph of one stone",
+            "A survey that ignores nearby cliffs",
+            "More stones made of local rock alone",
+            "Different clues pointing to the same movement"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What general practice is illustrated?",
+          "options": [
+            "Measuring how floods affect current villages",
+            "Testing a historical explanation against multiple features",
+            "Reading a glacier's age from its color",
+            "Finding all the rocks that have moved"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 182
+    },
+    {
+      "id": "day06-academic-02",
+      "day": 6,
+      "category": "academic",
+      "title": "Detecting a planet through a change in starlight",
+      "focus": "観測値と推論",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day06/academic-02.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AvaNeural",
+          "en": "Most planets orbiting distant stars are difficult to photograph directly. The star appears much brighter, and from Earth the two objects can look very close together. One technique begins by measuring the star's brightness repeatedly. If the orbit lies in a suitable direction, the planet will pass between us and the star and block a small fraction of its light. Astronomers look for a dip in a series of measurements, then wait to see whether a similar dip returns. A regular interval can provide evidence about the time the planet takes to go around the star. Still, several other events can produce a change in brightness. A pair of stars that pass in front of each other can create a similar signal, especially if another star appears nearby in the same image. Researchers may therefore collect additional observations before claiming a planet. It is also important to recognize a limitation of the method. If a planet never crosses the face of its star from our viewpoint, it will not cause such a dip. A record with no detectable change cannot rule out planets altogether.",
+          "ja": "遠方の恒星を回る惑星は、恒星の方がはるかに明るく地球からは近接して見えるため、直接撮影しにくいものが多くあります。恒星の明るさを繰り返し測る方法があります。軌道の向きが適切なら惑星が手前を通り、光の一部を遮ります。明るさの一時的低下を探し、同様の低下が再発するか待ちます。規則的な間隔は公転周期の手がかりです。ただ別の現象も変化を起こします。二つの恒星が互いの手前を通過すると、特に画像で他の星と近いときには似た信号を出すので、確認観測を行う場合があります。またこちらから見て恒星の前を通らない惑星はこの低下を起こしません。変化が検出されなくてもその恒星に惑星がある可能性までは否定できません。",
+          "gloss": [
+            {
+              "en": "block a small fraction",
+              "ja": "ごく一部を遮る"
+            },
+            {
+              "en": "rule out",
+              "ja": "可能性を否定する"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the method monitor?",
+          "options": [
+            "The number of stars in a region",
+            "Changes in light received from a star",
+            "The shape of the planet's surface",
+            "The temperature of Earth's atmosphere"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What can the interval between repeated dips suggest?",
+          "options": [
+            "Its orbital period",
+            "Its distance from Earth",
+            "Its mass directly",
+            "The color of the planet"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why might another observation be necessary?",
+          "options": [
+            "The telescope records no brightness at all",
+            "Every orbit changes between observations",
+            "Planets are hotter than stars",
+            "An eclipsing pair of stars can mimic a planet's signal"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "When could a planet escape this detection method?",
+          "options": [
+            "When a star is bright enough to measure",
+            "When it creates a dip of measurable size",
+            "When it never crosses the star from our viewpoint",
+            "When its orbit is perfectly regular"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 184
+    },
+    {
+      "id": "day06-academic-03",
+      "day": 6,
+      "category": "academic",
+      "title": "A weather station that records its surroundings",
+      "focus": "測定条件が変わるときの注意",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day06/academic-03.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "en": "A town has kept temperature records at a small weather station for several decades. When researchers look at the annual averages, they notice a sudden rise beginning in a particular year. Before attributing the entire change to a warming climate, they examine the history of the station. It turns out that the equipment was moved from an open field to a courtyard beside a large paved surface. The air there can be affected by the extra heat stored and released by pavement. A site change might therefore have introduced a break into the series. One approach is to compare the station with nearby stations that did not move at that time. If the neighboring records rise gradually while the relocated station jumps, the difference points toward a local influence. This comparison does not prove that regional warming is absent. It helps distinguish a broader trend from a measurement change. For that reason, archives need more than a column of temperatures. Records of dates, instruments, and locations can be essential for deciding whether measurements collected years apart are directly comparable.",
+          "ja": "町が数十年観測した年平均気温がある年に急上昇しました。気候の温暖化だけに帰する前に観測所の来歴を調べると、機器が野原から広い舗装面そばの中庭へ移っていました。舗装の蓄熱と放熱で空気が影響を受け、移転で系列に段差が入ったかもしれません。同時期に移転しなかった近隣局と比べ、近隣は徐々に上がるのに当該局だけ急変なら局地的影響が疑われます。地域の温暖化がないと証明するのではなく、広い傾向と測定条件の変化を区別できます。気温の列だけでなく、日付・機器・場所の記録が、年を隔てた測定を直接比較できるかの判断に重要です。",
+          "gloss": [
+            {
+              "en": "attributing",
+              "ja": "原因とみなすこと"
+            },
+            {
+              "en": "directly comparable",
+              "ja": "直接比較できる"
+            }
+          ],
+          "rate": "-4%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why look up the history of the station?",
+          "options": [
+            "To learn when the town was founded",
+            "To find the field's owner",
+            "To investigate a possible change in measurement conditions",
+            "To compute the station's electricity bill"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "How might pavement influence the record?",
+          "options": [
+            "It blocks all wind for miles",
+            "It causes the thermometer to display the wrong units",
+            "It stores and releases heat near the instrument",
+            "It produces fewer rainstorms"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What result supports a local effect?",
+          "options": [
+            "Every station shows the same jump",
+            "All records gradually decline",
+            "The town opens more stations",
+            "Only the relocated station shows an abrupt jump"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why preserve instrument and location records?",
+          "options": [
+            "They help determine whether old and new measurements can be compared",
+            "They replace temperature measurements",
+            "They identify which town is largest",
+            "They guarantee the same climate everywhere"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 179
+    },
+    {
+      "id": "day06-academic-04",
+      "day": 6,
+      "category": "academic",
+      "title": "How a core sample records a coastline",
+      "focus": "年代順と複数の証拠",
+      "theme": "academic",
+      "level": "C1",
+      "audio": "audio/day06/academic-04.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Scientists studying a former coastline sometimes remove a narrow column of sediment from the ground. If the layers have remained largely undisturbed, deeper material is generally older than material near the top. A core may contain dark sediment rich in plant matter below a layer of light sand. That contrast suggests a change in the environment, but color alone cannot identify what happened. The sand might have been carried inland during a coastal storm or deposited gradually as local conditions changed. Researchers check for clues such as the size of the grains, the sharpness of boundaries, and the kinds of microscopic remains in the sediment. A sudden layer of coarse grains containing marine material may support an interpretation involving a short episode of flooding from the sea. Nearby cores can then help determine whether the same deposit occurs over a wide area or just in a local hollow. Estimating when the layer formed adds another check. Dating organic material just above and below a deposit can constrain its age. Several lines of evidence help researchers distinguish a brief event from a slower shift.",
+          "ja": "かつての海岸を調べる科学者は地面から細い堆積物の柱を採ります。層が乱されていなければ一般に下が古く、植物質の多い暗色層の上に淡色の砂があれば環境変化を示唆しますが、色だけでは原因不明です。嵐で砂が内陸に運ばれたか、環境とともに緩やかに堆積したかもしれません。粒径、境界の明瞭さ、微小な遺骸を調べます。海の物質を含む粗い粒の急な層なら短時間の海水浸入を支持する場合があります。隣の試料で広がりか局地的なくぼみだけかを確かめ、さらに年代を調べます。上下の有機物の年代から堆積物の年代範囲を絞れます。複数の証拠が、短い事象と緩やかな変化を分ける助けになります。",
+          "gloss": [
+            {
+              "en": "largely undisturbed",
+              "ja": "大きくかく乱されていない"
+            },
+            {
+              "en": "constrain its age",
+              "ja": "年代範囲を絞る"
+            }
+          ],
+          "rate": "+5%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why isn't a change in color enough?",
+          "options": [
+            "It can only indicate an exact year",
+            "It does not identify the process that produced the layer",
+            "All layers have the same origin",
+            "Colors are never recorded"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What may support brief flooding from the sea?",
+          "options": [
+            "A sudden coarse layer with marine remains",
+            "Dark color in every layer",
+            "Large roots growing throughout the sample",
+            "A loose stone on a nearby hill"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why collect a nearby core?",
+          "options": [
+            "To determine how far the deposit extends",
+            "To use a different instrument brand",
+            "To measure the current wind direction",
+            "To remove the original layer"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "How can scientists narrow the deposit's age?",
+          "options": [
+            "Count the sand grains",
+            "Measure the width of the sampling tool",
+            "Compare the color with today's beach",
+            "Date organic matter above and below the deposit"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 183
+    },
+    {
+      "id": "day06-conversation-01",
+      "day": 6,
+      "category": "conversation",
+      "title": "A cloudy observatory night",
+      "focus": "理由と代替",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/conversation-01.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "Do you know if tonight's observatory visit is canceled? The sky looks completely overcast.",
+          "ja": "今夜の観測所見学は中止ですか。空は一面の雲です。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "The visit is still on. If we can't use the telescope, we'll tour the control room and look at images from earlier observations.",
+          "ja": "見学は行います。望遠鏡を使えなければ制御室を案内し、以前の観測画像を見ます。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "I told my sister she might see Saturn. Can she join us next week instead?",
+          "ja": "妹に土星を見られるかもと言ったのですが、代わりに来週参加できますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "Yes, if you change the reservation by four this afternoon. There are spaces left.",
+          "ja": "はい、今日4時までに予約を変えれば。空きはあります。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What may be different about tonight's visit?",
+          "options": [
+            "The visit will be online",
+            "The group may look at earlier images instead of using the telescope",
+            "The control room is closed",
+            "The university will charge extra"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "When must a reservation change be made?",
+          "options": [
+            "Before noon tomorrow",
+            "Next week",
+            "By four today",
+            "After the visit"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 66
+    },
+    {
+      "id": "day06-conversation-02",
+      "day": 6,
+      "category": "conversation",
+      "title": "Comparing two graphs",
+      "focus": "比較条件の調整",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/conversation-02.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "Our graphs look inconsistent. Your chart shows a big drop in April, while mine barely changes.",
+          "ja": "グラフが合いません。そちらは4月に急落し、私のはほぼ変化しません。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Ah, the vertical scales are different. Your axis starts at zero. Mine starts just below the lowest observation.",
+          "ja": "縦軸の尺度が違います。そちらはゼロから、私のは最小観測値の少し下からです。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "So the measurements might agree. Should we put them on the same scale before the presentation?",
+          "ja": "測定値は一致するかも。発表前に尺度をそろえましょうか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Yes. Put both on a shared axis, and label the units clearly.",
+          "ja": "はい、共通の軸に置き、単位を明記しましょう。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why do the graphs look different?",
+          "options": [
+            "One graph uses a different month",
+            "April was not measured",
+            "The vertical axes start at different values",
+            "One includes more observers"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What will the presenters likely do?",
+          "options": [
+            "Ask someone else to present",
+            "Remove the April results",
+            "Redraw the graphs using the same scale",
+            "Change the dates"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 62
+    },
+    {
+      "id": "day06-conversation-03",
+      "day": 6,
+      "category": "conversation",
+      "title": "Borrowing a measuring instrument",
+      "focus": "必要物と手続き",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/conversation-03.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "I'd like to check out a digital scale for our geology project. Does it come with batteries?",
+          "ja": "地質学の課題でデジタルはかりを借りたいです。電池は付いていますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Yes, but you'll need a small weight to check that the reading is accurate. The weights are in a separate case.",
+          "ja": "はい、ただ正しい表示か確かめる小さな分銅が要ります。分銅は別ケースです。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Do I have to fill in two forms, then?",
+          "ja": "なら申請書を二枚書きますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "No. List both items on one form and keep the cases together when you return them.",
+          "ja": "いいえ、一枚に両方を書き、返却時はケースをそろえてください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is a small weight needed?",
+          "options": [
+            "To verify the accuracy of the scale",
+            "To charge the batteries",
+            "To calculate the loan period",
+            "To keep the case closed"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What does the employee say about forms?",
+          "options": [
+            "The borrower may submit none",
+            "The supervisor will print two",
+            "Forms are needed only for weights",
+            "One form can cover both items"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 63
+    },
+    {
+      "id": "day06-conversation-04",
+      "day": 6,
+      "category": "conversation",
+      "title": "A field notebook left behind",
+      "focus": "情報の特定",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/conversation-04.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "I might have left my notebook on the shuttle. It's got our group's first set of measurements in it.",
+          "ja": "送迎車にノートを忘れたかもしれません。グループの初回測定が入っています。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "We found two notebooks this morning. Was yours the one with the red cover?",
+          "ja": "今朝二冊見つかりました。赤い表紙でしたか。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "No, it's black. But I wrote my course code on the inside of the back cover.",
+          "ja": "いいえ、黒です。裏表紙の内側に授業コードを書きました。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "Then check with the driver at three. The other notebook is still in the shuttle and hasn't been brought inside yet.",
+          "ja": "では3時に運転手に確認してください。もう一冊はまだ車内で、建物に届いていません。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is important about the lost notebook?",
+          "options": [
+            "It contains a student card",
+            "It is the only red one",
+            "It has a map for the driver",
+            "It contains measurement records"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What is the student advised to do?",
+          "options": [
+            "Check in the lab at noon",
+            "Board a different shuttle",
+            "Get a replacement cover",
+            "Speak with the driver at three"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 70
+    },
+    {
+      "id": "day06-announcement-01",
+      "day": 6,
+      "category": "announcement",
+      "title": "Temporary relocation of observing equipment",
+      "focus": "危険回避と案内",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/announcement-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The weather instruments along the east path will be moved on Tuesday morning. Until then, please keep bicycles and scooters away from the marked area. The path will remain open for pedestrians. Anyone taking measurements for a class should collect their readings by Monday evening, before staff disconnect the instruments.",
+          "ja": "東側の道沿いの気象機器は火曜午前に移設します。それまで標示区域には自転車やキックボードで入らないでください。歩行者は通れます。授業で観測している人は機器を外す前の月曜夕方までに値を集めてください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What action should cyclists take?",
+          "options": [
+            "Stay outside the marked area",
+            "Ask to disconnect each instrument",
+            "Wear special clothing",
+            "Use the path before midnight"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why should students collect readings by Monday evening?",
+          "options": [
+            "The class ends on Monday",
+            "Different data are due at noon",
+            "The east path will flood",
+            "The equipment will be disconnected"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 50
+    },
+    {
+      "id": "day06-announcement-02",
+      "day": 6,
+      "category": "announcement",
+      "title": "Science lecture overflow room",
+      "focus": "観覧方法の区別",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/announcement-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The public lecture about meteorites has reached capacity in the main auditorium. Anyone with an auditorium ticket can enter as planned. Visitors without tickets may watch the live video in the lecture room upstairs. There will be a microphone in that room so that those viewers can take part in the question period afterward.",
+          "ja": "隕石の一般講演は主会場が満席です。主会場の券を持つ方は予定通り入れます。券のない方は上階の講義室で中継を見られます。その部屋にマイクを置くので終了後の質疑に参加できます。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What option is offered to people without tickets?",
+          "options": [
+            "Wait for the lecture next week",
+            "Meet the speaker upstairs beforehand",
+            "Buy a seat in the main hall at a lower price",
+            "Watch live video in another room"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "How can viewers in the second room participate?",
+          "options": [
+            "By changing the presentation slides",
+            "By submitting a ticket application",
+            "Through a microphone during the questions",
+            "By adjusting the telescope"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 54
+    },
+    {
+      "id": "day06-response-01",
+      "day": 6,
+      "category": "response",
+      "title": "A dark sky",
+      "focus": "見える条件",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/response-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Is it dark enough to see the stars yet?",
+          "ja": "もう星が見えるほど暗いですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "The temperature fell last night.",
+            "The telescope cost too much.",
+            "Almost. Give it another ten minutes.",
+            "The map is inside the box."
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 9
+    },
+    {
+      "id": "day06-response-02",
+      "day": 6,
+      "category": "response",
+      "title": "Checking a device",
+      "focus": "使い方を示す",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/response-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Can you show me how this sensor works?",
+          "ja": "このセンサーの使い方を教えてくれますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Sure, start by pressing the green button.",
+            "They measured the river last year.",
+            "It arrived on a Tuesday.",
+            "The results are on page five."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day06-response-03",
+      "day": 6,
+      "category": "response",
+      "title": "Finding the units",
+      "focus": "単位を確認する",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/response-03.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-GB-RyanNeural",
+          "en": "Are these measurements in centimeters or inches?",
+          "ja": "この測定値はセンチですか、インチですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "We need two more readings.",
+            "In centimeters. It's marked at the top.",
+            "The ruler's in the drawer.",
+            "The instrument was repaired."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day06-response-04",
+      "day": 6,
+      "category": "response",
+      "title": "The finished chart",
+      "focus": "置き場所",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/response-04.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Where did you put the finished chart?",
+          "ja": "完成したグラフはどこに置きましたか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "It shows a steady increase.",
+            "It's in the shared folder.",
+            "I didn't collect the last reading.",
+            "Drawing it took an hour."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day06-response-05",
+      "day": 6,
+      "category": "response",
+      "title": "An approaching deadline",
+      "focus": "依頼を引き受ける",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/response-05.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Could you send the results before tomorrow's meeting?",
+          "ja": "明日の会議前に結果を送ってくれますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "The figures were accurate.",
+            "Tomorrow is warmer.",
+            "Certainly. I'll email them tonight.",
+            "We met in the auditorium."
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day06-response-06",
+      "day": 6,
+      "category": "response",
+      "title": "A dim projection",
+      "focus": "改善の提案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/response-06.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I can barely see the graph from here.",
+          "ja": "ここからではグラフがほとんど見えません。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "The room is usually free on Monday.",
+            "The graph took all morning.",
+            "I'll turn down the lights.",
+            "I think the third result is right."
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day06-repeat-01",
+      "day": 6,
+      "category": "repeat",
+      "title": "観測所の案内",
+      "focus": "場所・時系列・否定",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/repeat-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Follow the red arrows.",
+          "ja": "赤い矢印に沿って進んでください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Watch your step near the door.",
+          "ja": "ドアの近くは足元に気をつけてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The telescope is on the upper floor.",
+          "ja": "望遠鏡は上階にあります。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Please keep the lights off until the guide arrives.",
+          "ja": "ガイドが来るまで照明は消してください。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Leave your coat on the hook beside the stairs.",
+          "ja": "コートは階段横のフックにかけてください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "If the sky stays clear, we will look at the moon before going inside.",
+          "ja": "晴れたままなら、中に入る前に月を見ます。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Visitors who cannot climb the stairs can watch the same images on a screen downstairs.",
+          "ja": "階段を上れない方は下の階の画面で同じ画像を見られます。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "観測所で見学時の注意を聞きます。",
+      "wordCount": 64
+    },
+    {
+      "id": "day06-repeat-02",
+      "day": 6,
+      "category": "repeat",
+      "title": "測定の準備",
+      "focus": "工程と複数条件",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/repeat-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Clear the work surface.",
+          "ja": "作業台を片づけてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Write your name on the sheet.",
+          "ja": "用紙に名前を書いてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The readings are shown on the screen.",
+          "ja": "測定値は画面に表示されます。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Turn off the instrument before you move it.",
+          "ja": "機器を動かす前に電源を切ってください。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Do not round the numbers until you finish the calculation.",
+          "ja": "計算が終わるまでは数字を丸めないでください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "If the display goes blank, check whether the cable is connected at both ends.",
+          "ja": "表示が消えたら、ケーブルの両端がつながっているか確認してください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "When you share the results, include the units and explain exactly where you took each measurement.",
+          "ja": "結果を共有するときは単位を示し、それぞれどこで測ったか正確に説明してください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "実習用機器の準備方法を聞きます。",
+      "wordCount": 65
+    },
+    {
+      "id": "day06-interview-01",
+      "day": 6,
+      "category": "interview",
+      "title": "Understanding data in daily life",
+      "focus": "選択・条件・教え方・限界",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day06/interview-01-q1.mp3",
+      "segments": [
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "What kind of data would you like to understand better in daily life?",
+          "ja": "日常のどんなデータをもっと理解したいですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would like to understand short term weather forecasts better, especially the chance of rain. A number in a weather app looks simple, but I need to know what area and time period it covers. If I am choosing when to travel or exercise, a forecast for the whole day may be less useful than an hourly one. Understanding that difference would help me make practical decisions while allowing for uncertainty.",
+          "ja": "短期の天気予報、特に降水確率をもっと理解したいです。アプリの数字は単純に見えても、対象の地域と時間帯を知る必要があります。移動や運動の時間を選ぶなら一日予報より時間別が役に立つかもしれません。違いを理解すれば不確かさを踏まえて実用的に判断できます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Do you find charts or written descriptions more helpful when first seeing a result?",
+          "ja": "結果を初めて見るとき、図表と文章のどちらが役立ちますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I usually find a simple chart more helpful at first because I can quickly see whether a value rises steadily or changes suddenly. A written description is useful once I know what to ask. For instance, I might notice that visits to a website dropped in May and then read the notes to learn that the site moved. I would prefer a chart with a clear caption that explains what the numbers represent.",
+          "ja": "単純な図表なら数値が徐々に増えたか急変したかすぐ見えるので、最初に役立ちます。問いたいことがわかってから文章を読みます。例えばサイトの訪問数が5月に落ちたと気づき、注記で移転を知ることがあります。数値の意味を説明する明瞭なキャプションのある図表を選びます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "How could a class teach students to notice misleading comparisons?",
+          "ja": "誤解を招く比較に気づく力を授業でどう教えますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would show two charts based on the same values but with different vertical scales. Students could first explain what impression each chart gives and then compare the actual differences. We could discuss when showing a narrow range makes sense, for example when a small change matters. The exercise would teach students to inspect units and scales before reacting to a shape. It would also give them a method they could use outside class.",
+          "ja": "同じ値を違う縦軸尺度で描いた二枚を見せます。まずそれぞれの印象を説明してから実際の差を比較します。小さな変化が重要なときなど、狭い範囲を示す利点も話せます。形に反応する前に単位や尺度を見る練習になり、授業外でも使えます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Should organizations always publish the data behind their decisions?",
+          "ja": "組織は意思決定の根拠データを常に公開すべきですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I support sharing enough information for people to understand and check important decisions. However, publishing every record can reveal personal details or make the main result hard to find. I would publish a summary, the criteria used, and a description of how the data were collected. When records are safe to share, a separate table would help someone who wants to check the calculation. The level of detail should match the purpose and the risks.",
+          "ja": "重要な判断を理解・確認できる情報公開に賛成です。ただ全記録を出すと個人情報が見えたり要点が見つかりにくくなったりします。要約、判断基準、データ収集方法を公開します。安全に共有できる記録なら別表で計算を確認できます。詳しさは目的とリスクに合わせるべきです。"
+        }
+      ],
+      "context": "日常のデータの読み方について質問に答えます。",
+      "responseSeconds": 45,
+      "pairs": [
+        {
+          "questionAudio": "audio/day06/interview-01-q1.mp3",
+          "answerAudio": "audio/day06/interview-01-a1.mp3"
+        },
+        {
+          "questionAudio": "audio/day06/interview-01-q2.mp3",
+          "answerAudio": "audio/day06/interview-01-a2.mp3"
+        },
+        {
+          "questionAudio": "audio/day06/interview-01-q3.mp3",
+          "answerAudio": "audio/day06/interview-01-a3.mp3"
+        },
+        {
+          "questionAudio": "audio/day06/interview-01-q4.mp3",
+          "answerAudio": "audio/day06/interview-01-a4.mp3"
+        }
+      ],
+      "wordCount": 339
+    }
+  ]
+}

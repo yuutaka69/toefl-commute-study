@@ -1,0 +1,1002 @@
+{
+  "day": 3,
+  "title": "生態系と環境への適応",
+  "items": [
+    {
+      "id": "day03-academic-01",
+      "day": 3,
+      "category": "academic",
+      "title": "How nurse plants change a desert",
+      "focus": "観察から因果を考える",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day03/academic-01.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AndrewNeural",
+          "en": "A young cactus growing beneath a shrub might appear to be competing with the shrub for space. In a dry environment, however, the shrub can provide a benefit. Its branches cast shade, and the soil underneath may stay cooler at the hottest part of the day. A seedling that would dry out in an open patch may survive long enough to establish roots. Ecologists sometimes call the shrub a nurse plant. Finding many seedlings beneath shrubs is suggestive, but the pattern alone does not tell us why they are there. Birds may drop more seeds from the branches, for instance. To distinguish seed arrival from seedling survival, researchers could sow equal numbers of seeds under shrubs and in open plots. They could also set up artificial shades that do not have roots. If seedlings survive under artificial shades as well as under shrubs, that result would support an explanation involving shade. Benefits are also likely to depend on the weather and the species involved. In a wetter year, a neighboring plant may offer little protection while still drawing water from the same soil.",
+          "ja": "低木の下の若いサボテンは場所を奪い合っているように見えますが、乾燥地では低木が役立つ場合があります。枝の陰で日中の土が涼しく保たれ、開けた場所なら乾く芽も、根を張るまで生き残れます。こうした低木をナースプラントと呼びます。ただ芽が多いだけでは理由はわかりません。鳥が枝から種をよく落とすのかもしれません。種の到着と生存を分けるため、低木の下と開けた区画に同数の種をまき、根のない人工の日陰も設置できます。人工の陰でも同様に生き残れば、日陰による説明が支持されます。効果は天候や種にもよります。雨の多い年には、近くの植物はさほど保護せず、同じ土の水を吸い続けることもあります。",
+          "gloss": [
+            {
+              "en": "cast shade",
+              "ja": "日陰をつくる"
+            },
+            {
+              "en": "sow",
+              "ja": "まく"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the main idea?",
+          "options": [
+            "Which cactus has the deepest roots",
+            "Why desert birds avoid shrubs",
+            "How shrubs can aid seedlings and how to test why",
+            "How cacti create shade for birds"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Why mention birds?",
+          "options": [
+            "To offer another explanation for where seedlings are found",
+            "To show the shrubs lose water",
+            "To introduce a predator of cactus seedlings",
+            "To explain the timing of a drought"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What would artificial shades help test?",
+          "options": [
+            "If birds recognize cactus plants",
+            "Whether shade can help independently of shrub roots",
+            "If roots absorb light",
+            "If the shrubs produce seeds"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What may happen in a wet year?",
+          "options": [
+            "All seedlings grow at the same rate",
+            "Shrub roots may disappear",
+            "The benefit of a nearby plant may be smaller",
+            "Open plots always receive less light"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 183
+    },
+    {
+      "id": "day03-academic-02",
+      "day": 3,
+      "category": "academic",
+      "title": "A stream with room to flood",
+      "focus": "目的と条件付きの限界",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day03/academic-02.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AvaNeural",
+          "en": "Engineers once straightened many streams so that water could leave fields more quickly. That approach can make sense at a particular location, but it may move a problem downstream. When rainwater runs rapidly into a narrow channel, areas farther along the stream can receive a large amount of water at once. One option is to reconnect the stream to part of its floodplain, the low land beside it. At high water, the stream can spread over that land, temporarily storing some of the flow. If water slows down, fine soil suspended in it may also settle out. These effects depend on the shape of the land and on how often the floodplain is reached. A field separated by a tall bank may remain dry in ordinary storms. And a floodplain already full of water cannot provide the same storage as an empty one. For a project near a town, engineers have to identify which land can be flooded without putting buildings or roads at risk. They also need measurements both upstream and downstream to see where the changes occur.",
+          "ja": "技術者は農地の排水を早めるため多くの小川を直線にしました。ある地点では有効でも、問題を下流に移す可能性があります。雨水が狭い水路に素早く集まると、下流に一度に多量の水が来ます。川を周囲の低地、氾濫原の一部とつなぎ直す方法があります。増水時に水が広がり、一時的にたまります。流れが緩まれば細かい土砂も沈殿する場合があります。効果は地形と低地に水が入る頻度によります。高い堤に隔てられた農地には普段の嵐では水が届かず、すでに満水なら空のときほど貯められません。町の近くでは建物や道路を危険にさらさず浸水させられる場所を選び、上流と下流の両方で測って変化の位置を確かめる必要があります。",
+          "gloss": [
+            {
+              "en": "downstream",
+              "ja": "下流に"
+            },
+            {
+              "en": "settle out",
+              "ja": "沈殿する"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why were some streams straightened?",
+          "options": [
+            "To increase sediment storage",
+            "To slow water near farms",
+            "To restore wetlands",
+            "To drain nearby fields faster"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What can happen when water spreads and slows?",
+          "options": [
+            "Rainfall decreases",
+            "Fine material can settle",
+            "Banks can no longer flood",
+            "Water moves upstream"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What reduces temporary storage?",
+          "options": [
+            "The floodplain already contains water",
+            "A stream has bends",
+            "The land is far from a city",
+            "The floodplain connects to the river"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why measure upstream and downstream?",
+          "options": [
+            "To see how effects differ by location",
+            "To pick a crop for each bank",
+            "To determine the age of the river",
+            "To test whether soil changes color"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 179
+    },
+    {
+      "id": "day03-academic-03",
+      "day": 3,
+      "category": "academic",
+      "title": "Counting animals that are hard to see",
+      "focus": "測定の偏り",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day03/academic-03.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "en": "Imagine visiting a pond in the afternoon and seeing no frogs. It is tempting to record zero and conclude that the pond is unoccupied. But the frogs may remain hidden on hot afternoons, and a person who visits after dark might hear several calling. This is a problem whenever finding an animal depends on both its presence and the conditions under which an observer looks. Ecologists often address it by returning to the same sites several times. If one pond produces records on only two out of five visits, it was clearly possible to miss frogs at a pond where they were present at least part of the time. Researchers can design short sampling periods during which the actual occupancy of each pond is unlikely to change much. They can also record rain, temperature, and the time of day. Such observations help them separate differences in how easy the animals are to detect from differences in where they live. The distinction matters when evaluating habitat work. An increase in records might reflect clearer viewing conditions after plants were cut back, even if the number of occupied ponds has not changed.",
+          "ja": "午後に池へ行きカエルが見えないと、ゼロと記録し生息していないと結論したくなります。しかし暑い午後に隠れていて、夜に鳴き声が聞こえるかもしれません。発見が動物の有無と観察条件の両方に左右される場合の問題です。同じ場所を繰り返し訪ねることで対処できます。5回のうち2回確認できた池なら、少なくとも一定期間カエルがいた池でも見逃しうるとわかります。実際の生息状況が大きく変化しにくい短い調査期間を設定し、雨・気温・時刻も記録できます。発見しやすさと生息場所の違いを分ける助けになります。この区別は生息地整備の評価に重要です。植物を刈って見通しがよくなれば、生息池の数が同じでも記録が増える場合があるからです。",
+          "gloss": [
+            {
+              "en": "occupancy",
+              "ja": "生息の有無"
+            },
+            {
+              "en": "cut back",
+              "ja": "刈り込む"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What distinction is central to the talk?",
+          "options": [
+            "Presence versus probability of being detected",
+            "Adult versus juvenile frogs",
+            "Rainfall versus water quality",
+            "Pond size versus depth"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why revisit sites within a short period?",
+          "options": [
+            "To follow the same individual for its lifetime",
+            "To stop frogs moving between ponds permanently",
+            "To limit changes in actual occupancy while checking repeatedly",
+            "To avoid having to record weather"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What could cause more sightings without more occupied ponds?",
+          "options": [
+            "New breeding ponds",
+            "More frogs being introduced",
+            "Deeper hiding places",
+            "Improved visibility after cutting plants"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What does the lecturer imply about one visit?",
+          "options": [
+            "It always proves the absence of frogs",
+            "It can miss animals that are actually present",
+            "It is most useful on hot afternoons",
+            "It creates the same conditions at every pond"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 190
+    },
+    {
+      "id": "day03-academic-04",
+      "day": 3,
+      "category": "academic",
+      "title": "Restoring functions in a damaged grassland",
+      "focus": "見かけが似ていても異なる理由",
+      "theme": "academic",
+      "level": "C1",
+      "audio": "audio/day03/academic-04.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-AU-NatashaNeural",
+          "en": "When managers restore a grassland, they often compare the project with a nearby site that has not been severely disturbed. They might begin by listing which plants are present, then use the list to select seeds. But a site that contains many of the target plants can still behave differently from the comparison site. The plants may grow as separate patches, for example, leaving stretches of bare soil where rain carries away sediment. Or the plants may flower at nearly the same time, leaving few resources for insects during the rest of the season. To evaluate the project, managers can measure processes as well as composition. They could record how often bare ground occurs along a series of lines, observe which insects visit flowers in several seasons, and measure how quickly water enters the soil. Even a reference site provides an imperfect target. Its condition can vary across years, especially if rainfall is uneven. Recording a range of conditions across several sites or seasons can therefore be more informative than treating one visit as a permanent standard. The aim is to judge how the grassland works as well as how it looks.",
+          "ja": "草地を復元する管理者は、大きくかく乱されていない近隣の場所と比較します。植物の一覧から種を選ぶこともできます。ただ目標の植物が多くても、基準地と働きが違う場合があります。植物が離れた区画に生えて裸地が続けば、雨で土が流れます。花期が重なれば、残りの期間は昆虫の資源が乏しくなります。構成だけでなく過程も測れます。調査線に沿う裸地の頻度、季節ごとの花を訪れる昆虫、水が土に浸透する速さなどです。基準地も完全な目標ではありません。雨が不均一なら特に、年によって状態が変わります。一度の訪問を固定基準にするより、複数地点や季節にわたって変動幅を記録すると有益です。見かけとともに草地の働きを評価するのが狙いです。",
+          "gloss": [
+            {
+              "en": "bare soil",
+              "ja": "植生のない土壌"
+            },
+            {
+              "en": "treating one visit as",
+              "ja": "一度の訪問を～とみなすこと"
+            }
+          ],
+          "rate": "+2%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why might a plant list be insufficient?",
+          "options": [
+            "It says little about how ecosystem processes operate",
+            "It makes insects hide",
+            "It can only be made after rainfall",
+            "It counts too many seeds"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why does the lecturer mention flowering times?",
+          "options": [
+            "To identify when seeds must be purchased",
+            "To show that food for insects can be unevenly available",
+            "To argue that insects damage all grasslands",
+            "To explain the colors of the flowers"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What might managers measure directly?",
+          "options": [
+            "The rate at which water enters the soil",
+            "The age of the nearby road",
+            "The total number of annual visitors",
+            "The price of agricultural equipment"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why compare several sites or seasons?",
+          "options": [
+            "To keep all recordings identical",
+            "To capture natural variation in reference conditions",
+            "To avoid any measurements of soil",
+            "To eliminate the need for a reference"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 192
+    },
+    {
+      "id": "day03-conversation-01",
+      "day": 3,
+      "category": "conversation",
+      "title": "Checking out a field guide",
+      "focus": "代替サービス",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/conversation-01.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "I need the field guide for Saturday. The catalogue says it's here, but I couldn't find it on the shelf.",
+          "ja": "土曜に図鑑が必要です。目録にはありますが本棚で見つかりません。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "That copy is on reserve behind the desk. You can use it here for two hours at a time.",
+          "ja": "その本はカウンター内の指定図書です。館内で一度に2時間使えます。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "Oh, I need something I can take outdoors. Is there another edition with the same illustrations?",
+          "ja": "ああ、外に持ち出せるものが必要です。同じ図版の別版はありますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "There is an older edition on the second floor. You can check that copy out for a week.",
+          "ja": "2階に旧版があります。そちらは1週間借りられます。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why can't the student find the book?",
+          "options": [
+            "It has been sold",
+            "It is kept behind the desk",
+            "The catalogue is closed",
+            "It is on order"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Why will the student probably choose the older edition?",
+          "options": [
+            "It has a new cover",
+            "It contains fewer images",
+            "It can be taken outside",
+            "It can be read online"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 73
+    },
+    {
+      "id": "day03-conversation-02",
+      "day": 3,
+      "category": "conversation",
+      "title": "A weather change before a field trip",
+      "focus": "予定変更と理由",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/conversation-02.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "I saw the weather forecast for our field trip. Should I bring boots, or are we postponing it?",
+          "ja": "実習日の予報を見ました。長靴を持っていくべきですか、それとも延期ですか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "We're still going, but we'll start at the visitor center instead of at the creek. The path beside the creek gets slippery after rain.",
+          "ja": "行きますが、小川でなくビジターセンターから始めます。雨の後は小川沿いの道が滑るので。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "So I can take the usual bus?",
+          "ja": "いつものバスに乗ればよいですか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Yes, but get off one stop earlier. I'll send the group a map this afternoon.",
+          "ja": "はい。ただし一つ手前で降りてください。午後に地図を送ります。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What has changed?",
+          "options": [
+            "The bus route",
+            "The student group",
+            "The date",
+            "The meeting point"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What will the staff member send?",
+          "options": [
+            "A weather report",
+            "A map",
+            "A new bus pass",
+            "A permission form"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 64
+    },
+    {
+      "id": "day03-conversation-03",
+      "day": 3,
+      "category": "conversation",
+      "title": "A volunteer shift overlap",
+      "focus": "例外と締め切り",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/conversation-03.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "I have an exam during my first garden shift. I could take someone's morning shift instead, if that's allowed.",
+          "ja": "初回の庭の担当時間に試験があります。可能なら誰かの朝の当番と替われます。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Swaps are fine as long as both volunteers update the roster. For the first shift, though, you need another volunteer who knows how to open the shed.",
+          "ja": "二人が名簿を更新すれば交代できます。ただ初回だけは物置の開け方を知るボランティアが別に必要です。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "I think Rosa has the code. I'll ask her.",
+          "ja": "ローザが暗証番号を知っていると思います。聞きます。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Great. Let me know by Thursday in case we have to find someone else.",
+          "ja": "いいですね。他の人を探す可能性があるので木曜までに知らせてください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the student want to switch?",
+          "options": [
+            "There is an exam at the same time",
+            "The garden moved",
+            "Volunteers need new tools",
+            "The morning is hotter"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What special condition applies?",
+          "options": [
+            "Shifts can only be swapped next month",
+            "Every volunteer must come on Thursday",
+            "The student needs to buy a lock",
+            "Someone who knows how to open the shed must be there"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 69
+    },
+    {
+      "id": "day03-conversation-04",
+      "day": 3,
+      "category": "conversation",
+      "title": "An unexpected printing limit",
+      "focus": "確認と選択",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/conversation-04.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "My poster is too wide for the printer. Could I print it in sections and tape it together?",
+          "ja": "ポスターがプリンターより幅広です。分割印刷して貼れますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "You could, but the conference office has a wide printer. It needs a PDF, and it won't accept files after noon tomorrow.",
+          "ja": "できますが、学会事務局に幅広のプリンターがあります。PDFが必要で、明日の正午を過ぎると受付不可です。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "My partner is updating the graph tonight. We should have enough time unless we need another approval.",
+          "ja": "相方が今夜グラフを直します。別の許可が要らなければ間に合いそうです。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "No extra approval is needed. Just include your presentation number on the request.",
+          "ja": "追加許可は不要です。依頼には発表番号を入れてください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What problem is discussed?",
+          "options": [
+            "The current printer is too narrow",
+            "The presentation room is locked",
+            "The poster is due tonight",
+            "A file has been lost"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What should the student include?",
+          "options": [
+            "The partner's signature",
+            "The width of the door",
+            "The presentation number",
+            "A new graph label"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 70
+    },
+    {
+      "id": "day03-announcement-01",
+      "day": 3,
+      "category": "announcement",
+      "title": "Recycling drop-off",
+      "focus": "対象品と手順",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/announcement-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The residence hall will collect small electronic items in the front lobby on Friday afternoon. Cables and chargers can go directly into the blue bin. If you have a device with personal files, remove them in advance and give the device to a staff member, who will record what was received.",
+          "ja": "金曜午後、寮の正面ロビーで小型電子機器を回収します。ケーブルや充電器は青い箱へ直接入れてください。個人ファイルのある機器は事前に消去し、受取品を記録する職員に直接渡してください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the purpose of the announcement?",
+          "options": [
+            "To give instructions for electronics collection",
+            "To announce a new residence hall",
+            "To promote a repair course",
+            "To explain how to borrow a laptop"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "How should a device that held personal files be handed in?",
+          "options": [
+            "Give it to a staff member after removing the files",
+            "Leave it on a stairway",
+            "Put it into a mailbox",
+            "Wrap it with its cable"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 51
+    },
+    {
+      "id": "day03-announcement-02",
+      "day": 3,
+      "category": "announcement",
+      "title": "A trail route change",
+      "focus": "行動と理由",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/announcement-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Visitors to the campus nature reserve should use the upper trail this weekend. The footbridge on the lower trail is closed for inspection, although the rest of the route is undamaged. The two trails meet at the same observation deck. Volunteers at the entrance can point out the upper trail on the map.",
+          "ja": "週末は学内自然保護区の上側の道を使ってください。下側の道の歩道橋は点検で閉鎖中ですが、それ以外に損傷はありません。両方の道は同じ展望台につながります。入口のボランティアが地図で案内します。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is the lower route unavailable?",
+          "options": [
+            "A bridge is being inspected",
+            "The upper trail washed out",
+            "The entrance has changed",
+            "A tree is across the deck"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What is still accessible?",
+          "options": [
+            "The observation deck",
+            "The closed footbridge",
+            "The volunteer office only",
+            "The old entrance to the lower trail only"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 53
+    },
+    {
+      "id": "day03-response-01",
+      "day": 3,
+      "category": "response",
+      "title": "Joining a walk",
+      "focus": "参加可否",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/response-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Is there still room on Saturday's walk?",
+          "ja": "土曜の散策にまだ空きはありますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Yes, two places are left.",
+            "We walked along the creek.",
+            "It takes an hour to get home.",
+            "The room is upstairs."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day03-response-02",
+      "day": 3,
+      "category": "response",
+      "title": "Leaving equipment",
+      "focus": "置き場所の確認",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/response-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Should I put these boots outside?",
+          "ja": "この長靴は外に置くべきですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "They cost less last year.",
+            "The visitor center closes at four.",
+            "I took the earlier bus.",
+            "Yes, on the rack beside the door."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day03-response-03",
+      "day": 3,
+      "category": "response",
+      "title": "Avoiding rain",
+      "focus": "状況から提案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/response-03.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-GB-RyanNeural",
+          "en": "It looks as if it might rain.",
+          "ja": "雨が降りそうですね。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "It's my favorite project.",
+            "Let's move the discussion indoors.",
+            "I found the book on the shelf.",
+            "The entry was free last week."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day03-response-04",
+      "day": 3,
+      "category": "response",
+      "title": "A misplaced sign",
+      "focus": "場所の説明",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/response-04.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Where did the trail sign go?",
+          "ja": "道標はどこに行きましたか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "It's about three kilometers long.",
+            "It's being repaired in the workshop.",
+            "It opens after the holiday.",
+            "I like the other trail better."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day03-response-05",
+      "day": 3,
+      "category": "response",
+      "title": "A missed announcement",
+      "focus": "伝達内容を尋ねる",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/response-05.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Did they mention when the gate closes?",
+          "ja": "門が閉まる時刻を言っていましたか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Yes, it closes at sunset.",
+            "The gate is made of wood.",
+            "The sign was hard to read.",
+            "It was painted last winter."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day03-response-06",
+      "day": 3,
+      "category": "response",
+      "title": "Checking supplies",
+      "focus": "申し出に答える",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/response-06.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Can you bring an extra pair of gloves?",
+          "ja": "予備の手袋を持ってきてくれますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Sure, I have a spare pair.",
+            "The forecast has changed.",
+            "It's next to the south exit.",
+            "We paid at the desk."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day03-repeat-01",
+      "day": 3,
+      "category": "repeat",
+      "title": "野外実習の集合",
+      "focus": "位置・条件の復唱",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/repeat-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Wait near the gate.",
+          "ja": "門の近くで待ってください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Keep your notebook within reach.",
+          "ja": "ノートはすぐ手が届く所に置いてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The path leads to the pond.",
+          "ja": "小道は池につながっています。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Our guide will meet us after lunch.",
+          "ja": "昼食後にガイドと合流します。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Leave enough space for others to pass on the path.",
+          "ja": "小道でほかの人が通れるだけの場所を空けてください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "If the weather changes, we'll meet in the shelter beside the stream.",
+          "ja": "天気が変わったら、小川のそばの休憩所で待ち合わせます。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Make sure you record the time and the location before writing down what you observed.",
+          "ja": "観察を記す前に時刻と場所を記録してください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "野外実習前に集合場所と注意事項を案内されます。",
+      "wordCount": 59
+    },
+    {
+      "id": "day03-repeat-02",
+      "day": 3,
+      "category": "repeat",
+      "title": "標本の整理",
+      "focus": "手順と制約",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/repeat-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Close the lid gently.",
+          "ja": "蓋をそっと閉めてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Use the tray beside you.",
+          "ja": "横のトレーを使ってください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The empty boxes go on this shelf.",
+          "ja": "空の箱はこの棚に置きます。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Every sample needs a label with today's date.",
+          "ja": "全試料に今日の日付のラベルが必要です。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Please check the code before you move a specimen to storage.",
+          "ja": "標本を保管庫に移す前にコードを確かめてください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Return the scissors to the drawer once everyone has finished cutting the labels.",
+          "ja": "全員がラベルを切り終えたら、はさみを引き出しに戻してください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "If you find a container without a label, keep it separate and let the supervisor know.",
+          "ja": "ラベルのない容器があったら分けて置き、責任者に知らせてください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "学内実験室で標本の扱いを説明されます。",
+      "wordCount": 64
+    },
+    {
+      "id": "day03-interview-01",
+      "day": 3,
+      "category": "interview",
+      "title": "Learning outside the classroom",
+      "focus": "好み・比較・改善・公平性",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day03/interview-01-q1.mp3",
+      "segments": [
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "What kind of place outside a classroom would you like to visit for a course?",
+          "ja": "授業で教室の外のどんな場所に行きたいですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would like to visit a community garden for a course about urban environments. I could compare a shaded plot with one in full sun and ask volunteers why they plant different crops in each area. A textbook can explain those decisions, but the garden would make it easier to connect them with space, weather, and available help. I would prepare one or two specific questions so that I paid attention to the details.",
+          "ja": "都市環境の授業で地域の共同菜園に行きたいです。日陰と日なたの区画を比べ、場所ごとに違う作物を植える理由を聞けます。教科書でも説明できますが、菜園なら広さや天候、手伝える人との関係がわかりやすくなります。細部に注意できるよう具体的な質問を1、2個準備します。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Would you rather visit such a place alone or with a class?",
+          "ja": "そうした場所には一人とクラスのどちらで行きたいですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would prefer to visit with a class the first time. A guide could point out features that I would otherwise walk past, and classmates might ask questions I had not considered. The disadvantage is that a group has to keep moving together. I would handle that by noting one detail I wanted to explore later and returning independently if the site was open to visitors. That would combine guidance with time to observe.",
+          "ja": "初回はクラスで行きたいです。ガイドなら見過ごす特徴を教え、クラスメートは私が思いつかなかった質問をするかもしれません。欠点は集団で動き続ける必要があることです。後で詳しく見たい点を一つ記し、一般公開されていれば再訪します。案内と観察時間を両立できます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "How could a teacher make a short field trip more educational?",
+          "ja": "短い実地見学をより学びの多いものにするには何ができますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would give students an observation task before the trip. For example, each pair could compare two places and record one thing that surprised them. Back in class, the pairs could use their notes to explain why their observations differed. This would make it possible to connect the visit with a lesson instead of treating it as a break from class. The task should be small enough to leave students time to ask their own questions.",
+          "ja": "事前に観察課題を出します。各ペアが二つの場所を比べ、意外だったことを一つ記録する例があります。教室に戻ったらメモを使い、観察が違った理由を説明できます。授業の休憩扱いにせず学びに結びつけられます。自由な質問の時間が残る程度の小さな課題にしたいです。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Should an off-campus visit be required if some students cannot attend easily?",
+          "ja": "参加しにくい学生がいる場合、学外見学は必須にすべきですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would make the learning activity required but offer more than one way to complete it. A student with a work shift or limited mobility might be able to use a recorded tour and a set of photographs. To keep the alternatives comparable, both groups could examine the same question and explain the evidence they used. Students who visit in person may notice extra details, but the course can assess the main reasoning task in either format.",
+          "ja": "学習活動自体は必須とし、方法を複数用意します。勤務や移動の制約がある学生は録画ツアーと写真を利用できるでしょう。同等にするため、両方で同じ質問を考え、根拠を説明します。現地で細部が多く見えても、中心の推論課題はどちらの方法でも評価できます。"
+        }
+      ],
+      "context": "教室外での学習について大学の質問に答えます。",
+      "responseSeconds": 45,
+      "pairs": [
+        {
+          "questionAudio": "audio/day03/interview-01-q1.mp3",
+          "answerAudio": "audio/day03/interview-01-a1.mp3"
+        },
+        {
+          "questionAudio": "audio/day03/interview-01-q2.mp3",
+          "answerAudio": "audio/day03/interview-01-a2.mp3"
+        },
+        {
+          "questionAudio": "audio/day03/interview-01-q3.mp3",
+          "answerAudio": "audio/day03/interview-01-a3.mp3"
+        },
+        {
+          "questionAudio": "audio/day03/interview-01-q4.mp3",
+          "answerAudio": "audio/day03/interview-01-a4.mp3"
+        }
+      ],
+      "wordCount": 351
+    }
+  ]
+}

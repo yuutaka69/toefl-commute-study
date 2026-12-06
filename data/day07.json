@@ -1,0 +1,1003 @@
+{
+  "day": 7,
+  "title": "分野横断と初見問題",
+  "items": [
+    {
+      "id": "day07-academic-01",
+      "day": 7,
+      "category": "academic",
+      "title": "The sound of an unfamiliar room",
+      "focus": "具体例から仕組みをつかむ",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day07/academic-01.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AndrewNeural",
+          "en": "When a lecturer moves from a carpeted seminar room to a large hall, the same speaking voice can become harder to understand. The issue is not always volume. In a room with many hard surfaces, sound can reflect several times before fading. If enough reflected sound remains when a new syllable arrives, the two can overlap at the listener's ear. Speech may then seem loud but unclear. An architect can reduce this effect by placing absorbing materials at suitable points. Thick curtains and panels can reduce reflections, although their effectiveness varies with the material, the frequency of the sound, and the way they are mounted. The choice also depends on the purpose of the room. Some lingering sound can be desirable when people listen to a choir, while speakers in a classroom need clear boundaries between words. Evaluating a room therefore involves more than asking whether people at the back can hear a voice. It also involves testing whether they can distinguish words in conditions that resemble normal use, including when an audience is present and the ventilation system is running.",
+          "ja": "カーペットのゼミ室から広い講堂に移ると、同じ声でも理解しにくくなることがあります。音量だけの問題ではありません。硬い面が多い部屋では音が何度も反射して減衰します。新しい音節が来ても反射音が残れば耳で重なり、大きくても不明瞭になります。設計者は適切な位置に吸音材を置いて効果を抑えます。厚い幕やパネルは役立ちますが、材質・周波数・取付方法で違います。部屋の用途も重要です。合唱では余韻が望ましい場合があり、教室では語の区切りが明瞭なことが大切です。評価では後方で声が聞こえるかだけでなく、聴衆がいて換気が動くなど、通常の状況に近い条件で単語を聞き分けられるかを調べます。",
+          "gloss": [
+            {
+              "en": "before fading",
+              "ja": "消えていく前に"
+            },
+            {
+              "en": "lingering sound",
+              "ja": "残響"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What explains loud but unclear speech in the example?",
+          "options": [
+            "The words contain too many vowels",
+            "The listeners sit too close",
+            "The speaker is talking softly",
+            "Reflected sounds overlap later speech"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What can affect how useful a panel is?",
+          "options": [
+            "The lecturer's academic subject",
+            "The date the audience registered",
+            "The color of the seats",
+            "The frequency of the sound"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why does the lecturer mention a choir?",
+          "options": [
+            "To show that different uses call for different acoustics",
+            "To describe how a microphone is repaired",
+            "To identify who designed the seminar room",
+            "To suggest replacing lectures with music"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What should a room evaluation measure?",
+          "options": [
+            "How clearly words are understood in realistic conditions",
+            "Whether the audience recognizes the speaker",
+            "Only the cost of the curtains",
+            "Whether the ventilation fits the ceiling"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 181
+    },
+    {
+      "id": "day07-academic-02",
+      "day": 7,
+      "category": "academic",
+      "title": "Why languages borrow words",
+      "focus": "主張と例外",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day07/academic-02.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AvaNeural",
+          "en": "When speakers of different languages interact, words sometimes travel between their communities. One reason is that a borrowed word can name a new object or practice. However, languages can also borrow words for things they already have words for. A term associated with a prestigious profession may sound more technical, or a term used by musicians in another country may signal a particular style. Once a word is borrowed, it does not always keep its original pronunciation or meaning. Speakers tend to adapt unfamiliar sounds to ones they already use. The meaning can also become narrower. For instance, if a borrowed term initially appears in conversations about a particular kind of food, it may come to refer only to that dish in the receiving language, even though the source word is more general. Linguists compare dated examples to understand how such changes developed, but printed records may miss early informal uses. A word might have circulated among travelers or workers long before someone included it in a newspaper. The first written example is therefore useful evidence, but not necessarily the first use.",
+          "ja": "異なる言語が接触すると語が移ることがあります。新しい物や慣行を名付けるためだけでなく、すでに名前があるものでも借用は起きます。権威ある職業の用語は専門的に聞こえ、国外の音楽家の語は特定の様式を示すかもしれません。借用語は元の発音・意味をいつも保つわけではなく、なじみのある音に調整されます。意味が狭くなることもあり、料理の話に登場した語が、元は広い意味でも受け手の言語ではその料理だけを指すことがあります。日付のわかる用例を比べますが、印刷記録に初期の口頭使用が残るとは限りません。新聞掲載のずっと前に旅行者や労働者が使った可能性があり、最古の文献例は手がかりですが最初の使用とは限りません。",
+          "gloss": [
+            {
+              "en": "prestigious profession",
+              "ja": "社会的評価の高い職業"
+            },
+            {
+              "en": "circulated",
+              "ja": "広まった"
+            }
+          ],
+          "rate": "-2%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why might speakers borrow a word even when a similar word exists?",
+          "options": [
+            "They plan to eliminate printed records",
+            "They are unable to name any objects",
+            "The new word can carry an association with a style or profession",
+            "They know the exact origin of every word"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "How can a meaning change after borrowing?",
+          "options": [
+            "It may refer to a narrower category",
+            "It changes only when printed",
+            "It always becomes broader",
+            "It can no longer describe food"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why can dated printing records be incomplete?",
+          "options": [
+            "Newspapers always omit borrowed words",
+            "Older dates cannot be compared",
+            "People never discuss unfamiliar topics",
+            "Informal speech can precede written examples"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "How is the food example used?",
+          "options": [
+            "To illustrate a more limited borrowed meaning",
+            "To prove that foods are the only reason for borrowing",
+            "To date a particular newspaper",
+            "To explain why pronunciation changes"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 182
+    },
+    {
+      "id": "day07-academic-03",
+      "day": 7,
+      "category": "academic",
+      "title": "Choosing how to store solar heat",
+      "focus": "しくみの共通点と差",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day07/academic-03.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "en": "A building that uses the sun for heating faces a timing problem. The rooms may receive the most sunlight in the middle of the day, when the people inside need relatively little extra heat. Later, when the air cools, the same amount of sunlight is no longer available. One design response is to store some of the heat in a material such as concrete or stone. As the material warms, its temperature increases, and some energy can move back into the room after sunset. Another approach is to use a material that melts at a chosen temperature. It can absorb energy while it changes from a solid to a liquid, then release energy as it solidifies again. Neither approach will help much if the material does not receive heat or cannot release it where and when it is needed. A wall behind thick insulation may have plenty of capacity but exchange heat slowly with the room. Designers therefore examine not only the amount a material can store but also the rate and timing of transfer, along with the building's actual pattern of use.",
+          "ja": "太陽熱を使う建物では時間差が問題です。正午ごろに多くの日射があっても、その時は暖房があまり不要かもしれません。冷える時間には同じ日射がありません。コンクリートや石に熱を蓄え、温まった素材から日没後に室内へ一部を戻せます。別の方法は、決めた温度で融け、固体から液体になる間に吸熱し、再び固まる際に放熱する素材です。熱が届かない、必要な時や場所に放出できないならどちらも効きにくいものです。厚い断熱材の向こうの壁は容量があっても室内との熱交換が遅い場合があります。設計者は貯められる量だけでなく、熱の移る速さと時点、建物の利用パターンを調べます。",
+          "gloss": [
+            {
+              "en": "solidifies",
+              "ja": "凝固する"
+            },
+            {
+              "en": "pattern of use",
+              "ja": "利用のしかた"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What practical problem motivates both designs?",
+          "options": [
+            "The supply of heat and the need for it peak at different times",
+            "Stone cannot get warm in sunlight",
+            "The rooms cannot receive any sunlight",
+            "The building is only used in summer"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "When does the second material release energy?",
+          "options": [
+            "While it first melts",
+            "At the same rate all day",
+            "Before being installed",
+            "As it changes back into a solid"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why mention a wall behind insulation?",
+          "options": [
+            "To recommend thicker walls for every building",
+            "To show how to increase sunlight",
+            "To argue capacity can never be measured",
+            "To illustrate that useful heat transfer can be slow even with good storage"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What does the speaker say designers need to consider?",
+          "options": [
+            "Capacity, transfer, and building use",
+            "The best day to photograph the rooms",
+            "The material's color alone",
+            "Only the price of stone"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 183
+    },
+    {
+      "id": "day07-academic-04",
+      "day": 7,
+      "category": "academic",
+      "title": "Why a museum tracks repeat visitors",
+      "focus": "数字とその解釈の限界",
+      "theme": "academic",
+      "level": "C1",
+      "audio": "audio/day07/academic-04.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-AU-NatashaNeural",
+          "en": "At the end of a new exhibition, a museum director announces that attendance rose compared with the previous year. The increase looks encouraging, but admissions are counted each time someone walks in with a ticket. The figures do not tell us whether more individuals visited or whether the same visitors returned more often. Such a distinction matters if the museum is trying to introduce new audiences to its collections. Frequent return visits may indicate that regular visitors found the exhibition valuable. Broadening the audience is a different aim, and it might require a survey or an estimate of unique visitors. Even then, a change observed during the exhibition could have another cause. A nearby transport station might have opened, or a local school might have organized more field trips. Museum staff could compare trends across several years, look at the timing of attendance changes, and examine what visitors say about why they came. None of those observations can tell the whole story alone. Together they can clarify which outcome was achieved and how confidently staff can connect it with a particular exhibition.",
+          "ja": "新展示の後に前年より来場回数が増えても、券による入場回数なので、来場者そのものが増えたか、同じ来場者の再訪が増えたかはわかりません。新しい人に収蔵品を知ってもらうことが目的なら重要な区別です。再訪増は常連が価値を感じた可能性を示しますが、裾野の拡大は別の目的で、調査や重複を除いた人数の推定が必要になります。展示期間中の変化には近くの駅の開業や学校の見学増加など別の原因もありえます。複数年の傾向、変化の時点、来訪理由を調べられます。一つだけでは全体像はわかりませんが、合わせて、達成した結果と展示に理由を求める確かさを判断できます。",
+          "gloss": [
+            {
+              "en": "unique visitors",
+              "ja": "重複を除いた来場者"
+            },
+            {
+              "en": "connect it with",
+              "ja": "関連づける"
+            }
+          ],
+          "rate": "+6%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the main point about the attendance figure?",
+          "options": [
+            "It measures the quality of displays directly",
+            "It includes only people who visited last year",
+            "It proves every ticket was paid",
+            "It combines first visits and repeat visits"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why might staff estimate unique visitors?",
+          "options": [
+            "To calculate each visitor's travel time",
+            "To confirm the opening of a transit station",
+            "To assess whether they reached more individuals",
+            "To change the prices of return tickets"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What role does the station opening play in the lecture?",
+          "options": [
+            "It is the museum's main outreach project",
+            "It shows the exhibition had no effect",
+            "It is an alternative explanation for more visits",
+            "It explains survey costs"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What does the lecturer recommend for interpreting the increase?",
+          "options": [
+            "Use attendance alone",
+            "Interview only regular visitors",
+            "Compare results from a single day",
+            "Combine multiple kinds of evidence"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 182
+    },
+    {
+      "id": "day07-conversation-01",
+      "day": 7,
+      "category": "conversation",
+      "title": "A study space with evening access",
+      "focus": "条件と代案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/conversation-01.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "I need a room after six to rehearse a presentation. The app shows several rooms, but I can't reserve any of them.",
+          "ja": "6時以降に発表練習の部屋が必要ですが、アプリに出る部屋をどれも予約できません。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "The rooms in this building close at six for cleaning today. The student center has one available at half past six.",
+          "ja": "今日は清掃でこの棟の部屋は6時に閉まります。学生会館に6時半の空きがあります。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "Can we use a projector there? We need to practice switching between slides and a short video.",
+          "ja": "そこでプロジェクターは使えますか。スライドと短い動画の切り替えを練習したいです。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "Yes, but bring an adapter. Their projectors use a different connection from these ones.",
+          "ja": "使えますがアダプターを持っていってください。ここと接続規格が異なります。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why can the student not reserve a room in the current building?",
+          "options": [
+            "Projectors are missing",
+            "The app has been discontinued",
+            "The rooms close for cleaning",
+            "All rooms are used for an exam"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What does the student need at the student center?",
+          "options": [
+            "A longer video",
+            "An adapter",
+            "A printed receipt",
+            "A cleaning permit"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 74
+    },
+    {
+      "id": "day07-conversation-02",
+      "day": 7,
+      "category": "conversation",
+      "title": "Revising a poster submission",
+      "focus": "推測と必要な最低条件",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/conversation-02.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "Our poster was returned with a note saying the figures aren't accessible. Does that mean I need to make every label bigger?",
+          "ja": "ポスターが「図へのアクセシビリティが不足」と返されました。全ラベルを大きくするという意味ですか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "That may help, but the first issue is that the two lines are distinguished only by color. Try using a dashed line for one of them.",
+          "ja": "役立つかもしれませんが、まず二本の線を色だけで分けている点です。一方を破線にしてみてください。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "Good idea. I'll also put a label by each line so readers don't have to keep looking at the legend.",
+          "ja": "いいですね。凡例を何度も見なくてよいよう各線の横に名前を付けます。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Sounds good. Submit the revised file by the same deadline.",
+          "ja": "良いと思います。修正版は同じ締め切りまでに出してください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What problem is identified first?",
+          "options": [
+            "The poster has no title",
+            "The file is too large",
+            "The chart relies entirely on color to separate lines",
+            "Two lines overlap completely"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What additional change does the student suggest?",
+          "options": [
+            "Add a photograph",
+            "Label the lines directly",
+            "Remove one line",
+            "Move the deadline"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 78
+    },
+    {
+      "id": "day07-conversation-03",
+      "day": 7,
+      "category": "conversation",
+      "title": "Choosing a practice interview slot",
+      "focus": "変更の条件",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/conversation-03.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "My practice interview is at eleven, but my seminar may run over. Could I move it to the afternoon?",
+          "ja": "練習面接は11時ですがゼミが長引くかもしれません。午後に移せますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "There's an open slot at two, but it will be with a different adviser. The notes from your previous appointment are on your student record.",
+          "ja": "2時が空いていますが別の担当になります。前回の記録は学生記録にあります。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "That's fine. I mainly want to practice answering follow-up questions.",
+          "ja": "大丈夫です。主に追加質問に答える練習をしたいです。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "I'll put that on the booking so the adviser can prepare.",
+          "ja": "担当者が準備できるよう予約に書いておきます。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the student want another time?",
+          "options": [
+            "A seminar may finish late",
+            "The questions were too long",
+            "The adviser gave no notes",
+            "The afternoon adviser requested a change"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What will the staff member add to the booking?",
+          "options": [
+            "A link to the seminar",
+            "The student's previous grade",
+            "A reminder about the morning appointment",
+            "The specific skill the student wants to practice"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 65
+    },
+    {
+      "id": "day07-conversation-04",
+      "day": 7,
+      "category": "conversation",
+      "title": "A charger left in a seminar room",
+      "focus": "場所の確認と識別",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/conversation-04.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "Do you keep things left in seminar rooms here? I left a charger plugged in after a workshop last night.",
+          "ja": "ゼミ室の忘れ物はここで保管しますか。昨夜の講習後に充電器を差したまま帰りました。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "Small items normally come to us, but the evening staff have not brought yesterday's items over yet. Which room was it?",
+          "ja": "小物は通常ここに届きますが昨夜分はまだです。何号室ですか。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "Room fourteen. The charger has a blue sticker near the plug.",
+          "ja": "14号室です。プラグの近くに青いシールがあります。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "I'll call the evening office now. If they have it, you can pick it up there this afternoon.",
+          "ja": "今、夜間窓口に電話します。あれば午後にそこで受け取れます。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What information does the student provide to identify the charger?",
+          "options": [
+            "When it was purchased",
+            "The size of its box",
+            "The presence of a blue sticker",
+            "A printed receipt"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What will the staff member do next?",
+          "options": [
+            "Replace the charger",
+            "Open room fourteen",
+            "Bring the evening van",
+            "Contact another office"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 70
+    },
+    {
+      "id": "day07-announcement-01",
+      "day": 7,
+      "category": "announcement",
+      "title": "Language exchange room assignment",
+      "focus": "形式と場所の振り分け",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/announcement-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Tonight's language exchange has been divided into two groups because more students signed up than expected. If you selected a beginner conversation table, please go to room seven. All other participants should use the large room next door. Both groups will finish at eight and meet in the lobby afterward.",
+          "ja": "予想より登録が多いので今夜の言語交流は二組に分けます。初級会話を選んだ人は7号室、他の人は隣の大部屋です。両組とも8時に終え、その後ロビーに集まります。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why are there two groups?",
+          "options": [
+            "One teacher withdrew",
+            "More people registered than expected",
+            "The lobby is being repaired",
+            "The event has two dates"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Where do all participants meet at the end?",
+          "options": [
+            "In the lobby",
+            "In the large room",
+            "At the registration desk",
+            "In room seven"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 50
+    },
+    {
+      "id": "day07-announcement-02",
+      "day": 7,
+      "category": "announcement",
+      "title": "Extending a deadline for online work",
+      "focus": "提出方法と確認",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/announcement-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The online submission system will be unavailable between six and nine tonight for scheduled maintenance. Assignments that were due at eight may now be submitted by midnight. If you uploaded your work earlier and received a confirmation message, you do not need to submit it again. Contact the course office if you have no confirmation.",
+          "ja": "予定保守のためオンライン提出は今夜6〜9時に使えません。8時締め切りの課題は深夜0時まで提出できます。すでに提出して確認を受けた方は再提出不要です。確認がなければ授業窓口へ連絡してください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What changed for affected assignments?",
+          "options": [
+            "The file format",
+            "Their grading policy",
+            "Who can submit them",
+            "Their submission deadline"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Who should contact the course office?",
+          "options": [
+            "All students with an early deadline",
+            "Students who already got confirmation",
+            "People who want to schedule maintenance",
+            "Students who did not receive confirmation"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 55
+    },
+    {
+      "id": "day07-response-01",
+      "day": 7,
+      "category": "response",
+      "title": "Joining a group",
+      "focus": "空きと同意",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/response-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Would you mind if I sat here?",
+          "ja": "ここに座ってもいいですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "I didn't see the bus.",
+            "I'll stand after the lecture.",
+            "We paid for it yesterday.",
+            "Not at all. The seat is free."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day07-response-02",
+      "day": 7,
+      "category": "response",
+      "title": "Collecting feedback",
+      "focus": "希望する方法",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/response-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "How would you like to get the feedback?",
+          "ja": "どの方法でフィードバックを受けたいですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "An email would be best.",
+            "It came a bit late.",
+            "I found the comments useful.",
+            "The second question was difficult."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day07-response-03",
+      "day": 7,
+      "category": "response",
+      "title": "A missing attachment",
+      "focus": "対応",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/response-03.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-GB-RyanNeural",
+          "en": "I don't think the file came through.",
+          "ja": "ファイルが届いていないようです。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "The printer needs paper.",
+            "I'll send it again now.",
+            "I use that folder once a month.",
+            "The main entrance is unlocked."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day07-response-04",
+      "day": 7,
+      "category": "response",
+      "title": "Schedule change",
+      "focus": "時刻の相違",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/response-04.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Didn't the practice session start at five?",
+          "ja": "練習は5時開始ではなかったですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "There are five chairs left.",
+            "It takes an hour to walk there.",
+            "It was moved to six this morning.",
+            "The session is in the library."
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day07-response-05",
+      "day": 7,
+      "category": "response",
+      "title": "Bringing a paper copy",
+      "focus": "必要性の説明",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/response-05.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Do I need to print my outline?",
+          "ja": "アウトラインを印刷する必要はありますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "I bought new paper yesterday.",
+            "Your handwriting looks neat.",
+            "No, a digital copy is fine.",
+            "It was a short talk."
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day07-response-06",
+      "day": 7,
+      "category": "response",
+      "title": "A quiet place",
+      "focus": "事情から提案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/response-06.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "This corridor is too noisy to practice here.",
+          "ja": "この廊下は練習するにはうるさすぎます。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "I haven't finished my slides.",
+            "Let's try the empty room downstairs.",
+            "People used it last year.",
+            "It has a long window."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day07-repeat-01",
+      "day": 7,
+      "category": "repeat",
+      "title": "教育相談センター",
+      "focus": "命令と条件の復唱",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/repeat-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Take a seat here.",
+          "ja": "ここにお座りください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Write down your main question.",
+          "ja": "主な質問を書いてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The adviser will call your name shortly.",
+          "ja": "担当者がまもなく名前を呼びます。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Bring the assignment instructions with you to the meeting.",
+          "ja": "相談には課題の指示を持参してください。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "If you arrive late, check whether your appointment is still available.",
+          "ja": "遅れたら予約がまだ使えるか確認してください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Students who want written feedback should leave an email address on the last page.",
+          "ja": "書面の助言が必要な学生は最終ページにメールアドレスを記入してください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Before the meeting ends, ask the adviser to explain which part of the assignment you should revise first.",
+          "ja": "相談が終わる前に課題のどこから直すべきか説明を頼んでください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "学習相談の前に窓口で手順を案内されます。",
+      "wordCount": 68
+    },
+    {
+      "id": "day07-repeat-02",
+      "day": 7,
+      "category": "repeat",
+      "title": "キャンパスの発表会",
+      "focus": "指示・時間・場所",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/repeat-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Wait beside the entrance.",
+          "ja": "入口の横で待ってください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Put your badge on first.",
+          "ja": "先に名札を付けてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The morning session begins in five minutes.",
+          "ja": "午前の部は5分後に始まります。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Please check your place on the presentation schedule.",
+          "ja": "発表順を確認してください。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "You can test your slides on the computer before we begin.",
+          "ja": "始まる前にパソコンでスライドを試せます。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "If your group needs another chair, tell the person standing near the stage.",
+          "ja": "グループに椅子がもう一脚必要なら舞台近くの人に伝えてください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "After the final speaker has finished, place your notes on the table and help us clear the room.",
+          "ja": "最後の発表が終わったらメモを机に置き、部屋の片づけを手伝ってください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "キャンパスでの発表会の進め方を案内されます。",
+      "wordCount": 66
+    },
+    {
+      "id": "day07-interview-01",
+      "day": 7,
+      "category": "interview",
+      "title": "Learning a new skill for the future",
+      "focus": "目標・選択・学校の役割・評価",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day07/interview-01-q1.mp3",
+      "segments": [
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "What skill would you like to improve over the next year?",
+          "ja": "この1年でどの技能を伸ばしたいですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would like to get better at explaining technical decisions in plain English. A short explanation is especially useful when a team includes people from different backgrounds. I could practice by taking one familiar topic each week and recording a one-minute explanation aimed at a first-year student. Then I would ask someone which part was hard to follow. This would give me a specific change to make in the next recording.",
+          "ja": "技術的な判断を平易な英語で伝える力を伸ばしたいです。異なる背景の人のチームには短い説明が役立ちます。毎週身近な題を一つ選び、大学1年生向けに1分説明を録音します。どこがわかりにくかったかを聞けば、次の録音で具体的に直せます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Would you rather take a structured course or learn this skill independently?",
+          "ja": "体系的な講座と独学ならどちらで学びたいですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would choose a structured course at the beginning because it is easy to repeat the same mistakes when I work alone. A course can provide examples, deadlines, and feedback from people who approach the subject differently. Once I know the basics, independent projects would help me apply the skill to situations that matter to me. I would use the course to establish a routine and then continue with a small project of my own.",
+          "ja": "一人だと同じ誤りを繰り返しやすいので、最初は体系的な講座を選びます。例や期限、見方の違う人の助言が得られます。基本を知ったら、自主課題で自分に重要な場面に応用できます。講座で習慣を作り、小さな独自課題で続けます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "How could a university help students apply skills outside class?",
+          "ja": "学生が授業外で技能を使えるよう大学はどう支援できますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "A university could offer short projects proposed by campus organizations. A team in a writing course might prepare instructions for a volunteer event, for example, then ask actual volunteers to test them. Students would see quickly which ideas worked and which details were missing. The projects should be small and have clear limits so the organization receives something useful and students still have time to reflect on what they learned.",
+          "ja": "学内団体が提案する短期課題を用意できます。文章の授業ならボランティア行事の手順を作り、実際の参加者に試してもらいます。どの考えが機能し何が足りないかすぐわかります。団体に使える成果を届け、学生も振り返れるよう、範囲と規模を明確にします。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Is it more important to show progress or to meet a fixed standard when learning a skill?",
+          "ja": "技能を学ぶとき、上達を示すことと一定基準を満たすことのどちらが重要ですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would use both, but for different decisions. Progress helps learners see that practice is working, especially if they start at different levels. A fixed standard is more useful when someone needs to perform a task reliably, such as writing instructions that another person can follow safely. In a course, I would give feedback on improvement during practice and explain the final requirements in advance. Students would then understand how their progress relates to a practical goal.",
+          "ja": "違う判断に両方使います。出発点が違う場合も、上達を見れば練習の効果がわかります。他人が安全に従える指示を書くなど、確実に行う必要がある仕事には一定基準が役立ちます。授業なら練習中の改善に助言し、最終条件を先に説明します。学生は進歩と実用上の目標との関係を理解できます。"
+        }
+      ],
+      "context": "新しい技能の習得について大学の面接に答えます。",
+      "responseSeconds": 45,
+      "pairs": [
+        {
+          "questionAudio": "audio/day07/interview-01-q1.mp3",
+          "answerAudio": "audio/day07/interview-01-a1.mp3"
+        },
+        {
+          "questionAudio": "audio/day07/interview-01-q2.mp3",
+          "answerAudio": "audio/day07/interview-01-a2.mp3"
+        },
+        {
+          "questionAudio": "audio/day07/interview-01-q3.mp3",
+          "answerAudio": "audio/day07/interview-01-a3.mp3"
+        },
+        {
+          "questionAudio": "audio/day07/interview-01-q4.mp3",
+          "answerAudio": "audio/day07/interview-01-a4.mp3"
+        }
+      ],
+      "wordCount": 343
+    }
+  ]
+}

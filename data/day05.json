@@ -1,0 +1,1003 @@
+{
+  "day": 5,
+  "title": "経済学・社会学と意思決定",
+  "items": [
+    {
+      "id": "day05-academic-01",
+      "day": 5,
+      "category": "academic",
+      "title": "Why the next ticket matters",
+      "focus": "追加費用と既払い費用",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day05/academic-01.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Suppose a student buys a ticket for an outdoor film, then learns that heavy rain is likely. The ticket cannot be refunded, but the student can stay home, watch a different film, or still go to the event. The amount paid earlier is the same under each of these choices, so it cannot change what any of them offers from now on. Economists call this a sunk cost. The relevant considerations might include enjoying time with friends, getting wet, or saving an hour of travel. A cost already paid can be relevant to learning for future decisions, of course. The student might check whether the organizer offers weather insurance next time. That lesson is separate from deciding what to do tonight. One way to test whether an earlier payment is driving a decision is to ask what you would do if someone had given you the ticket for free. If your preferences suddenly change, it helps to ask what fact about tonight changed. Sometimes there is a good reason to attend despite the rain, but wanting the past payment to feel worthwhile is not itself a benefit the trip provides.",
+          "ja": "野外映画の券を買った後に大雨の予報を知ったとします。払い戻し不可でも、家にいる、別の映画を見る、会場に行く選択ができます。どれでも既払い額は同じなので、これから得られるものには影響しません。これを埋没費用と呼びます。友人に会える、濡れる、移動の1時間を節約できるなどが今の判断材料です。既払い費用は次に天候保険を調べるなど将来の判断には役立ちますが、今夜の選択とは別です。券を無料でもらっていたらどうするか考えれば、支払いに引きずられているか確認できます。選択が変わるなら、今夜のどの条件が変わったのかを考えます。雨でも行く理由はありえますが、支払いを無駄にしたくないという気持ち自体は外出による利益ではありません。",
+          "gloss": [
+            {
+              "en": "sunk cost",
+              "ja": "埋没費用"
+            },
+            {
+              "en": "driving a decision",
+              "ja": "判断を左右している"
+            }
+          ],
+          "rate": "-13%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the lecture mainly explaining?",
+          "options": [
+            "Why an unrecoverable expense should not determine a current choice",
+            "How rainy weather changes ticket prices",
+            "How to calculate travel insurance",
+            "Why outdoor cinemas offer discounts"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why mention a free ticket?",
+          "options": [
+            "To compare films by genre",
+            "To change the weather forecast",
+            "To isolate the effect of having paid",
+            "To show why free events are crowded"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which factor is still relevant tonight?",
+          "options": [
+            "The amount another student paid last year",
+            "The time needed to reach the event",
+            "The cost of printing the ticket",
+            "The price printed on the old ticket alone"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "When might the old payment be useful information?",
+          "options": [
+            "When planning how to buy future tickets",
+            "When demanding a refund that is unavailable",
+            "When estimating the running time",
+            "When determining whether the rain will stop"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 190
+    },
+    {
+      "id": "day05-academic-02",
+      "day": 5,
+      "category": "academic",
+      "title": "A shared resource with a busy season",
+      "focus": "個々の判断と全体への影響",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day05/academic-02.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AvaNeural",
+          "en": "Consider a small town with a public parking lot near a lakeside path. There is rarely a shortage of spaces in winter. On summer weekends, though, drivers may circle the lot for a long time, and traffic can block the road to the lake. For each driver, waiting a few more minutes might seem worthwhile. But that choice also makes it harder for people behind them to move, a cost they may barely notice. A town could respond with a fee that applies only at busy times. Some visitors might then come earlier or park elsewhere and walk, leaving spaces available for people who need them. A fee can also raise questions of fairness. A resident who works an irregular schedule might have no choice about going at peak times. The town could instead reserve some short stay spaces, or provide a shuttle from a cheaper lot. Before choosing, planners might count how long vehicles stay, ask which visitors have alternatives, and observe whether users shift to nearby residential streets. Managing a shared resource calls for examining who benefits and where unintended congestion might end up.",
+          "ja": "湖畔の道に近い町営駐車場を考えます。冬は空いていても夏の週末は車が長く回り、道をふさぐことがあります。一人には数分待つ価値があっても、その判断は後続車の通行を妨げます。本人には見えにくい費用です。混む時間だけ料金を課せば、早く来る、別の場所に停めて歩く人もいて、必要な人に空きができます。公平性の問題もあり、勤務時間が不規則なら混雑時を避けられないことがあります。短時間枠を確保したり、安い駐車場から送迎したりする案もあります。滞在時間、他の手段を選べる人、周辺住宅街への流入を調べてから決められます。共有資源の管理では誰が利益を得て、予期しない混雑がどこへ動くかを見る必要があります。",
+          "gloss": [
+            {
+              "en": "peak times",
+              "ja": "混雑する時間帯"
+            },
+            {
+              "en": "unintended congestion",
+              "ja": "意図しなかった混雑"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why might an individual driver keep circling?",
+          "options": [
+            "The fee falls each time around",
+            "Waiting briefly can appear worthwhile to that driver",
+            "The shuttle is unavailable in winter",
+            "The road is closed for repairs"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Why might charging a fee improve availability?",
+          "options": [
+            "The fee creates additional land",
+            "Drivers can stay as long as they like",
+            "Some drivers may change when or how they visit",
+            "All workers will be given new schedules"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What is a fairness concern?",
+          "options": [
+            "The lake is too far from town",
+            "Visitors spend less time at the lake",
+            "Some users have limited flexibility during peak times",
+            "Residents prefer larger parking spaces"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Why check nearby residential streets?",
+          "options": [
+            "To count employees without cars",
+            "To find out how large the lake is",
+            "To add winter sports facilities",
+            "To see whether congestion is merely moved"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 186
+    },
+    {
+      "id": "day05-academic-03",
+      "day": 5,
+      "category": "academic",
+      "title": "How a question changes a survey",
+      "focus": "調査設計と回答の解釈",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day05/academic-03.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "en": "Suppose a university wants to know how often students use its exercise facilities. It asks whether they work out regularly. Some students interpret regularly to mean every day, while others think once a week is enough. A high rate of agreement may therefore conceal large differences in behavior. Asking how many times someone visited a campus facility during the last seven days gives respondents a clearer task, although it would miss exercise at home or at an off campus center. The correct wording depends on what the survey is meant to measure. Order matters as well. If a questionnaire lists crowded changing rooms before asking about overall satisfaction, people may think especially about that problem while responding. A researcher could put the broad question first or randomly assign respondents to receive different orders, then check whether the order changed the result. It is also useful to test questions in a small pilot study and invite respondents to explain how they understood them. Sometimes an item that looked clear to its writer turns out to ask two things at once, which makes a single answer hard to interpret.",
+          "ja": "大学が運動施設の利用頻度を知り、「定期的に運動しますか」と尋ねます。「定期的」を毎日とする人も毎週とする人もいるため、同意率が高くても行動は異なります。「過去7日間に学内施設を何回訪ねましたか」は明確ですが、家や学外の運動は含みません。測る内容で文面が決まります。順序も重要で、全体満足度の前に更衣室混雑を挙げると、その問題に意識が向きます。全体の問いを先に置くか、回答者に順序を無作為に割り当てて結果の違いを確認できます。小規模な予備調査で、質問をどう理解したか聞くのも有効です。作成者には明快でも、一問で二つ尋ねていると、一つの回答の意味を取りにくくなります。",
+          "gloss": [
+            {
+              "en": "conceal",
+              "ja": "覆い隠す"
+            },
+            {
+              "en": "randomly assign",
+              "ja": "無作為に割り当てる"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is wrong with asking if students exercise regularly?",
+          "options": [
+            "The university cannot define exercise facilities",
+            "Only staff members can respond",
+            "The answer always refers to home exercise",
+            "Students may interpret the frequency differently"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What does the seven-day question leave out?",
+          "options": [
+            "The relevant campus building",
+            "Exercise in locations outside the campus facilities",
+            "The specific period covered",
+            "The number of campus visits"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Why vary the order in a survey experiment?",
+          "options": [
+            "To force all respondents to agree",
+            "To remove the need for any broad question",
+            "To ensure people finish at the same time",
+            "To test whether earlier questions influence later answers"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What can a pilot study reveal?",
+          "options": [
+            "The final budget for changing rooms",
+            "That different readers understand a question differently",
+            "Whether the study has been published",
+            "Which respondents bought gym cards"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 187
+    },
+    {
+      "id": "day05-academic-04",
+      "day": 5,
+      "category": "academic",
+      "title": "When informal roles shape a team",
+      "focus": "制度と実際のふるまい",
+      "theme": "academic",
+      "level": "C1",
+      "audio": "audio/day05/academic-04.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-AU-NatashaNeural",
+          "en": "In a group project, a manager might list roles such as coordinator, writer, and presenter. The list gives everyone a starting point, but an informal division of labor can develop over time. Perhaps a person who is not the coordinator has the best understanding of the deadline and begins to answer most questions about scheduling. Or a quiet participant with technical experience consistently checks calculations before anyone sends them out. These roles can improve the work, but they may be invisible when supervisors evaluate contributions. They can also create a problem if one person informally holds crucial information and then leaves. Researchers can learn about the pattern by asking team members whom they seek for advice on different tasks. They should avoid assuming that someone named often must be the most capable person overall. That person may simply be the easiest to reach. For a team that relies heavily on informal roles, one practical step is to document recurring decisions and share access to essential information. The goal is to preserve the benefits of flexible cooperation without making successful work depend on a single individual.",
+          "ja": "チームには調整役、執筆者、発表者などの肩書がありますが、時間とともに非公式な分担が生まれます。締め切りに詳しい別の人が日程質問に答えたり、物静かな技術経験者が毎回計算を確認したりします。作業には役立ちますが、評価時に見えにくく、重要情報を持つ人が離れると問題になります。どの仕事で誰に相談するか聞くと実態がわかります。ただよく名前の挙がる人が全体で最も有能と決めつけないこと。単に連絡しやすいのかもしれません。非公式な役割への依存度が高ければ、繰り返す判断を記録し重要情報へのアクセスを共有できます。柔軟な協力を活かしながら一人への依存を減らすのが目的です。",
+          "gloss": [
+            {
+              "en": "division of labor",
+              "ja": "分業"
+            },
+            {
+              "en": "consistently",
+              "ja": "毎回安定して"
+            }
+          ],
+          "rate": "+8%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What distinction is central to the lecture?",
+          "options": [
+            "Assigned jobs versus roles that emerge in practice",
+            "Strong teams versus large teams",
+            "Advice given versus advice ignored",
+            "Paid work versus study"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What problem could emerge when a member leaves?",
+          "options": [
+            "The project gains too much checking",
+            "Everyone receives a different title",
+            "Information that person held may be lost to the team",
+            "The informal role becomes easier to identify"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Why is a frequently mentioned member not necessarily most skilled?",
+          "options": [
+            "They may not have a schedule",
+            "None of the questions concern work",
+            "They may just be easy to contact",
+            "Only the supervisor's opinion matters"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What practice does the lecturer suggest?",
+          "options": [
+            "Create shared records of recurring decisions",
+            "Ask one person to make every decision",
+            "Stop members giving each other advice",
+            "Hire a new coordinator for each week"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 185
+    },
+    {
+      "id": "day05-conversation-01",
+      "day": 5,
+      "category": "conversation",
+      "title": "Budgeting for a club event",
+      "focus": "必要な証拠",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/conversation-01.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "Our club has enough money for the hall, but the caterer needs a deposit. Can we use the event budget for it?",
+          "ja": "部には会場代はありますが、ケータリングは前金が要ります。イベント予算を使えますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "Yes, but get a written quote first. The treasurer can't reimburse an amount based on a phone conversation.",
+          "ja": "はい、先に見積もりを書面で取ってください。会計は電話の話だけでは精算できません。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "They offered to email it today. Should I pay when I receive it?",
+          "ja": "今日メールで送ってくれるそうです。届いたら支払いますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "Send it to the treasurer before you pay. The quote needs to state when the remaining balance is due.",
+          "ja": "支払い前に会計へ送ってください。残金の期限も記載が必要です。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the club need to pay soon?",
+          "options": [
+            "A new membership fee",
+            "A speaker's train fare",
+            "A printing bill",
+            "A catering deposit"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What must be on the quote?",
+          "options": [
+            "The name of every guest",
+            "The hall's dimensions",
+            "The number of votes",
+            "The final payment date"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 72
+    },
+    {
+      "id": "day05-conversation-02",
+      "day": 5,
+      "category": "conversation",
+      "title": "A rush at the help desk",
+      "focus": "優先順位と役割",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/conversation-02.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "There are eight people waiting for help with registration. Should I make another computer available in the lobby?",
+          "ja": "登録サポートを8人が待っています。ロビーで別のパソコンを使えるようにしましょうか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "That would help if they all needed a computer. Could you check who just wants to know which form to use?",
+          "ja": "全員がパソコンを必要とするなら役立ちます。使う書類だけ知りたい人を確認してくれますか。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "Right, I can direct those people to the examples on the noticeboard.",
+          "ja": "そうですね、掲示板の記入例へ案内できます。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Exactly. Then the people with account problems can stay in line for me.",
+          "ja": "その通り。アカウントの問題がある人は私の列に残れます。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the staff member hesitate to make another computer available?",
+          "options": [
+            "Only one staff member may use any computer",
+            "Some people may not need one",
+            "It is a public holiday",
+            "The noticeboard is missing"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which people should stay in line?",
+          "options": [
+            "Those reading examples",
+            "Those with account problems",
+            "People with a completed form",
+            "Visitors looking for the lecture hall"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 64
+    },
+    {
+      "id": "day05-conversation-03",
+      "day": 5,
+      "category": "conversation",
+      "title": "Booking a guest speaker",
+      "focus": "条件を先に確かめる",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/conversation-03.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Our guest speaker can come on either Monday or Friday. Friday suits the committee better. Can I confirm it?",
+          "ja": "講演者は月曜でも金曜でも来られます。委員会には金曜が好都合です。確定していいですか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Check whether the larger room is free. The room we used last time filled up, even though we expected a small audience.",
+          "ja": "大きい会場が空いているか確認してください。前回は少人数と思ったのに満員でした。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "If it isn't free, we could use the smaller room and take reservations.",
+          "ja": "空いていなければ小さい部屋で予約制にできます。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Yes, but tell the speaker if we have to limit attendance. They might prefer Monday in that case.",
+          "ja": "はい、ただ人数制限するなら講演者に伝えてください。その場合は月曜を好むかもしれません。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why check a larger room?",
+          "options": [
+            "The committee cannot meet in small rooms",
+            "The speaker requires a stage",
+            "Attendance was higher than expected at a previous event",
+            "Monday is a holiday"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What might cause the speaker to favor Monday?",
+          "options": [
+            "Reservations are free",
+            "The committee prefers Friday",
+            "Friday attendance would be limited",
+            "The previous event ended early"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 72
+    },
+    {
+      "id": "day05-conversation-04",
+      "day": 5,
+      "category": "conversation",
+      "title": "A confusing checkout receipt",
+      "focus": "明細と返金",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/conversation-04.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "I thought the workshop was free for library members. Why is there a charge on my receipt?",
+          "ja": "講習は図書館会員なら無料と思いました。なぜレシートに請求がありますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "Admission is free. The charge is for a kit to take home. You can borrow the same materials here during the workshop.",
+          "ja": "参加は無料です。費用は持ち帰り用キットです。講習中は同じ材料を借りられます。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "I must have selected the kit accidentally. I haven't opened it. Can I return it?",
+          "ja": "間違ってキットを選んだようです。未開封ですが返品できますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "Yes, bring it back with that receipt by the end of the day.",
+          "ja": "はい、今日中にレシートと持参してください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What was the charge for?",
+          "options": [
+            "A fee for using the printer",
+            "An overdue loan",
+            "A kit that participants keep",
+            "A guest ticket"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What should the student bring to return the kit?",
+          "options": [
+            "The receipt",
+            "A registration form",
+            "New materials",
+            "A member's signature"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 67
+    },
+    {
+      "id": "day05-announcement-01",
+      "day": 5,
+      "category": "announcement",
+      "title": "Student market payment options",
+      "focus": "支払い方法の例外",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/announcement-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Saturday's student market will accept card payments at most stalls. The used clothing stall will take cash only while its card reader is being replaced. If you need cash, the machine in the student center is operating again. The information desk cannot exchange large bills, so please bring small ones if possible.",
+          "ja": "土曜の学生マーケットでは大半の店がカード払い可能です。古着店は端末交換中で現金のみです。現金が必要なら学生会館のATMが復旧しました。案内所は高額紙幣の両替ができないので、できれば小額紙幣をお持ちください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where are cards temporarily unavailable?",
+          "options": [
+            "At all stalls",
+            "At the student center machine",
+            "At the used clothing stall",
+            "At the registration desk"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What does the announcer recommend bringing?",
+          "options": [
+            "Small bills",
+            "A library card",
+            "A replacement reader",
+            "A printed map"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 52
+    },
+    {
+      "id": "day05-announcement-02",
+      "day": 5,
+      "category": "announcement",
+      "title": "Feedback sessions in two formats",
+      "focus": "選択条件の聞き取り",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/announcement-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The student council is holding two feedback sessions about transport next week. Tuesday's meeting will be in person. The Thursday session will take place online and cover the same questions. Please attend only one session so we can hear from as many different people as possible. A written form will also be available.",
+          "ja": "学生会が来週、交通について意見を聞く会を二回開きます。火曜は対面、木曜は同じ質問を扱うオンラインです。多くの人の声を聞くため、出席は一回だけにしてください。書面のフォームも用意します。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is different between the meetings?",
+          "options": [
+            "The transport issue",
+            "The questions covered",
+            "The allowed number of opinions",
+            "The format of attendance"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why should each person attend just one meeting?",
+          "options": [
+            "To prevent any written comments",
+            "To validate their registration",
+            "To leave room for more different participants",
+            "To make later meetings shorter"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 53
+    },
+    {
+      "id": "day05-response-01",
+      "day": 5,
+      "category": "response",
+      "title": "Dividing costs",
+      "focus": "負担額を確認",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/response-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "How should we split the cost?",
+          "ja": "費用はどう分けますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "The printer is downstairs.",
+            "Let's pay equal shares.",
+            "I don't know the opening hours.",
+            "The invoice came on Friday."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day05-response-02",
+      "day": 5,
+      "category": "response",
+      "title": "A campus venue",
+      "focus": "空き時間の確認",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/response-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Is the hall free after lunch?",
+          "ja": "昼食後に会場は空いていますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Lunch cost ten dollars.",
+            "Yes, until the evening class.",
+            "It has a good sound system.",
+            "We bought extra chairs."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day05-response-03",
+      "day": 5,
+      "category": "response",
+      "title": "A volunteer rota",
+      "focus": "できない依頼への代案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/response-03.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-GB-RyanNeural",
+          "en": "Could you cover the last shift?",
+          "ja": "最後の当番を代われますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "The door was locked last night.",
+            "We can put a cover on it.",
+            "My class started early.",
+            "I can't, but Mei may be able to."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day05-response-04",
+      "day": 5,
+      "category": "response",
+      "title": "An unclear instruction",
+      "focus": "理解確認",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/response-04.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-AU-NatashaNeural",
+          "en": "I couldn't follow the last instruction.",
+          "ja": "最後の指示がわかりませんでした。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Let me go over it again.",
+            "The meeting is in room nine.",
+            "It wasn't a long queue.",
+            "We have the same registration number."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day05-response-05",
+      "day": 5,
+      "category": "response",
+      "title": "Extra chairs",
+      "focus": "数を尋ねる",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/response-05.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "How many more chairs do we need?",
+          "ja": "あと何脚必要ですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "They were surprisingly comfortable.",
+            "They're on the left.",
+            "Three should be enough.",
+            "We had a meeting yesterday."
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day05-response-06",
+      "day": 5,
+      "category": "response",
+      "title": "Sending a reminder",
+      "focus": "行動の予定",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/response-06.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Have you reminded the group about tomorrow?",
+          "ja": "グループに明日のことを念押ししましたか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Tomorrow should be sunny.",
+            "The group was smaller last year.",
+            "Yes, the noticeboard is by the lift.",
+            "Not yet. I'll send a message now."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day05-repeat-01",
+      "day": 5,
+      "category": "repeat",
+      "title": "受付の引き継ぎ",
+      "focus": "期限と作業指示",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/repeat-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Open the side door.",
+          "ja": "横のドアを開けてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Count the badges before lunch.",
+          "ja": "昼食前に名札を数えてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The spare forms are under the desk.",
+          "ja": "予備の用紙は机の下にあります。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Use the list to check each visitor in.",
+          "ja": "名簿で来場者の受付をしてください。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "If the line gets longer, open the second registration desk.",
+          "ja": "列が長くなったら2番目の受付を開けてください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Anyone who signed up online should already appear on the list we printed.",
+          "ja": "オンラインで登録した人は印刷した名簿に載っているはずです。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "At the end of your shift, tell the next volunteer which tasks still need to be done.",
+          "ja": "交代時に残っている作業を次の担当に伝えてください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "学内イベントの受付担当を引き継ぎます。",
+      "wordCount": 64
+    },
+    {
+      "id": "day05-repeat-02",
+      "day": 5,
+      "category": "repeat",
+      "title": "ミーティングの準備",
+      "focus": "未来と比較",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/repeat-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Check the room number.",
+          "ja": "部屋番号を確認してください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Put the chairs in pairs.",
+          "ja": "椅子は2脚ずつ並べてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The guests will arrive shortly after noon.",
+          "ja": "来客は正午の少し後に到着します。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "We need more water than we ordered yesterday.",
+          "ja": "昨日注文したより多くの水が要ります。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Please print two copies of the schedule for each table.",
+          "ja": "各テーブルに予定表を2部ずつ印刷してください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "If the speaker arrives early, show her where she can test the microphone.",
+          "ja": "講演者が早く着いたらマイクを試せる場所へ案内してください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Before the meeting begins, check that the people sitting at the back can read the slides.",
+          "ja": "開会前に後方の人がスライドを読めるか確認してください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "会議の準備について施設担当から指示を受けます。",
+      "wordCount": 63
+    },
+    {
+      "id": "day05-interview-01",
+      "day": 5,
+      "category": "interview",
+      "title": "Fair and efficient group decisions",
+      "focus": "経験に応用できる判断と例",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day05/interview-01-q1.mp3",
+      "segments": [
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "What role would you choose in a group project that has a short deadline?",
+          "ja": "締め切りの短いグループ課題ならどんな役を選びますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would choose to coordinate the work because a short deadline makes it important to notice dependencies early. I would ask each member what they need before they can start and record those dependencies on a shared page. For example, someone preparing slides might need a graph before the end of the day. I would keep the plan short and check it once each morning so that the group could adjust without another long meeting.",
+          "ja": "短い期限では作業の依存関係を早く知る必要があるので調整役を選びます。各担当者が始める前に必要なものを聞き、共有ページに記録します。スライド担当が今日中にグラフを必要とする例があります。計画を短くし、毎朝一度確認すれば、長い会議を開かず調整できます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Is it better to divide tasks equally or according to each person's strengths?",
+          "ja": "作業は平等に割り振るべきですか、各自の得意分野に合わせるべきですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would start from people's strengths, then check whether the overall workload is fair. Equal numbers of tasks can be misleading because one calculation may take longer than several small edits. Assigning the calculation to someone who understands it can also improve quality. Still, I would ask another member to review the result so that more than one person learns how it was done. The team can balance time and learning without assigning identical work.",
+          "ja": "得意分野から決め、全体の負担が公平か確認します。計算一つが小さな編集数件より時間がかかるため、件数が同じでも公平とは限りません。詳しい人に計算を任せると質も上がります。ただ別の人にも確認してもらい、やり方を複数人が学べるようにします。同一作業を割り当てず時間と学びを両立できます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "What should a team leader do when two members disagree about a plan?",
+          "ja": "計画について二人の意見が割れたら、リーダーはどうすべきですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would ask each person to describe the main risk they see and what evidence would change their mind. An argument about meeting online, for instance, might really be about whether everyone can open the same software. If we can test that in ten minutes, the disagreement becomes easier to resolve. If we cannot test it, I would choose a solution we can reverse and agree on a date to check how it is working.",
+          "ja": "各自が見ている主なリスクと、どんな証拠なら考えを変えるかを聞きます。オンライン会議の議論は、実は全員が同じソフトを使えるかどうかが論点かもしれません。10分で試せれば解決しやすくなります。試せなければ元に戻せる案を選び、どう機能しているか確認する日を決めます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Should group projects affect every member's grade in the same way?",
+          "ja": "グループ課題は全員の成績に同じように反映すべきですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would include a shared score for the final product and a smaller individual score for a brief explanation of each person's contribution. The shared part encourages members to help one another, while the individual part recognizes work that may not be obvious in a presentation. For example, someone who checked the data might deserve credit even if they never spoke. Both parts should be explained at the beginning so students know what matters.",
+          "ja": "成果物に対する全員共通の点に加え、各自が貢献を短く説明する個人点を少し加えます。共有点は助け合いを促し、個人点は発表で見えにくい作業を評価できます。たとえば発言しなくてもデータを確認した人は評価に値します。何が大切か伝わるよう両者を最初に説明します。"
+        }
+      ],
+      "context": "グループの意思決定について意見を述べます。",
+      "responseSeconds": 45,
+      "pairs": [
+        {
+          "questionAudio": "audio/day05/interview-01-q1.mp3",
+          "answerAudio": "audio/day05/interview-01-a1.mp3"
+        },
+        {
+          "questionAudio": "audio/day05/interview-01-q2.mp3",
+          "answerAudio": "audio/day05/interview-01-a2.mp3"
+        },
+        {
+          "questionAudio": "audio/day05/interview-01-q3.mp3",
+          "answerAudio": "audio/day05/interview-01-a3.mp3"
+        },
+        {
+          "questionAudio": "audio/day05/interview-01-q4.mp3",
+          "answerAudio": "audio/day05/interview-01-a4.mp3"
+        }
+      ],
+      "wordCount": 350
+    }
+  ]
+}

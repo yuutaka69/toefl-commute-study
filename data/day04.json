@@ -1,0 +1,1002 @@
+{
+  "day": 4,
+  "title": "歴史・考古学と文化資料",
+  "items": [
+    {
+      "id": "day04-academic-01",
+      "day": 4,
+      "category": "academic",
+      "title": "What a broken bowl can tell us",
+      "focus": "資料の偏りと結論",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day04/academic-01.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Archaeologists frequently find pottery in pieces. The broken vessels left behind at a settlement can contain evidence about what people cooked or stored, but researchers cannot assume that every piece came from the place where it was found. A merchant might have brought a large jar from another region. To explore its origin, researchers can compare the minerals embedded in the clay with materials available near different settlements. Matching a sample to one of those sources narrows the possibilities, especially if several places have distinctive geology. Yet a match by itself does not show exactly how a jar moved. A potter could have transported clay and made the container near the excavation site. An existing jar could have changed hands several times before arriving. Researchers therefore look for independent clues, such as discarded pieces from firing mistakes and evidence of a kiln. Finding both near a clay deposit would make local production more plausible. This example illustrates a broader idea in archaeology. An object's material, the place it was made, and the place it was eventually discarded may all tell different parts of its history.",
+          "ja": "考古学者は土器を破片で見つけることが多く、何を調理・保存したかがわかる場合がありますが、出土地で作られたとは限りません。商人が遠方から壺を運んだかもしれません。産地を調べるには粘土の鉱物と各集落周辺の材料を比べます。地質が特徴的なら、一致によって候補を絞れますが、壺の移動経路まではわかりません。陶工が粘土だけ運んで出土地付近で作ったかもしれず、完成品が人から人へ渡った可能性もあります。焼成に失敗した破片や窯の跡など別の手がかりを探し、両方が粘土の産地近くにあれば地元生産がもっともらしくなります。素材、製作地、廃棄地はそれぞれ異なる来歴を示しうるのです。",
+          "gloss": [
+            {
+              "en": "narrows the possibilities",
+              "ja": "可能性を絞る"
+            },
+            {
+              "en": "changed hands",
+              "ja": "持ち主が変わった"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the lecture mainly about?",
+          "options": [
+            "How pottery changed recipes",
+            "How to restore a complete jar",
+            "How modern shops transport clay",
+            "How different evidence helps explain where a vessel was made"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What can a mineral match do on its own?",
+          "options": [
+            "Identify the merchant",
+            "Narrow the likely sources of clay",
+            "Establish the number of owners",
+            "Show that the jar never moved"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Why mention firing mistakes?",
+          "options": [
+            "To estimate cooking temperatures",
+            "Discarded pieces can provide evidence of local production",
+            "Failed pots are always imported",
+            "To describe the value of complete bowls"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What does the final point suggest?",
+          "options": [
+            "Soil near a kiln has no use",
+            "All broken bowls come from elsewhere",
+            "Clay and bowls move in the same way",
+            "A find location can differ from a production location"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 185
+    },
+    {
+      "id": "day04-academic-02",
+      "day": 4,
+      "category": "academic",
+      "title": "Tracing a city through old maps",
+      "focus": "目的に応じた情報の選択",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day04/academic-02.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AvaNeural",
+          "en": "Suppose two historical maps of the same town disagree about the width of a river. A reader might decide that the more detailed map must be more accurate. But detail depends on purpose. One map may have been drawn for people navigating a boat, with careful measurements near the harbor. The other may show parcels of land and use thick blue ink simply to mark a boundary. In that case, the width of the blue band says little about the width of the actual river. Historians begin by asking who made a map and who was expected to use it. Dates matter too. A flood, engineering project, or gradual movement of a riverbank might have changed the landscape in the years between surveys. To check which explanation fits, investigators can compare maps with records of bridge repairs, accounts of floods, and surviving features along the bank. Even then they may conclude that only some parts can be compared confidently. A map can provide excellent evidence about the questions its makers cared about, while leaving other parts of the landscape uncertain.",
+          "ja": "同じ町の古地図二枚で川幅が違うと、細かい方が正確と思うかもしれません。しかし細部は目的次第です。一枚は船のため港近くを正確に測り、もう一枚は土地区画を示すため太い青線で境界を描いたのかもしれません。後者では青線の太さから実際の川幅はほとんどわかりません。歴史家は誰が誰のために作ったかを問います。日付も重要です。洪水・工事・川岸の緩やかな移動で測量間に地形が変わりえます。橋の修理記録や洪水の記述、残る岸辺の地物と照合できます。それでも確実に比べられる箇所は一部かもしれません。地図は作り手が重視した問いには優れた証拠で、他の点には不確かさが残ります。",
+          "gloss": [
+            {
+              "en": "parcels of land",
+              "ja": "土地区画"
+            },
+            {
+              "en": "surviving features",
+              "ja": "現存する地物"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is inconsistent between the two maps in the opening example?",
+          "options": [
+            "They use different names for the harbor",
+            "They represent different cities",
+            "One map has no river",
+            "They show the river at different widths"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why might a property map use a thick line?",
+          "options": [
+            "To measure the age of a bridge",
+            "To show an average depth",
+            "To show where boats can turn",
+            "To make a boundary visible"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "How would bridge records be useful?",
+          "options": [
+            "They can supply evidence about physical changes",
+            "They make dates irrelevant",
+            "They show what kind of ink was used",
+            "They prove that both maps had one creator"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What should readers consider before trusting a map detail?",
+          "options": [
+            "What the map was intended to show",
+            "The price of the map",
+            "Which map is larger",
+            "Whether it uses blue ink"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 180
+    },
+    {
+      "id": "day04-academic-03",
+      "day": 4,
+      "category": "academic",
+      "title": "Preserving an object by changing its surroundings",
+      "focus": "保存対策の理由",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day04/academic-03.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "en": "A museum acquires a wooden box with a painted surface. During its first winter in the building, the paint begins to lift at several edges. A conservator may repair the loose areas, but it also makes sense to ask why the damage appeared. Wood can take up or lose moisture as the air around it changes. As a result, it can change size slightly. A layer of paint may respond differently, so changes in humidity can put stress on the interface between the paint and the wood. The conservator can install a device to record such changes throughout the day. Measurements near the box matter more than the temperature shown on a thermostat across the building. For example, a display case close to a vent may experience sharp local changes when heating turns on. Moving the case away from the vent or improving its seals might reduce those changes. The appropriate adjustment depends on the materials and their condition. The key lesson is that treatment includes paying attention to the surroundings, because an object can deteriorate again if the source of stress remains.",
+          "ja": "博物館の彩色木箱が建物で最初の冬を迎えると、縁の塗膜が浮き始めました。修復に加え原因を調べます。周りの空気が変わると木は水分を吸放出してわずかに伸縮します。塗膜の反応が異なれば、湿度変化で境界に力がかかります。保存担当者は一日の変化を記録できます。離れた温度調節器より箱の近くで測る方が大切です。換気口近くのケースでは暖房作動時に急な局所変化が起こることがあります。ケースを移したり密閉を改善したりすると変化を抑えられます。適切な調整は素材と状態次第です。劣化の要因が残れば再び傷むので、処置には周囲への配慮も含まれます。",
+          "gloss": [
+            {
+              "en": "take up",
+              "ja": "吸収する"
+            },
+            {
+              "en": "put stress on",
+              "ja": "～に負荷をかける"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why did the conservator investigate the surroundings?",
+          "options": [
+            "The cause of damage could remain after a repair",
+            "The museum planned to sell the box",
+            "The artist's name was unknown",
+            "A new label might cover the damage"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What can make paint lift?",
+          "options": [
+            "An increase in visitors alone",
+            "Different responses of paint and wood to humidity",
+            "An incorrect date on the label",
+            "The recording device emitting sound"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Why measure close to the exhibit?",
+          "options": [
+            "The thermostat lacks a display",
+            "The box measures room temperature itself",
+            "Conditions at the box can vary locally",
+            "Staff cannot access any other rooms"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which solution is suggested as an example?",
+          "options": [
+            "Disable all museum ventilation permanently",
+            "Move the case away from the vent",
+            "Replace wood with steel",
+            "Paint over every edge"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 183
+    },
+    {
+      "id": "day04-academic-04",
+      "day": 4,
+      "category": "academic",
+      "title": "How printers reused expensive materials",
+      "focus": "物質的痕跡から推論する",
+      "theme": "academic",
+      "level": "C1",
+      "audio": "audio/day04/academic-04.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-AU-NatashaNeural",
+          "en": "A historian examining early printed pages might notice that the same small decoration appears in two books. If the pattern includes an unusual crack or a missing corner, the similarity may provide a clue that the books were printed with the same physical block. Creating a carved illustration took labor, so workshops could reuse blocks in different publications or sell them to another printer. Wear can add another layer to the story. If one impression shows a line intact and a second shows a break in that line, it is reasonable to consider whether the unbroken impression came first. However, the darker impression is not necessarily the earlier one. Variations in ink, paper, and pressure could make the same block look quite different on two pages. To test a proposed sequence, the historian can look for the same damage in several copies and check publication records. A printed page therefore contains two kinds of information. One is the information its creators meant readers to see. The other is physical evidence about the workshop, the equipment, and the decisions that left traces on the page.",
+          "ja": "初期の印刷物を調べると、二冊に同じ小さな装飾がある場合があります。珍しいひびや欠けまで共通なら、同じ版木を使った手がかりになります。彫刻には手間がかかり、工房は版木を別の刊行物に再利用したり他の印刷業者に売ったりできました。摩耗も情報を与えます。一方に切れ目のない線、他方に線の断絶があれば、前者が先かもしれません。ただ濃い印影が古いとは限りません。インク・紙・圧力の違いで同じ版でも異なって見えます。順序を調べるには複数の冊子で同じ損傷を探し、出版記録と照合します。印刷物には作者が伝える情報と、工房や道具、ページに痕跡を残した判断を伝える物質的証拠の二つがあります。",
+          "gloss": [
+            {
+              "en": "carved illustration",
+              "ja": "彫り込んだ挿絵"
+            },
+            {
+              "en": "intact",
+              "ja": "損傷していない"
+            }
+          ],
+          "rate": "+3%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the lecture primarily describe?",
+          "options": [
+            "How to translate book titles",
+            "How to make modern ink",
+            "Why books were bound by hand",
+            "How printed details provide evidence about production"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why is a distinctive crack important?",
+          "options": [
+            "It proves two printers read the same text",
+            "It identifies which pages got wet",
+            "It shows where a book was read",
+            "It could link impressions made from one block"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why is darker ink weak evidence for dating a print?",
+          "options": [
+            "Ink color always fades at a known rate",
+            "Dark pages cannot show damage",
+            "Older books never use thick ink",
+            "Other printing conditions affect darkness"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "How might the historian test a proposed sequence?",
+          "options": [
+            "Measure the sizes of the books only",
+            "Look at defects in multiple copies and consult records",
+            "Compare modern reprints only",
+            "Choose the darker print first"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 184
+    },
+    {
+      "id": "day04-conversation-01",
+      "day": 4,
+      "category": "conversation",
+      "title": "Accessing a rare book",
+      "focus": "来訪に必要な準備",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/conversation-01.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "I'd like to consult a book in the special collection. Can I just turn up on Friday?",
+          "ja": "特別蔵書を閲覧したいです。金曜に直接来てもいいですか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "You need an appointment because we have to bring the book from storage. There's an opening at eleven.",
+          "ja": "保管庫から出すので予約が必要です。11時が空いています。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "That works. Can I take photographs for my research notes?",
+          "ja": "それで大丈夫です。研究メモ用に撮影できますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "Yes, if you turn off the flash and ask the reading room assistant first.",
+          "ja": "はい、フラッシュを切り、先に閲覧室の係員に尋ねてください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is an appointment needed?",
+          "options": [
+            "The library closes on Fridays",
+            "All reading rooms are being painted",
+            "The book must be fetched from storage",
+            "The student has no card"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What must the student do before taking pictures?",
+          "options": [
+            "Pay a fee",
+            "Request a different book",
+            "Bring a lamp",
+            "Ask the assistant"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 59
+    },
+    {
+      "id": "day04-conversation-02",
+      "day": 4,
+      "category": "conversation",
+      "title": "Revising a display label",
+      "focus": "専門用語を言い換える",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/conversation-02.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "I wrote a label for the clay cup, but I'm not sure whether visitors will understand the term firing temperature.",
+          "ja": "土器のカップの説明を書きましたが、「焼成温度」が来場者に通じるか心配です。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Could you describe how hot the oven had to be? People can follow that without knowing the technical term.",
+          "ja": "窯をどれほど熱くする必要があったか書けますか。専門語なしでもわかります。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "Right. And I'll keep the term in the longer description on our website.",
+          "ja": "そうですね。ウェブの長い説明には用語を残します。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "That makes sense. The label should be brief enough to read while standing.",
+          "ja": "良いですね。説明板は立ったまま読める短さが必要です。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the staff member suggest?",
+          "options": [
+            "Increase the temperature",
+            "Remove the website",
+            "Use a more familiar expression",
+            "Add a second cup"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Where will the term remain?",
+          "options": [
+            "On a sign outside",
+            "In a paper application",
+            "In an online description",
+            "On a ticket"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 65
+    },
+    {
+      "id": "day04-conversation-03",
+      "day": 4,
+      "category": "conversation",
+      "title": "A missing citation",
+      "focus": "参加者から資料を確認",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/conversation-03.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "The slides list a map from the archive, but I can't find who made it. Should I leave it out of my essay?",
+          "ja": "スライドに文書館の地図がありますが作者を見つけられません。論文に載せない方がいいですか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Before you decide, search for the collection number in the slide notes. The catalogue may at least identify when the map was drawn.",
+          "ja": "決める前にノート欄の資料番号で検索してください。目録で少なくとも作成年がわかるかもしれません。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "So I could cite it with the date even if the creator is unknown?",
+          "ja": "作者不明でも日付を示して引用できますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Yes, if you describe it accurately and include enough information for a reader to find it.",
+          "ja": "はい、正確に説明し、読者が見つけられるだけの情報を添えれば。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the student uncertain about?",
+          "options": [
+            "Whether slide software can open a map",
+            "The length of the essay",
+            "How to cite a map with no known creator",
+            "Whether the map fits on one slide"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Where might the student find the collection number?",
+          "options": [
+            "In a textbook chapter",
+            "On a library card",
+            "On a registration page",
+            "In the slide notes"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 76
+    },
+    {
+      "id": "day04-conversation-04",
+      "day": 4,
+      "category": "conversation",
+      "title": "An exhibit tour running late",
+      "focus": "時間と代替手段",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/conversation-04.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "The group at the entrance says the walking tour is delayed. I have a seminar in an hour. Do you know when it will start?",
+          "ja": "入口の人によると見学ツアーが遅れています。1時間後にゼミです。開始時刻はわかりますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "The guide is with another group for twenty more minutes. The tour takes about fifty minutes.",
+          "ja": "ガイドはあと20分別の組と一緒です。ツアーは約50分です。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "Then I won't make it back in time. Is there a map I can use to see a few objects on my own?",
+          "ja": "では戻るのが間に合いません。自分で何点か見る地図はありますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "Take this one. The items with stars match the first stops on the tour.",
+          "ja": "これをどうぞ。星印はツアーで最初に立ち寄る展示です。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why will the student probably skip the tour?",
+          "options": [
+            "No tickets are available",
+            "It would end too late",
+            "The guide has left for the day",
+            "The student dislikes maps"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What do stars on the map represent?",
+          "options": [
+            "Closed cases",
+            "Objects that require a fee",
+            "Emergency exits",
+            "Early stops on the guided tour"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 78
+    },
+    {
+      "id": "day04-announcement-01",
+      "day": 4,
+      "category": "announcement",
+      "title": "Exhibit temporarily moving",
+      "focus": "展示と施設の区別",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/announcement-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The photography exhibit will move to the main library while the gallery floor is repaired. You may visit the exhibit in its new location from Wednesday onward. The gallery's lecture room will remain open as usual, so visitors with tickets for Tuesday's guest lecture should still come to the gallery entrance.",
+          "ja": "美術館の床修理中、写真展は中央図書館へ移ります。水曜以降は新しい場所で見られます。美術館の講義室は通常通り開くので、火曜の講演の券を持つ方は引き続き美術館入口へお越しください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where will the photos be shown from Wednesday?",
+          "options": [
+            "At the campus entrance",
+            "At the main library",
+            "In the repair office",
+            "In the gallery lecture room"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What should Tuesday lecture visitors do?",
+          "options": [
+            "Go to the library",
+            "Use the gallery entrance as planned",
+            "Wait until Wednesday",
+            "Collect new tickets"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 51
+    },
+    {
+      "id": "day04-announcement-02",
+      "day": 4,
+      "category": "announcement",
+      "title": "Workshop registration changes",
+      "focus": "例外の聞き取り",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/announcement-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Registration for the archive workshop now closes at noon on Thursday instead of Friday. Please select either the morning or the afternoon group on the form. If you registered before today, your place is already confirmed and you do not need to submit the form again.",
+          "ja": "文書館の講習の締め切りは金曜から木曜正午に変わりました。申込書で午前か午後を選んでください。昨日までに申し込んだ方は確定済みなので再提出は不要です。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What has changed?",
+          "options": [
+            "The topics offered",
+            "Workshop location",
+            "The length of both sessions",
+            "Registration deadline"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What applies to those already registered?",
+          "options": [
+            "Their fees will increase",
+            "They must submit a new form",
+            "Their places are confirmed",
+            "They need to select a new session"
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 46
+    },
+    {
+      "id": "day04-response-01",
+      "day": 4,
+      "category": "response",
+      "title": "A readable label",
+      "focus": "指示を確認",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/response-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Could you make the label easier to read?",
+          "ja": "説明ラベルを読みやすくできますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "We moved the boxes already.",
+            "The door is across the hall.",
+            "Sure, I'll use larger type.",
+            "It was printed on Monday."
+          ],
+          "answer": 2
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day04-response-02",
+      "day": 4,
+      "category": "response",
+      "title": "Visiting the archive",
+      "focus": "営業時間",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/response-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "How late is the archive open today?",
+          "ja": "今日は文書館は何時まで開いていますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Until six this evening.",
+            "It is on the third floor.",
+            "It is closed on Sundays.",
+            "It has three reading rooms."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day04-response-03",
+      "day": 4,
+      "category": "response",
+      "title": "Finding a lecture hall",
+      "focus": "道案内",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/response-03.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-GB-RyanNeural",
+          "en": "Which way is the lecture hall?",
+          "ja": "講義室へはどちらですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Turn left after the stairs.",
+            "It lasts forty minutes.",
+            "We had a guest lecturer.",
+            "Tickets were free yesterday."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day04-response-04",
+      "day": 4,
+      "category": "response",
+      "title": "Moving a showcase",
+      "focus": "障害物の説明",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/response-04.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Why did you move the display case?",
+          "ja": "なぜ展示ケースを移しましたか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "No, I didn't notice the case.",
+            "It was blocking the exit.",
+            "I found another label.",
+            "It's about two feet high."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day04-response-05",
+      "day": 4,
+      "category": "response",
+      "title": "Borrowing a headset",
+      "focus": "場所の条件",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/response-05.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Do I return the headset here?",
+          "ja": "ヘッドセットはここに返しますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "We used a different speaker.",
+            "Yes, put it in that basket.",
+            "The audio tour starts soon.",
+            "It isn't my ticket."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day04-response-06",
+      "day": 4,
+      "category": "response",
+      "title": "A useful photograph",
+      "focus": "感想と提案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/response-06.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "This photo would fit our slide nicely.",
+          "ja": "この写真はスライドに合いそうですね。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "I agree. Let's add it above the caption.",
+            "The projector is on the top floor.",
+            "The lecture was on Monday.",
+            "I missed the bus yesterday."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day04-repeat-01",
+      "day": 4,
+      "category": "repeat",
+      "title": "資料の閲覧室",
+      "focus": "場所から手順へ",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/repeat-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Use this blue pencil.",
+          "ja": "この青い鉛筆を使ってください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Leave your bottle outside, please.",
+          "ja": "飲み物のボトルは外に置いてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The maps are kept in flat drawers.",
+          "ja": "地図は平たい引き出しに保管されています。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "You may take notes on your own paper.",
+          "ja": "手持ちの紙にメモを取れます。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Please ask an assistant before opening the larger box.",
+          "ja": "大きい方の箱を開ける前に係員に聞いてください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "If a page is torn, let us know before trying to turn it.",
+          "ja": "破れたページはめくる前に知らせてください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Before you leave the reading room, bring your materials back to the counter near the entrance.",
+          "ja": "閲覧室を出る前に資料を入口近くの窓口に戻してください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "文書館の閲覧室で資料の扱いを案内されます。",
+      "wordCount": 62
+    },
+    {
+      "id": "day04-repeat-02",
+      "day": 4,
+      "category": "repeat",
+      "title": "展示見学の集合",
+      "focus": "前置詞句と関係節",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/repeat-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Stand behind this line.",
+          "ja": "この線の後ろに立ってください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Tickets are available downstairs today.",
+          "ja": "今日は券を下の階で買えます。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The last tour begins at half past four.",
+          "ja": "最終ツアーは4時半に始まります。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Please keep the aisle clear for people leaving.",
+          "ja": "退場する人のために通路を空けてください。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Pick up a map at the entrance to the gallery.",
+          "ja": "展示室の入口で地図を取ってください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The guide will answer questions once we have reached the final display.",
+          "ja": "最後の展示に着いたらガイドが質問に答えます。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Visitors who want to join the next tour should wait beside the window until it is called.",
+          "ja": "次のツアーに参加する方は、呼ばれるまで窓のそばでお待ちください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "博物館スタッフから展示見学の手順を聞きます。",
+      "wordCount": 64
+    },
+    {
+      "id": "day04-interview-01",
+      "day": 4,
+      "category": "interview",
+      "title": "Learning from local history",
+      "focus": "選択・比較・改善・判断",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day04/interview-01-q1.mp3",
+      "segments": [
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "What kind of historical object would you choose to display at a university, and why?",
+          "ja": "大学にどんな歴史資料を展示したいですか。理由は何ですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would choose an old street map of the area around the university. Students could compare it with the streets they use today and notice a river crossing or a market that has disappeared. A familiar area gives people a reason to look closely, even if they do not usually visit museums. I would add one question asking how the neighborhood might have felt for a person walking to work in the past.",
+          "ja": "大学周辺の古い街路地図を選びます。今使う道と比べ、なくなった川の渡り場や市場に気づけます。身近な場所なら普段博物館に行かない人もよく見る理由があります。昔歩いて通勤した人がどんな印象を受けたか考える質問を添えます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Would you rather study a place through photographs or through written accounts?",
+          "ja": "ある場所を学ぶなら、写真と文章のどちらを使いたいですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would start with photographs because they make differences in buildings and public spaces easy to notice. Once I had a specific question, I would look for written accounts that could explain it. A photo can show a busy square, for example, but it rarely explains whether it was a market day or a special event. Combining the two sources would help me avoid drawing a broad conclusion from one striking image.",
+          "ja": "建物や公共空間の違いがわかりやすいので写真から始めます。具体的な疑問ができたら説明する文章を探します。写真で混雑する広場が見えても、市の日か特別行事かはたいていわかりません。両方を使えば印象的な一枚から広い結論を出さずに済みます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "How could a museum make an exhibit easier for students with little background knowledge?",
+          "ja": "予備知識の少ない学生にも展示をわかりやすくするにはどうできますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would start each section with one familiar question and one object that helps answer it. For instance, a section about trade could ask how a household obtained dishes from another town. Visitors could examine a single bowl first and then read a short account of how it traveled. A longer label could provide technical details for people who want them. That structure would let beginners form a clear picture before encountering unfamiliar terms.",
+          "ja": "各区画を身近な問いと、それに答える資料一つで始めます。交易なら、家庭が別の町の食器をどう得たかを問えます。まず器一つを見て、移動経路の短い説明を読みます。詳しく知りたい人向けには長い解説も置けます。初心者が専門語に出会う前にイメージを持てます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Should museums display replicas when original objects are too fragile?",
+          "ja": "実物が傷みやすい場合、博物館は複製を展示すべきですか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Yes, if the museum identifies the replica clearly and explains why the original cannot be shown. A replica can help visitors understand the size and shape of an object, and in some cases they can even touch it. Still, people should know which details were reconstructed. I would place a photograph of the original nearby and add a short note about any missing parts. That would make the exhibit accessible while preserving trust in the presentation.",
+          "ja": "複製と明記し、実物を展示できない理由を示すなら賛成です。大きさや形がわかり、場合によっては触れられます。ただしどの細部が復元されたかは伝えるべきです。近くに実物の写真を置き、欠けた箇所を短く説明します。見やすさと展示への信頼を両立できます。"
+        }
+      ],
+      "context": "地域史の学び方について面接に答えます。",
+      "responseSeconds": 45,
+      "pairs": [
+        {
+          "questionAudio": "audio/day04/interview-01-q1.mp3",
+          "answerAudio": "audio/day04/interview-01-a1.mp3"
+        },
+        {
+          "questionAudio": "audio/day04/interview-01-q2.mp3",
+          "answerAudio": "audio/day04/interview-01-a2.mp3"
+        },
+        {
+          "questionAudio": "audio/day04/interview-01-q3.mp3",
+          "answerAudio": "audio/day04/interview-01-a3.mp3"
+        },
+        {
+          "questionAudio": "audio/day04/interview-01-q4.mp3",
+          "answerAudio": "audio/day04/interview-01-a4.mp3"
+        }
+      ],
+      "wordCount": 346
+    }
+  ]
+}

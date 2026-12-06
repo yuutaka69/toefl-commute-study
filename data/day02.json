@@ -1,0 +1,1021 @@
+{
+  "day": 2,
+  "title": "認知心理学と学び方",
+  "items": [
+    {
+      "id": "day02-academic-01",
+      "day": 2,
+      "category": "academic",
+      "title": "Why interruptions leave a trace",
+      "focus": "実験条件と結果の区別",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day02/academic-01.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Imagine that you are halfway through comparing two reports when someone asks you to reserve a room. The reservation takes less than a minute. Yet when you return to the reports, you may remember the task without remembering which figures you had already checked. This distinction helps explain why measuring only the length of an interruption can underestimate its cost. Some of the time is spent rebuilding a mental picture of the original task. Researchers can study this problem by giving people a computer task in which each decision depends on the previous one. They interrupt some participants just after a decision and others just before it. The computer then measures how long it takes participants to make their next correct move. The timing matters because pauses between steps often provide a natural place to stop. A short written note can also help. A reminder that says check the third figure provides more information than one that simply says continue. Of course, interruptions can be necessary. A laboratory alarm should take priority. The practical question is whether less urgent messages can wait until a convenient stopping point.",
+          "ja": "二つの報告書を比較している途中で部屋の予約を頼まれたとしましょう。予約は1分足らずでも、戻ったとき作業の目的は覚えていても、どの数字まで確認したかは忘れていることがあります。中断時間だけを計ってもその影響を過小評価しうる理由です。元の作業の状況を頭の中で組み立て直す時間もかかります。研究者は前の判断に次の判断が依存するコンピューター課題を使えます。判断の直後または直前に中断させ、次に正しい操作をするまでを測ります。工程の切れ目は中断しやすいため、時点が重要です。「続ける」より「3番目の数字を確認」とメモする方が役立ちます。実験室の警報を優先すべきように、中断が必要なこともあります。急がない連絡なら都合のよい区切りまで待てるかが実用上の問いです。",
+          "gloss": [
+            {
+              "en": "underestimate",
+              "ja": "過小評価する"
+            },
+            {
+              "en": "take priority",
+              "ja": "優先される"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the lecture mainly about?",
+          "options": [
+            "Why returning to an interrupted task can take time",
+            "Why alarms are hard to hear",
+            "How computers reserve rooms",
+            "How to compare reports"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why do researchers interrupt people at different points?",
+          "options": [
+            "To see which decision takes least effort",
+            "To make both groups finish at once",
+            "To test their reading speed",
+            "To see whether the timing of the break affects resumption"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why does the lecturer mention the third figure?",
+          "options": [
+            "To identify a misleading result",
+            "To illustrate a useful reminder",
+            "To suggest ignoring other figures",
+            "To describe the hardest item in an experiment"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What does the lecturer imply about messages?",
+          "options": [
+            "Interruptions are always brief",
+            "Urgency can justify an interruption",
+            "Notes make alarms unnecessary",
+            "Every message should wait"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 187
+    },
+    {
+      "id": "day02-academic-02",
+      "day": 2,
+      "category": "academic",
+      "title": "Why a good example can mislead",
+      "focus": "典型例と定義の対比",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day02/academic-02.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-US-AvaNeural",
+          "en": "When children are first taught about triangles, they often see a shape resting on a flat base with its point at the top. That example is easy to recognize, but it may encourage students to treat the direction of the point as part of the definition. Turn the same shape sideways, and some beginners hesitate to call it a triangle. The example has communicated a great deal, including one feature that does not matter. A teacher can address this by presenting several triangles that differ in size, orientation, and the length of their sides. The learner then has a reason to ask what the figures have in common. A carefully chosen nonexample can be useful too. A figure with three straight edges and a small gap may look convincing, but it fails the requirement that the edges form a closed shape. Variety by itself is not the entire solution. If the figures differ in too many ways and nothing directs attention to the relevant details, beginners may have difficulty identifying the rule. Asking them to explain why each figure belongs can turn an attractive set of pictures into a lesson about a concept.",
+          "ja": "三角形を習う子どもは、底辺が水平で頂点が上にある図をよく見ます。覚えやすい一方で、頂点の向きまで定義だと考えてしまい、同じ図を横にすると三角形か迷うことがあります。例は重要でない特徴も伝えたのです。大きさ・向き・辺の長さが異なる三角形を見せれば、共通点に目を向けられます。該当しない例も有効です。3本の直線でできた図に隙間があれば、一見それらしくても、辺が閉じた図をなす条件を満たしません。ただ例を多様にするだけでは足りません。違いが多く着目点が示されなければ、初心者は規則を見つけにくいからです。各図がなぜ当てはまるか説明させると、見栄えのよい図の集まりが概念を理解する授業になります。",
+          "gloss": [
+            {
+              "en": "have in common",
+              "ja": "共通して持つ"
+            },
+            {
+              "en": "belongs",
+              "ja": "その種類に入る"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What problem does the lecture describe?",
+          "options": [
+            "Pictures take too long to draw",
+            "Learners may mistake incidental features for defining ones",
+            "Teachers cannot agree on definitions",
+            "Children memorize too many definitions"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What does the gap in one figure show?",
+          "options": [
+            "Teaching requires large diagrams",
+            "The sides are unusually short",
+            "Triangles can have more than three sides",
+            "A similar appearance does not guarantee the rule is met"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What limitation of varied examples does the speaker mention?",
+          "options": [
+            "They cannot use triangles of different sizes",
+            "They only help with arithmetic",
+            "Learners may need guidance about what to notice",
+            "They make figures look identical"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What activity does the speaker recommend?",
+          "options": [
+            "Drawing every figure upright",
+            "Explaining why each figure belongs",
+            "Counting how often examples repeat",
+            "Copying pictures as quickly as possible"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 193
+    },
+    {
+      "id": "day02-academic-03",
+      "day": 2,
+      "category": "academic",
+      "title": "The limits of eyewitness confidence",
+      "focus": "観察と推測の切り分け",
+      "theme": "academic",
+      "level": "B2",
+      "audio": "audio/day02/academic-03.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-GB-RyanNeural",
+          "en": "In a classroom exercise, a person enters, places an envelope on a desk, speaks briefly, and leaves. A week later, students are asked to describe what happened. Some remember the color of the envelope clearly. Others recall the conversation better. A useful variation is to change the wording of a question. Asking whether the visitor wore a coat leaves the possibility open. Asking what color the coat was introduces an assumption. A student who did not notice the clothing might fill that gap with a reasonable image and later have trouble distinguishing the image from what was actually seen. The point is not that everyone invents details or that eyewitness reports have no value. It is that remembering an event involves retrieving information under present conditions, which can differ from the conditions in which it was observed. Confidence may reflect a strong memory, but it can also reflect repeated discussion. For investigators, one practical implication is to collect an account promptly, before witnesses hear other accounts, and to begin with a broad invitation to describe the scene. Specific questions can follow once the witness has given an independent report.",
+          "ja": "教室で、ある人が入り、封筒を机に置き、短く話して退出します。1週間後、学生たちに出来事を説明してもらうと、封筒の色を覚えている人も会話をよく覚えている人もいます。質問の言い方を変えると興味深い違いが出ます。「コートを着ていましたか」は可能性を開いていますが、「コートは何色でしたか」は着ていたと仮定します。服を見ていない学生はもっともらしいイメージで補い、後に実際に見たものと区別しにくくなるかもしれません。誰もが細部を作り上げるとか、目撃証言に価値がないという意味ではありません。記憶は、観察時と異なりうる現在の条件で情報を取り出す過程です。自信は確かな記憶のほか、繰り返し話したことを反映する場合もあります。調査では他の証言を聞く前に、まず自由に場面を説明してもらい、その後に具体的な質問をするとよいでしょう。",
+          "gloss": [
+            {
+              "en": "fill that gap",
+              "ja": "その空白を補う"
+            },
+            {
+              "en": "promptly",
+              "ja": "速やかに"
+            }
+          ],
+          "rate": "-3%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why compare the two questions about the coat?",
+          "options": [
+            "To explain the week-long delay",
+            "To show how witnesses describe fashion",
+            "To illustrate how a question can suggest an unobserved detail",
+            "To identify the visitor"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "What may increase confidence besides memory strength?",
+          "options": [
+            "A broader vocabulary",
+            "Talking about the event repeatedly",
+            "The size of the classroom",
+            "The envelope color"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What should an investigator do first?",
+          "options": [
+            "Ask for a coat color immediately",
+            "Share other witnesses' statements",
+            "Wait at least a week",
+            "Invite the witness to tell the story in their own words"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What is the lecturer's attitude toward eyewitness reports?",
+          "options": [
+            "They are only useful years later",
+            "They can be useful if collected with care",
+            "They should all be rejected",
+            "They settle every disputed detail"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 189
+    },
+    {
+      "id": "day02-academic-04",
+      "day": 2,
+      "category": "academic",
+      "title": "Making confidence visible in automated decisions",
+      "focus": "一般論と条件付き結論",
+      "theme": "academic",
+      "level": "C1",
+      "audio": "audio/day02/academic-04.mp3",
+      "segments": [
+        {
+          "speaker": "Lecturer",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Suppose a university scans old photographs and uses software to suggest which building appears in each image. For a clear photograph of the main library, the suggestion may be useful. For a faded picture that shows only a corner of a brick wall, a staff member may need to search the archive. The question is how to decide which cases deserve that extra attention. One approach is to display a confidence estimate alongside each suggestion. Ideally, among cases given roughly the same probability of being correct, the observed fraction of correct suggestions would be close to that probability. The archive could then select a threshold for manual review. But a score that behaves well on recent photographs may be misleading for a collection whose photographs have different lighting, camera angles, and labels. Checking the software on a sample from the intended collection is therefore important. Another consideration is the cost of mistakes. A tentative search tag is easy to correct, whereas an incorrect label in a published exhibition can be harder to repair. The same score can justify different actions, depending on the consequences of being wrong.",
+          "ja": "大学が古い写真を取り込み、写った建物をソフトが提案するとします。図書館が鮮明なら役立ちますが、色あせた壁の角だけなら職員が資料を調べる必要があるかもしれません。どれを人が確認するかを決めるため、提案に確信度を表示する方法があります。理想的には、同程度の確率が付いた事例のうち正しい提案の割合が、その確率に近くなります。すると確認に回す基準を決められます。ただし最近の写真でうまくいった値でも、照明・角度・ラベルが異なる資料では当てにならない場合があります。使う資料群でサンプル検証することが重要です。誤りの影響も考えましょう。仮の検索タグは直しやすい一方、公開展示の誤記は修正しにくい場合があります。誤りの結果次第で、同じ値でも取るべき対応は変わります。",
+          "gloss": [
+            {
+              "en": "alongside",
+              "ja": "～と並べて"
+            },
+            {
+              "en": "threshold",
+              "ja": "判断の基準値"
+            }
+          ],
+          "rate": "+8%"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What problem is the archive trying to solve?",
+          "options": [
+            "How to scan film faster",
+            "How to change the color of photographs",
+            "How to select a library building",
+            "How to identify suggestions that need human checking"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What would a useful probability estimate correspond to?",
+          "options": [
+            "The number of buildings in an archive",
+            "The share of photographs already scanned",
+            "The time an employee needs to find a building",
+            "The observed accuracy among cases with a similar estimate"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why does the lecturer discuss older photographs?",
+          "options": [
+            "To suggest discarding every faded photograph",
+            "To show why results from one collection may not transfer",
+            "To prove old photographs are always mislabeled",
+            "To show that the software improves lighting"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What can influence how a score should be used?",
+          "options": [
+            "The brand of camera alone",
+            "The weekday of the review",
+            "The size of the exhibition space",
+            "How difficult a mistake would be to correct"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 187
+    },
+    {
+      "id": "day02-conversation-01",
+      "day": 2,
+      "category": "conversation",
+      "title": "A meeting with a writing tutor",
+      "focus": "暗示された予約条件",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/conversation-01.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "Hi, I booked a slot on Thursday, but I won't have a complete draft by then. Is it better to cancel?",
+          "ja": "木曜を予約しましたが原稿が完成しません。キャンセルすべきですか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "You can keep it. Tutors can help you plan an argument before you've written it. Bring the assignment instructions and whatever notes you have.",
+          "ja": "そのままで大丈夫です。書く前に論旨を整理できます。課題の指示と、今あるメモを持ってきてください。",
+          "gloss": [
+            {
+              "en": "whatever notes you have",
+              "ja": "手元にあるメモ"
+            }
+          ]
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AvaNeural",
+          "en": "My study partner has the same assignment. Can we share the slot?",
+          "ja": "仲間も同じ課題です。一緒に相談できますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-GB-RyanNeural",
+          "en": "Only if you're writing one paper together. Otherwise, ask them to book a separate appointment so each of you gets enough time.",
+          "ja": "一つの論文を共同執筆する場合だけです。それぞれ時間を確保できるよう、別の予約を取ってもらってください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why did the student visit?",
+          "options": [
+            "To register for a class",
+            "To hand in a final paper",
+            "To request an extension",
+            "To ask whether to keep a tutoring appointment"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What should the partner do?",
+          "options": [
+            "Read the student's notes",
+            "Attend without booking",
+            "Bring a finished draft",
+            "Make a separate appointment"
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 79
+    },
+    {
+      "id": "day02-conversation-02",
+      "day": 2,
+      "category": "conversation",
+      "title": "The lab locker",
+      "focus": "条件変更の提案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/conversation-02.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "The label on my locker has vanished. My things are still inside, but I don't want someone else to claim the locker.",
+          "ja": "ロッカーのラベルがなくなりました。中に物があるので、他の人に使われたくありません。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Do you know the locker number? I can check the assignment list if you show me your student card.",
+          "ja": "番号はわかりますか。学生証があれば登録表を確認できます。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-GB-RyanNeural",
+          "en": "It's forty-two. I left my card in my coat upstairs. Come to think of it, I have the confirmation email here.",
+          "ja": "42番です。学生証は上の階のコートにあります。そういえば確認メールならここにあります。",
+          "gloss": [
+            {
+              "en": "Come to think of it",
+              "ja": "そういえば"
+            }
+          ]
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-AU-NatashaNeural",
+          "en": "That will do for checking the assignment. For a replacement key, though, we'd still need the card.",
+          "ja": "登録の確認にはそれで十分です。ただ合鍵を出すには学生証が必要です。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the student want to protect?",
+          "options": [
+            "An email account",
+            "The use of an assigned locker",
+            "A study reservation",
+            "A student discount"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What can the staff member accept for this request?",
+          "options": [
+            "A photograph of the coat",
+            "The confirmation email",
+            "A replacement key",
+            "An unsigned form"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 79
+    },
+    {
+      "id": "day02-conversation-03",
+      "day": 2,
+      "category": "conversation",
+      "title": "Switching a presentation slot",
+      "focus": "言い直しと提案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/conversation-03.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Would it be possible for our group to present on Tuesday? I mean Wednesday. Our last member returns on Tuesday night.",
+          "ja": "発表は火曜にできますか。いえ、水曜です。最後のメンバーが火曜の夜に戻ります。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "Wednesday is full. Have you asked the team that presents first whether they'd swap with you?",
+          "ja": "水曜は満員です。最初のチームに交換できるか聞きましたか。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-AU-NatashaNeural",
+          "en": "No, I assumed we weren't allowed to contact them directly.",
+          "ja": "いいえ、直接連絡してはいけないと思っていました。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AndrewNeural",
+          "en": "You can send a message through the course forum. If they agree, ask one member from each group to confirm the change.",
+          "ja": "授業の掲示板から連絡できます。合意したら両チームから一人ずつ変更を確認してもらってください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the student want to move the presentation?",
+          "options": [
+            "A group member will be away",
+            "The course forum is closed",
+            "A class was canceled",
+            "The room is too small"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What needs to happen before the change?",
+          "options": [
+            "Everyone must email the department",
+            "Both groups must confirm",
+            "The instructor must add a lesson",
+            "One group must expand"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 69
+    },
+    {
+      "id": "day02-conversation-04",
+      "day": 2,
+      "category": "conversation",
+      "title": "The noisy study room",
+      "focus": "問題と代替案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/conversation-04.mp3",
+      "segments": [
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "Our room reservation says quiet study. We have to rehearse a dialogue, so I'm worried we'll bother people.",
+          "ja": "予約には静かな自習用とあります。対話の練習をするので迷惑になりそうです。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "That wing does require silence. The small room beside the stairs allows conversation, but it doesn't have a display.",
+          "ja": "あの棟では静かにする必要があります。階段横の小部屋は会話できますが、画面はありません。"
+        },
+        {
+          "speaker": "Student",
+          "voice": "en-US-AndrewNeural",
+          "en": "That's fine. We're only using printed notes. Can we move there now?",
+          "ja": "印刷したメモしか使わないので大丈夫です。今移れますか。"
+        },
+        {
+          "speaker": "Staff member",
+          "voice": "en-US-AvaNeural",
+          "en": "Yes. I'll transfer the reservation so the first room becomes available to someone else.",
+          "ja": "はい。最初の部屋を他の人が使えるように予約を移します。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What concern does the student express?",
+          "options": [
+            "The notes were not printed",
+            "The display is broken",
+            "The reservation is too short",
+            "Rehearsing could disturb others"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "Why is the alternative acceptable?",
+          "options": [
+            "It is in a silent wing",
+            "No screen is necessary",
+            "It includes printed notes",
+            "It costs less to book"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 63
+    },
+    {
+      "id": "day02-announcement-01",
+      "day": 2,
+      "category": "announcement",
+      "title": "A temporary change at the café",
+      "focus": "期間と例外",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/announcement-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "While plumbing work is underway, the café inside the humanities building will close after breakfast on Monday and Tuesday. Students who normally collect prepaid lunches there should go to the bakery on the ground floor of the science building. Your pickup time will stay the same. Drinks will still be sold from the cart by the main entrance.",
+          "ja": "配管工事のため月曜と火曜、人文棟のカフェは朝食営業後に閉店します。前払いの昼食を受け取る方は理学棟の1階のベーカリーへ。受取時刻は変わりません。飲み物は正面入口の売店で引き続き販売します。",
+          "gloss": [
+            {
+              "en": "underway",
+              "ja": "進行中で"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the announcement mainly about?",
+          "options": [
+            "A bakery opening permanently",
+            "A temporary change in meal pickup",
+            "New menu prices",
+            "An earlier pickup time"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Where are drinks available?",
+          "options": [
+            "At a cart near the main entrance",
+            "In the science classroom",
+            "In the humanities office",
+            "At the lunch counter"
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 58
+    },
+    {
+      "id": "day02-announcement-02",
+      "day": 2,
+      "category": "announcement",
+      "title": "Volunteer orientation",
+      "focus": "欠席時の対応",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/announcement-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "If you signed up to help at the used book sale, please attend the orientation in the library lobby at four tomorrow. You'll get your work assignment and learn how to direct visitors to the right tables. If you have a class at that time, email the coordinator by noon so an alternate briefing can be arranged.",
+          "ja": "古本市のボランティアに登録した方は明日4時に図書館ロビーで説明会に出席してください。担当が決まり、来場者を案内する方法を学びます。その時間に授業がある方は別途説明を受けられるよう正午までに担当者へメールしてください。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will volunteers receive tomorrow?",
+          "options": [
+            "A schedule of classes",
+            "A book discount",
+            "A new library card",
+            "Their work assignments"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "What should volunteers with a conflict do?",
+          "options": [
+            "Ask a visitor for help",
+            "Contact the coordinator before noon",
+            "Meet at four the following day",
+            "Skip the sale"
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 57
+    },
+    {
+      "id": "day02-response-01",
+      "day": 2,
+      "category": "response",
+      "title": "Borrowing an adapter",
+      "focus": "貸し出し",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/response-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Could I borrow your adapter for a minute?",
+          "ja": "アダプターを少し借りてもいいですか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Sure, just leave it on my desk afterward.",
+            "I put the screen away yesterday.",
+            "No, the lecture ended early.",
+            "The nearest station is two blocks away."
+          ],
+          "answer": 0
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day02-response-02",
+      "day": 2,
+      "category": "response",
+      "title": "Picking up a folder",
+      "focus": "場所を尋ねる",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/response-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Where did you leave the folder?",
+          "ja": "フォルダーをどこに置きましたか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "It lasted almost an hour.",
+            "It was delivered next week.",
+            "I prefer the second version.",
+            "Next to the printer in the office."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 6
+    },
+    {
+      "id": "day02-response-03",
+      "day": 2,
+      "category": "response",
+      "title": "Finding a seat",
+      "focus": "遠回しな提案",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/response-03.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-GB-RyanNeural",
+          "en": "It looks like all the seats are taken.",
+          "ja": "席は全部埋まっているようですね。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "I haven't sent the agenda.",
+            "It happened before lunch.",
+            "It took several minutes.",
+            "We could try the room across the hall."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day02-response-04",
+      "day": 2,
+      "category": "response",
+      "title": "Confirming a charge",
+      "focus": "料金の条件",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/response-04.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-AU-NatashaNeural",
+          "en": "Does that price include materials?",
+          "ja": "その料金に材料費も入っていますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "I left it outside.",
+            "Yes, everything you need is included.",
+            "They changed the opening hours.",
+            "The new material is blue."
+          ],
+          "answer": 1
+        }
+      ],
+      "wordCount": 5
+    },
+    {
+      "id": "day02-response-05",
+      "day": 2,
+      "category": "response",
+      "title": "Online enrollment",
+      "focus": "手段を確認する",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/response-05.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Do I have to sign up in person?",
+          "ja": "直接行って申し込む必要がありますか。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "Yes, this signature is yours.",
+            "It lasted about a week.",
+            "It was my first time there.",
+            "No, you can use the form on the website."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 8
+    },
+    {
+      "id": "day02-response-06",
+      "day": 2,
+      "category": "response",
+      "title": "A schedule mismatch",
+      "focus": "見かけの矛盾",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/response-06.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I thought the session started at three.",
+          "ja": "開始は3時だと思っていました。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the best response.",
+          "options": [
+            "The session room is quite wide.",
+            "I can speak three languages.",
+            "The ticket was on the table.",
+            "It was moved to four this morning."
+          ],
+          "answer": 3
+        }
+      ],
+      "wordCount": 7
+    },
+    {
+      "id": "day02-repeat-01",
+      "day": 2,
+      "category": "repeat",
+      "title": "図書館の自習室",
+      "focus": "依頼と条件の復唱",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/repeat-01.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Wait by the desk.",
+          "ja": "カウンターのそばで待ってください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Show me your student card.",
+          "ja": "学生証を見せてください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "You can reserve this room online.",
+          "ja": "この部屋はオンラインで予約できます。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "The lights switch off at nine tonight.",
+          "ja": "今夜9時に照明が消えます。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Please leave the door open while you move the chairs.",
+          "ja": "椅子を動かす間はドアを開けておいてください。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "If the room is occupied, wait outside until the previous group leaves.",
+          "ja": "使用中なら、前のグループが出るまで外で待ってください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AndrewNeural",
+          "en": "Before you return the key, check that nobody has left a notebook on the table.",
+          "ja": "鍵を返す前に、机にノートが残っていないことを確認してください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "図書館の自習室を案内されます。",
+      "wordCount": 59
+    },
+    {
+      "id": "day02-repeat-02",
+      "day": 2,
+      "category": "repeat",
+      "title": "学内の機材貸し出し",
+      "focus": "受け身と時系列",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/repeat-02.mp3",
+      "segments": [
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Take this empty case.",
+          "ja": "この空のケースを持っていってください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Sign beside your student number.",
+          "ja": "学生番号の横に署名してください。",
+          "pauseSeconds": 8
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The spare cables are in that drawer.",
+          "ja": "予備のケーブルはその引き出しにあります。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Your equipment must be returned by Friday.",
+          "ja": "機材は金曜までに返却してください。",
+          "pauseSeconds": 9
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "The desk closes earlier than usual during the winter break.",
+          "ja": "冬休み中は窓口が普段より早く閉まります。",
+          "pauseSeconds": 10
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Check that the battery is fully charged before leaving the building today.",
+          "ja": "今日建物を出る前に、バッテリーが満充電か確認してください。",
+          "pauseSeconds": 11
+        },
+        {
+          "speaker": "Speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Anyone who needs the camera for an extra day should contact the front desk directly.",
+          "ja": "カメラをもう1日使いたい方は、直接窓口に連絡してください。",
+          "pauseSeconds": 12
+        }
+      ],
+      "context": "機材窓口で貸し出し手順を確認します。",
+      "wordCount": 60
+    },
+    {
+      "id": "day02-interview-01",
+      "day": 2,
+      "category": "interview",
+      "title": "Learning in groups",
+      "focus": "経験・比較・提案・譲歩",
+      "theme": "campus",
+      "level": "B2",
+      "audio": "audio/day02/interview-01-q1.mp3",
+      "segments": [
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "When you have to understand a difficult idea, how do you usually begin?",
+          "ja": "難しい考えを理解するとき、最初に何をしますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I usually try to explain the idea in plain language before I look for more information. For instance, I might describe a process in my own words and write down the step I cannot explain. That gives me a specific question to investigate. If I start by watching several videos, I can feel busy without finding out what I actually misunderstand. The explanation shows me where to focus my time first.",
+          "ja": "まず追加情報を探す前に、平易な言葉で説明してみます。手順を自分の言葉でたどり、説明できない箇所をメモすることがあります。すると何を調べるかが具体的になります。動画を何本も見ると、忙しく勉強した気になるだけで、実際の誤解はわからないことがあります。説明してみると、まず何に時間を使うべきかがわかります。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Do you prefer learning a new topic alone or with a partner, and why?",
+          "ja": "新しいテーマは一人とペアのどちらで学びたいですか。理由も述べてください。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I prefer to begin alone and discuss the material with a partner later. Time on my own lets me make a first attempt without feeling rushed. Afterward, a partner can point out an assumption that I overlooked. If we disagree about what a reading means, for example, we can go back to the paragraph and each explain which sentence supports our view. That discussion is more productive once both of us have formed a view.",
+          "ja": "最初は一人で学び、その後パートナーと話し合いたいです。一人なら焦らず最初の取り組みができます。その後で、見落としていた前提に相手が気づいてくれることがあります。たとえば文章の意味について意見が違えば、その段落に戻り、どの文を根拠にしたか互いに説明できます。二人とも意見を持った上で話せばより実りがあります。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "What could universities do to make study groups more useful for beginners?",
+          "ja": "大学は初心者にとって学習グループを使いやすくするために何ができますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "Universities could give new groups a simple structure for their first meeting. Everyone could bring one question and take a turn explaining a concept, and the group could end by choosing a topic to revisit next week. This would give quieter students a clear opportunity to speak. After one or two sessions, groups might adapt the format themselves. The initial structure would lower the barrier to joining, while leaving room for different subjects and personalities.",
+          "ja": "大学は新しいグループに初回の進め方を簡単に示せます。各自が一つ質問を持ち寄り、順番に概念を一つ説明し、最後に次週見直す題を決めます。発言の少ない学生にも話す機会ができます。1、2回後には自分たちで形式を調整できます。最初に枠組みを設ければ参加しやすくなり、科目や性格の違いにも対応できます。"
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-US-AndrewNeural",
+          "en": "Should participation in a study group ever count toward a course grade?",
+          "ja": "学習グループへの参加を成績に含めてもよい場合はありますか。"
+        },
+        {
+          "speaker": "Sample speaker",
+          "voice": "en-US-AvaNeural",
+          "en": "I would give credit for a small reflection on what someone learned, rather than grading how often they speak in a group. Some students work evenings or need more time to organize an answer, and a participation score might penalize them. A short reflection could show that they understood a useful strategy or noticed an error. Students could earn the same credit by completing an equivalent exercise independently if they could not attend.",
+          "ja": "発言回数で評価するより、学んだことを短く振り返る文章に点を与えたいです。夜働く学生や答えをまとめるのに時間がかかる学生には、参加点は不利かもしれません。短い振り返りで役立つ方法を理解したり誤りに気づいたりしたことがわかります。参加できない場合は同等の課題を個人で行って同じ点を得られます。"
+        }
+      ],
+      "context": "学習グループについて大学の調査に答えます。",
+      "responseSeconds": 45,
+      "pairs": [
+        {
+          "questionAudio": "audio/day02/interview-01-q1.mp3",
+          "answerAudio": "audio/day02/interview-01-a1.mp3"
+        },
+        {
+          "questionAudio": "audio/day02/interview-01-q2.mp3",
+          "answerAudio": "audio/day02/interview-01-a2.mp3"
+        },
+        {
+          "questionAudio": "audio/day02/interview-01-q3.mp3",
+          "answerAudio": "audio/day02/interview-01-a3.mp3"
+        },
+        {
+          "questionAudio": "audio/day02/interview-01-q4.mp3",
+          "answerAudio": "audio/day02/interview-01-a4.mp3"
+        }
+      ],
+      "wordCount": 345
+    }
+  ]
+}

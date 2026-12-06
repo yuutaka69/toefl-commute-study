@@ -3,6 +3,7 @@
     "cloze": [
       {
         "id": "cloze-retrieval",
+        "translation": "学生は章を何度か読み返して復習することがよくあります。そうすると内容になじみは出ますが、なじみがあるからといって、助けを借りずにその考えを説明できるとは限りません。別の方法は、本を閉じて記憶を頼りにいくつかの質問に答えることです。考えを思い出そうとすることで、後から取り出しやすくなります。その後に答えを確かめると、どの部分を重点的に復習すべきかもわかります。",
         "title": "覚えたことを思い出す練習",
         "seconds": 180,
         "passage": "Students often review a chapter by reading it several times. This {0} increase {1} with {2} material, {3} familiarity {4} not {5} mean {6} learner {7} explain {8} ideas {9} help. One alternative is to close the book and answer a few questions from memory. The effort of recalling an idea can make it easier to retrieve later. Checking the answers afterward also reveals which parts need more attention.",
@@ -51,6 +52,7 @@
       },
       {
         "id": "cloze-noise",
+        "translation": "水中では音が遠くまで伝わります。多くの海洋動物は、餌を見つけたり同じ種の仲間とやり取りしたりするのに音を頼りにしています。船が騒音を加えると、以前ははっきり伝わっていた信号が聞き分けにくくなることがあります。研究者は静かな時間帯と船の往来が多い時間帯の録音を比べ、音の環境がどの程度変わるかを推定できます。",
         "title": "海中を伝わる音",
         "seconds": 180,
         "passage": "Sound can travel long distances under water. Many {0} animals {1} on {2} to {3} food {4} communicate {5} other {6} of {7} species. {8} ships {9} additional noise, signals that once travelled clearly may become harder to distinguish. Researchers can compare recordings from quiet and busy periods to estimate how much the acoustic environment changes.",
@@ -96,11 +98,60 @@
             "duce"
           ]
         ]
+      },
+      {
+        "id": "cloze-interruptions",
+        "translation": "短い中断でも、中断時間から想像するより長く影響が残ることがあります。作業に戻るとき、中断直前まで頭にあった細部を思い出す必要があるためです。次にすることを短く書いておけば、この手間を減らせます。たとえば、単に「続きをやる」と書くより、確認が必要な表を具体的に記しておく方が役に立ちます。",
+        "title": "Day 2 · 中断から作業に戻る",
+        "seconds": 180,
+        "passage": "A short interruption can have a longer effect than its duration suggests. When {0} return {1} a {2}, they {3} need {4} recover {5} details {6} were {7} in {8} just {9} the interruption. A brief note about the next step can reduce this effort. For example, naming the table that needs checking is more useful than writing a general reminder to continue.",
+        "blanks": [["peo", "ple"], ["t", "o"], ["ta", "sk"], ["ma", "y"], ["t", "o"], ["th", "e"], ["tha", "t"], ["act", "ive"], ["mem", "ory"], ["befo", "re"]]
+      },
+      {
+        "id": "cloze-pollinators",
+        "translation": "庭は、一年のさまざまな時期に昆虫の餌を供給できます。大半の植物が同時に花を咲かせると、昆虫の餌が短期間は豊富でも、その後はごく少なくなるかもしれません。シーズンを通して昆虫を支えたいなら、それぞれの植物がいつ開花するかを調べられます。そのためには、植物の総数を数えるだけより、早咲きの種と遅咲きの種を比較する方が役立ちます。",
+        "title": "Day 3 · 花が咲く時期と昆虫",
+        "seconds": 180,
+        "passage": "A garden can provide food for insects at different times of year. If {0} plants {1} at {2} same {3}, the {4} may {5} plenty {6} food {7} a {8} period {9} very little afterward. Gardeners who want to support insects throughout the season can check when each plant flowers. Comparing early and late species is more useful for this purpose than counting the total number of plants alone.",
+        "blanks": [["mos", "t"], ["flo", "wer"], ["th", "e"], ["ti", "me"], ["ins", "ects"], ["ha", "ve"], ["o", "f"], ["fo", "r"], ["sho", "rt"], ["b", "ut"]]
+      },
+      {
+        "id": "cloze-records",
+        "translation": "古い名簿は、ある地区で誰が働いていたかを歴史家が特定する手がかりになります。ただし、掲載されているのは、編さん者が特定できた人に限られます。名簿が作成された後に引っ越してきた人は、まったく載っていないかもしれません。研究者は日付のある手紙やほかの記録と名簿を照合して、こうした空白を補えます。情報の欠落には、過去に実際に何が起きたかだけでなく、資料がどのように作られたかも反映されている場合があります。",
+        "title": "Day 4 · 古い記録を照合する",
+        "seconds": 180,
+        "passage": "An old directory can help historians identify who worked in a neighborhood. However, {0} entries {1} only {2} people {3} the {4} were {5} to {6}. Someone {7} moved {8} after {9} directory was prepared may not appear at all. Researchers can compare directories with dated letters or other records to fill such gaps. Missing information may reflect how a source was created as much as what happened in the past.",
+        "blanks": [["i", "ts"], ["incl", "ude"], ["th", "e"], ["wh", "om"], ["comp", "ilers"], ["ab", "le"], ["id", "entify"], ["wh", "o"], ["i", "n"], ["th", "e"]]
+      },
+      {
+        "id": "cloze-scarcity",
+        "translation": "公共施設の利用需要は、一日の中で大きく変わることがあります。一日全体では多くの利用者を十分に受け入れられる自習室でも、特定の時間帯には混み合い、その一方で何時間も空いていることがあります。場所を増やす前に、利用者がいつ部屋を必要とするか、一部の利用を別の時間に移せるかを調べられます。不足が短時間だけ起こるなら、開室時間の変更が役立つかもしれません。",
+        "title": "Day 5 · 利用が集中する時間帯",
+        "seconds": 180,
+        "passage": "The demand for a public facility may change considerably during the day. A {0} room {1} could {2} support {3} users {4} might {5} crowded {6} particular {7} while {8} empty {9} hours. Before adding space, planners can examine when people need the room and whether some visits could be moved. A change in opening hours may be useful when the shortage occurs only during a brief period.",
+        "blanks": [["stud", "y"], ["tha", "t"], ["easi", "ly"], ["ma", "ny"], ["overa", "ll"], ["b", "e"], ["a", "t"], ["tim", "es"], ["rem", "aining"], ["fo", "r"]]
+      },
+      {
+        "id": "cloze-orbits",
+        "translation": "地球から見て、惑星が恒星の手前を通過することがあります。天文学者は、恒星から届く光が時間とともにどう変化するかを測ることで、この現象を検出できます。地球から見て惑星が恒星の手前を通らなければ、この方法では検出できません。したがって、信号が見つからない場合、この観測だけでわかることには限りがあります。",
+        "title": "Day 6 · 観測できる条件",
+        "seconds": 180,
+        "passage": "A planet sometimes passes in front of its star as seen from Earth. Astronomers {0} detect {1} events {2} measuring {3} the {4} received {5} the {6} changes {7} time. {8} the {9} never passes in front from our viewpoint, this method cannot detect it. A missing signal therefore places a limit on what this particular observation can tell us.",
+        "blanks": [["ca", "n"], ["the", "se"], ["b", "y"], ["h", "ow"], ["li", "ght"], ["fr", "om"], ["st", "ar"], ["o", "ver"], ["I", "f"], ["pla", "net"]]
+      },
+      {
+        "id": "cloze-heat",
+        "translation": "直射日光が当たる壁は、日中にエネルギーを吸収できます。日が沈むと、その熱の一部を室内に戻すことができます。どれほど役に立つかは、蓄えた熱がどのくらい速く移動するかによります。壁と室内の間に断熱材があると、熱の移動が遅くなることがあります。設計者は、人が実際に必要とする時間帯にその熱を使えるかどうかを考える必要があります。",
+        "title": "Day 7 · 熱を貯める建物",
+        "seconds": 180,
+        "passage": "A wall exposed to direct sunlight can absorb energy during the day. The {0} can {1} some {2} that {3} back {4} the {5} after {6}. The {7} depends {8} how {9} the stored energy moves. Insulation between the wall and the room may slow that transfer. Designers need to consider whether heat becomes available at the time that people actually need it.",
+        "blanks": [["wa", "ll"], ["rel", "ease"], ["o", "f"], ["hea", "t"], ["in", "to"], ["ro", "om"], ["sun", "set"], ["bene", "fit"], ["o", "n"], ["qui", "ckly"]]
       }
     ],
     "daily": [
       {
         "id": "daily-lab",
+        "translation": "材料実験室のお知らせ　開室時間の変更\n\n換気設備の点検のため、木曜日の開室は正午になります。正午より前の予約は取り消されました。予約を取り消された学生は、水曜日の午後4時から、実験室のポータルで代わりの時間枠を予約できます。それ以外の学生は、木曜日の午前9時以降に、同日の空き枠を予約できます。\n\n器具を返却する方は、実験室の外にある表示付きの保管棚に置いてください。冷やしておく必要がある試料は、この棚に入れないでください。",
         "title": "実験室の利用案内",
         "seconds": 120,
         "passage": "Materials Lab · Revised opening hours\n\nThe Materials Lab will open at noon on Thursday while a technician services the ventilation system. Reservations before noon have been canceled. Students with canceled reservations may book a replacement slot through the lab portal starting at 4 p.m. on Wednesday. Other students can book remaining Thursday slots after 9 a.m. on Thursday.\n\nNeed to return a tool? Leave it in the labeled cabinet outside the lab. Do not use the cabinet for samples that must stay cold.",
@@ -131,6 +182,7 @@
       },
       {
         "id": "daily-books",
+        "translation": "件名　ご予約の本をお受け取りいただけます\n\nご予約の『社会調査の方法』は図書館入口付近の受取棚にあります。金曜日の午後6時まで取り置きします。代理の方が受け取る場合は、金曜日の正午までに、その方の氏名を記載してこのメールに返信してください。代理の方は受け取り時に写真付きの身分証明書を提示する必要があります。\n\nこの本が不要になった場合は、次の利用者が借りられるよう、図書館のアカウントから予約を取り消してください。返却期限は実際に貸し出した日を起点に計算します。",
         "title": "大学図書館の予約メール",
         "seconds": 120,
         "passage": "Subject: Your reserved book is ready\n\nYour copy of Methods in Social Research is on the pickup shelf near the library entrance. We will hold it through Friday at 6 p.m. To arrange pickup by another person, reply before noon on Friday with their name. They must show a photo ID when collecting the book.\n\nIf you no longer need this title, please cancel the request through your library account so the next reader can borrow it. The book's due date will be calculated from the day it is checked out.",
@@ -163,6 +215,7 @@
     "academic": [
       {
         "id": "reading-seeds",
+        "translation": "草地には地上に見える植物しかないように見えるかもしれません。しかし地面の下には、条件が変わると発芽する種子が蓄えられています。生態学者はこの蓄えを「土壌シードバンク」と呼びます。多くの種では、気温、光、水分などの条件が適した範囲に入るまで、種子は休眠状態にあります。\n\nかく乱によって、こうした条件が一度にいくつか変わることがあります。たとえば、背の高い植生を取り除くと、地面に届く光が増え、露出した地表の温度が上がる場合があります。一部の種子はこうした変化に反応して発芽します。このことは、草地で何年も見られなかった植物が、植生を取り除いた後に現れる理由の一つです。\n\nシードバンクがあっても、傷んだ草地が自然に回復するとは限りません。寿命の短い種子を作る種もあり、土地利用が長年変化した結果、近隣で種子を供給する場所が少なくなっている可能性もあります。復元を始める前に、研究者は現地の複数箇所で土を採り、条件を変えて種子を発芽させられます。その結果から、どの種がまだ残っていて、どの種を導入する必要がありそうかをよりよく判断できます。ただし、実験で発芽しなかった種は、研究者が再現していない条件を必要とするだけかもしれません。",
         "title": "土壌に残る種子",
         "seconds": 300,
         "passage": "A meadow may look as though it contains only the plants visible above ground. Beneath the surface, however, lies a store of seeds that can germinate when conditions change. Ecologists call this reserve a soil seed bank. In many species, seeds remain dormant until factors such as temperature, light, or moisture reach a suitable range.\n\nA disturbance can alter several of these factors at once. When tall vegetation is removed, for example, more light reaches the ground and the exposed surface may become warmer. Some seeds respond to these changes by germinating. This helps explain why plants that had been absent from a meadow for years can appear after the area is cleared.\n\nThe presence of a seed bank does not guarantee that a damaged meadow will recover on its own. Some species produce short-lived seeds, and nearby sources may be scarce after years of land-use change. Before starting a restoration project, researchers can collect soil samples from different parts of the site and allow the seeds in them to germinate under several controlled conditions. The results give a better idea of which species are still present and which might need to be introduced. Even so, a species that fails to emerge in the experiment may simply need conditions the researchers did not reproduce.",
@@ -226,6 +279,7 @@
       },
       {
         "id": "reading-specialization",
+        "translation": "小さな集落では、一人の陶工が同じ客のために調理器、保存用の壺、鉢を作るかもしれません。一方、成長する都市では、同じ陶工の仕事でも、それぞれがより限られた製品に特化する工房が成り立ちます。経済史家はこの変化を市場規模と結びつけて考えることがよくあります。買い手がごく少なければ、専門の作り手が一種類の製品だけで生計を立てるのは難しいものですが、大きな都市市場では特定の形や意匠に安定した需要が生まれます。\n\n専門化によって、ものの作り方も変わります。似たような壺を多数作る工房では、同じ道具を繰り返し使い、一定の手順に沿って仕事を組み立てられます。作業者は次第に、頻繁に行う工程を速くこなせるようになるかもしれません。大きさがそろえば、器を積んだり運んだりするのも容易になります。ただし主力製品が使われなくなると、専門化した工房は需要の変動にさらされやすくなります。\n\n考古学者は、規格のそろった品を、古代の生産がより専門化した証拠とみなすことがあります。ただし別々の作り手が互いに学んだ共通の技法を使えば、見た目の同じ容器ができる場合もあります。この二つの説明を区別するため、出土地点と合わせて、窯や工房の廃棄物の痕跡を調べます。これらを合わせると、完成品だけからはわからない傾向を見いだせます。",
         "title": "都市の職人と分業",
         "seconds": 300,
         "passage": "In a small settlement, a potter might make cooking vessels, storage jars, and bowls for the same customers. In a growing city, however, the same craft can support workshops that each concentrate on a narrower range of products. Economic historians often connect this change to the size of the market. A specialist cannot easily earn a living from one product if very few people want to buy it, but a large urban market can generate steady demand for particular designs.\n\nSpecialization can also change the way objects are made. A workshop producing many similar jars can reuse the same tools and organize work around a repeatable sequence. Over time, workers may become faster at the steps they perform most often. Standard sizes can also make vessels easier to stack or ship. However, a specialist may be more exposed to changes in demand if its main product falls out of use.\n\nArchaeologists sometimes use standardized objects as evidence that ancient production became more specialized. Identical-looking containers, though, can also result from shared techniques that independent makers learned from one another. To distinguish between these explanations, researchers may examine where the objects were found alongside evidence from kilns and workshop waste. Together, these sources can reveal patterns that the finished pieces alone cannot.",
