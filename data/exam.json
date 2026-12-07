@@ -48,7 +48,8 @@
             "with",
             "out"
           ]
-        ]
+        ],
+        "day": 1
       },
       {
         "id": "cloze-noise",
@@ -97,7 +98,8 @@
             "pro",
             "duce"
           ]
-        ]
+        ],
+        "day": 1
       },
       {
         "id": "cloze-interruptions",
@@ -105,7 +107,49 @@
         "title": "Day 2 · 中断から作業に戻る",
         "seconds": 180,
         "passage": "A short interruption can have a longer effect than its duration suggests. When {0} return {1} a {2}, they {3} need {4} recover {5} details {6} were {7} in {8} just {9} the interruption. A brief note about the next step can reduce this effort. For example, naming the table that needs checking is more useful than writing a general reminder to continue.",
-        "blanks": [["peo", "ple"], ["t", "o"], ["ta", "sk"], ["ma", "y"], ["t", "o"], ["th", "e"], ["tha", "t"], ["act", "ive"], ["mem", "ory"], ["befo", "re"]]
+        "blanks": [
+          [
+            "peo",
+            "ple"
+          ],
+          [
+            "t",
+            "o"
+          ],
+          [
+            "ta",
+            "sk"
+          ],
+          [
+            "ma",
+            "y"
+          ],
+          [
+            "t",
+            "o"
+          ],
+          [
+            "th",
+            "e"
+          ],
+          [
+            "tha",
+            "t"
+          ],
+          [
+            "act",
+            "ive"
+          ],
+          [
+            "mem",
+            "ory"
+          ],
+          [
+            "befo",
+            "re"
+          ]
+        ],
+        "day": 2
       },
       {
         "id": "cloze-pollinators",
@@ -113,7 +157,49 @@
         "title": "Day 3 · 花が咲く時期と昆虫",
         "seconds": 180,
         "passage": "A garden can provide food for insects at different times of year. If {0} plants {1} at {2} same {3}, the {4} may {5} plenty {6} food {7} a {8} period {9} very little afterward. Gardeners who want to support insects throughout the season can check when each plant flowers. Comparing early and late species is more useful for this purpose than counting the total number of plants alone.",
-        "blanks": [["mos", "t"], ["flo", "wer"], ["th", "e"], ["ti", "me"], ["ins", "ects"], ["ha", "ve"], ["o", "f"], ["fo", "r"], ["sho", "rt"], ["b", "ut"]]
+        "blanks": [
+          [
+            "mos",
+            "t"
+          ],
+          [
+            "flo",
+            "wer"
+          ],
+          [
+            "th",
+            "e"
+          ],
+          [
+            "ti",
+            "me"
+          ],
+          [
+            "ins",
+            "ects"
+          ],
+          [
+            "ha",
+            "ve"
+          ],
+          [
+            "o",
+            "f"
+          ],
+          [
+            "fo",
+            "r"
+          ],
+          [
+            "sho",
+            "rt"
+          ],
+          [
+            "b",
+            "ut"
+          ]
+        ],
+        "day": 3
       },
       {
         "id": "cloze-records",
@@ -121,7 +207,49 @@
         "title": "Day 4 · 古い記録を照合する",
         "seconds": 180,
         "passage": "An old directory can help historians identify who worked in a neighborhood. However, {0} entries {1} only {2} people {3} the {4} were {5} to {6}. Someone {7} moved {8} after {9} directory was prepared may not appear at all. Researchers can compare directories with dated letters or other records to fill such gaps. Missing information may reflect how a source was created as much as what happened in the past.",
-        "blanks": [["i", "ts"], ["incl", "ude"], ["th", "e"], ["wh", "om"], ["comp", "ilers"], ["ab", "le"], ["id", "entify"], ["wh", "o"], ["i", "n"], ["th", "e"]]
+        "blanks": [
+          [
+            "i",
+            "ts"
+          ],
+          [
+            "incl",
+            "ude"
+          ],
+          [
+            "th",
+            "e"
+          ],
+          [
+            "wh",
+            "om"
+          ],
+          [
+            "comp",
+            "ilers"
+          ],
+          [
+            "ab",
+            "le"
+          ],
+          [
+            "id",
+            "entify"
+          ],
+          [
+            "wh",
+            "o"
+          ],
+          [
+            "i",
+            "n"
+          ],
+          [
+            "th",
+            "e"
+          ]
+        ],
+        "day": 4
       },
       {
         "id": "cloze-scarcity",
@@ -129,7 +257,49 @@
         "title": "Day 5 · 利用が集中する時間帯",
         "seconds": 180,
         "passage": "The demand for a public facility may change considerably during the day. A {0} room {1} could {2} support {3} users {4} might {5} crowded {6} particular {7} while {8} empty {9} hours. Before adding space, planners can examine when people need the room and whether some visits could be moved. A change in opening hours may be useful when the shortage occurs only during a brief period.",
-        "blanks": [["stud", "y"], ["tha", "t"], ["easi", "ly"], ["ma", "ny"], ["overa", "ll"], ["b", "e"], ["a", "t"], ["tim", "es"], ["rem", "aining"], ["fo", "r"]]
+        "blanks": [
+          [
+            "stud",
+            "y"
+          ],
+          [
+            "tha",
+            "t"
+          ],
+          [
+            "easi",
+            "ly"
+          ],
+          [
+            "ma",
+            "ny"
+          ],
+          [
+            "overa",
+            "ll"
+          ],
+          [
+            "b",
+            "e"
+          ],
+          [
+            "a",
+            "t"
+          ],
+          [
+            "tim",
+            "es"
+          ],
+          [
+            "rem",
+            "aining"
+          ],
+          [
+            "fo",
+            "r"
+          ]
+        ],
+        "day": 5
       },
       {
         "id": "cloze-orbits",
@@ -137,7 +307,49 @@
         "title": "Day 6 · 観測できる条件",
         "seconds": 180,
         "passage": "A planet sometimes passes in front of its star as seen from Earth. Astronomers {0} detect {1} events {2} measuring {3} the {4} received {5} the {6} changes {7} time. {8} the {9} never passes in front from our viewpoint, this method cannot detect it. A missing signal therefore places a limit on what this particular observation can tell us.",
-        "blanks": [["ca", "n"], ["the", "se"], ["b", "y"], ["h", "ow"], ["li", "ght"], ["fr", "om"], ["st", "ar"], ["o", "ver"], ["I", "f"], ["pla", "net"]]
+        "blanks": [
+          [
+            "ca",
+            "n"
+          ],
+          [
+            "the",
+            "se"
+          ],
+          [
+            "b",
+            "y"
+          ],
+          [
+            "h",
+            "ow"
+          ],
+          [
+            "li",
+            "ght"
+          ],
+          [
+            "fr",
+            "om"
+          ],
+          [
+            "st",
+            "ar"
+          ],
+          [
+            "o",
+            "ver"
+          ],
+          [
+            "I",
+            "f"
+          ],
+          [
+            "pla",
+            "net"
+          ]
+        ],
+        "day": 6
       },
       {
         "id": "cloze-heat",
@@ -145,7 +357,49 @@
         "title": "Day 7 · 熱を貯める建物",
         "seconds": 180,
         "passage": "A wall exposed to direct sunlight can absorb energy during the day. The {0} can {1} some {2} that {3} back {4} the {5} after {6}. The {7} depends {8} how {9} the stored energy moves. Insulation between the wall and the room may slow that transfer. Designers need to consider whether heat becomes available at the time that people actually need it.",
-        "blanks": [["wa", "ll"], ["rel", "ease"], ["o", "f"], ["hea", "t"], ["in", "to"], ["ro", "om"], ["sun", "set"], ["bene", "fit"], ["o", "n"], ["qui", "ckly"]]
+        "blanks": [
+          [
+            "wa",
+            "ll"
+          ],
+          [
+            "rel",
+            "ease"
+          ],
+          [
+            "o",
+            "f"
+          ],
+          [
+            "hea",
+            "t"
+          ],
+          [
+            "in",
+            "to"
+          ],
+          [
+            "ro",
+            "om"
+          ],
+          [
+            "sun",
+            "set"
+          ],
+          [
+            "bene",
+            "fit"
+          ],
+          [
+            "o",
+            "n"
+          ],
+          [
+            "qui",
+            "ckly"
+          ]
+        ],
+        "day": 7
       }
     ],
     "daily": [
@@ -178,7 +432,8 @@
               "Materials reserved for Thursday"
             ]
           }
-        ]
+        ],
+        "day": 1
       },
       {
         "id": "daily-books",
@@ -208,6 +463,391 @@
               "Collect a photo ID from the library",
               "Extend the loan period online"
             ]
+          }
+        ],
+        "day": 1
+      },
+      {
+        "day": 2,
+        "id": "daily-day2-1",
+        "title": "学習相談の予約",
+        "seconds": 120,
+        "passage": "Writing Center — messages for first-time visitors\n\nPlease upload the assignment instructions before your appointment. A draft is helpful, but you can still attend if you only have notes. If you prefer an online appointment, request the change at least two hours before your meeting. The system sends a new link only after a tutor confirms the change.",
+        "translation": "ライティングセンター　初めて利用する方へ\n\n予約時刻の前に課題の指示書をアップロードしてください。下書きがあると便利ですが、メモだけでも相談できます。オンラインでの相談を希望する場合は、開始の2時間前までに変更を申し込んでください。新しいリンクが届くのは、担当講師が変更を確認した後です。",
+        "questions": [
+          {
+            "prompt": "What must students upload?",
+            "options": [
+              "Their first draft",
+              "The assignment instructions",
+              "Notes from a previous meeting",
+              "An online meeting link"
+            ],
+            "answer": 1,
+            "reason": "事前に必要なのは課題の指示書です。下書きは必須ではありません。"
+          },
+          {
+            "prompt": "When is a new link sent?",
+            "options": [
+              "Immediately after a student requests online access",
+              "Two hours before every appointment",
+              "At the end of the original meeting",
+              "After the tutor approves the change"
+            ],
+            "answer": 3,
+            "reason": "オンラインに変更する場合、講師の確認が済んでからリンクが送られます。"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "id": "daily-day2-2",
+        "title": "録画の字幕の案内",
+        "seconds": 120,
+        "passage": "Subject: Captions for Thursday's recording\n\nThe recording is available now, but captions for the last ten minutes are being corrected. If you need the complete text today, open the transcript attached to this message. Both the recording and the corrected captions will remain available until next Monday. The transcript does not include the diagrams shown in the session.",
+        "translation": "件名　木曜日の録画の字幕について\n\n録画は現在視聴できますが、最後の10分間の字幕を修正中です。今日中に全文が必要な方は、このメールに添付された書き起こしをご覧ください。録画と修正済みの字幕は来週月曜日まで利用できます。書き起こしには授業で使用した図は含まれません。",
+        "questions": [
+          {
+            "prompt": "What can a student use to read the whole session today?",
+            "options": [
+              "The slides from a different class",
+              "The transcript attached to the message",
+              "The captions already in the video",
+              "A recording available next Monday"
+            ],
+            "answer": 1,
+            "reason": "今日すぐ全文を読むには添付の書き起こしを使います。"
+          },
+          {
+            "prompt": "What is missing from the transcript?",
+            "options": [
+              "The first ten minutes of speech",
+              "The presenter's name",
+              "The diagrams shown in class",
+              "All the words from Thursday"
+            ],
+            "answer": 2,
+            "reason": "書き起こしには授業で使われた図が含まれません。"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "id": "daily-day3-1",
+        "title": "植生調査の集合場所",
+        "seconds": 120,
+        "passage": "Field survey — Saturday morning\n\nMeet at the north gate at nine. Heavy rain may make the lower path unusable, so we will decide on a route at the gate. Bring waterproof shoes. If you have already collected a map, keep it; both possible routes are marked on the same sheet. Contact the field office before eight if you cannot attend.",
+        "translation": "野外調査　土曜午前\n\n9時に北門に集合してください。大雨で下の道が通れなくなる可能性があるため、経路は集合場所で決めます。防水の靴を持参してください。地図をすでに受け取った方はそのまま持参してください。候補となる二つの経路は同じ紙に載っています。参加できない場合は8時前に実習窓口へ連絡してください。",
+        "questions": [
+          {
+            "prompt": "When will the group choose its route?",
+            "options": [
+              "At the meeting point",
+              "Before eight on Friday",
+              "When maps are printed again",
+              "After returning from the survey"
+            ],
+            "answer": 0,
+            "reason": "経路は北門に集合してから決めます。"
+          },
+          {
+            "prompt": "Why should participants keep their current maps?",
+            "options": [
+              "They show where to buy shoes",
+              "The office needs to collect them",
+              "They already show both possible routes",
+              "The lower path can only be used with an old map"
+            ],
+            "answer": 2,
+            "reason": "候補の二つの経路は同じ地図に載っています。"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "id": "daily-day3-2",
+        "title": "温室の見学枠",
+        "seconds": 120,
+        "passage": "Greenhouse open afternoon\n\nThe guided tour at two is full. Visitors without a booking can enter the greenhouse independently between three and four, when a staff member will answer questions near the entrance. The narrow walkway beside the seed trays remains closed for repairs. If you need a step-free route, use the east door.",
+        "translation": "温室の午後一般公開\n\n2時のガイドツアーは満員です。予約のない方は3時から4時の間に自由に入館でき、入口付近で職員が質問に答えます。育苗トレー脇の細い通路は修理のため引き続き閉鎖中です。段差のない経路が必要な方は東側の出入口を使ってください。",
+        "questions": [
+          {
+            "prompt": "What can visitors without reservations do?",
+            "options": [
+              "Join the two o'clock guided tour",
+              "Visit on their own from three to four",
+              "Use the closed walkway",
+              "Ask a guide to open the building before two"
+            ],
+            "answer": 1,
+            "reason": "予約がなくても3時から4時の間に自由に見学できます。"
+          },
+          {
+            "prompt": "Who should use the east door?",
+            "options": [
+              "Only staff who work with seeds",
+              "Those waiting for the guided tour",
+              "Visitors who need to avoid steps",
+              "Anyone bringing repair supplies"
+            ],
+            "answer": 2,
+            "reason": "東側の入口には段差のない経路があります。"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "id": "daily-day4-1",
+        "title": "資料の閲覧予約",
+        "seconds": 120,
+        "passage": "Special Collections — visit confirmation\n\nYour reservation covers one map and one letter. To request additional items, add their catalogue numbers to your booking by Wednesday at noon. Staff bring the requested items to the reading room before your visit. Bags must be left in a locker, but you may carry a laptop and loose sheets of paper inside.",
+        "translation": "特別資料室　来室予約の確認\n\n予約済みの資料は地図1点と手紙1点です。追加資料を希望する場合は、水曜の正午までに目録番号を予約に追加してください。係員は来室前に資料を閲覧室へ運びます。かばんはロッカーに預けてください。ノートパソコンとばらの用紙は持ち込めます。",
+        "questions": [
+          {
+            "prompt": "What should the visitor do to see more items?",
+            "options": [
+              "Ask staff to bring the items after arrival",
+              "Enter the extra catalogue numbers by Wednesday noon",
+              "Make a separate booking after Wednesday",
+              "Put the maps in a locker"
+            ],
+            "answer": 1,
+            "reason": "追加資料は水曜正午までに番号を予約に加えます。"
+          },
+          {
+            "prompt": "Which item must stay outside the reading room?",
+            "options": [
+              "A loose sheet of paper",
+              "The requested letter",
+              "A laptop",
+              "A bag"
+            ],
+            "answer": 3,
+            "reason": "かばんはロッカーに預ける必要があります。"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "id": "daily-day4-2",
+        "title": "展示解説の校正",
+        "seconds": 120,
+        "passage": "Subject: Final edits to exhibition labels\n\nPlease correct spelling and dates in the shared file by Thursday. We can still replace a label after that, but we cannot change its size once the printing order is placed. If your correction adds more than one line, send a shorter version to the designer rather than editing the layout yourself.",
+        "translation": "件名　展示ラベルの最終修正\n\n木曜までに共有ファイルの綴りや日付を直してください。木曜以降もラベルは差し替えられますが、印刷を発注すると大きさは変更できません。修正で1行を超えて増える場合は、自分でレイアウトを変えず、短くした案をデザイナーへ送ってください。",
+        "questions": [
+          {
+            "prompt": "What cannot be changed after the order is placed?",
+            "options": [
+              "Spelling",
+              "The dimensions of a label",
+              "The order of words in the file",
+              "The names of the staff"
+            ],
+            "answer": 1,
+            "reason": "発注後に変更できなくなるのはラベルの大きさです。"
+          },
+          {
+            "prompt": "What should an editor do if a correction adds two lines?",
+            "options": [
+              "Cancel the order",
+              "Ask visitors to ignore the label",
+              "Change the layout directly",
+              "Send a shorter version to the designer"
+            ],
+            "answer": 3,
+            "reason": "1行を超えて追加する場合は短くした案を送ります。"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "id": "daily-day5-1",
+        "title": "学生市場の出店手続き",
+        "seconds": 120,
+        "passage": "Student Market — stall allocation\n\nStallholders can unload at the south entrance between eight and nine. After nine the entrance closes to vehicles, but supplies can still be carried in on foot. Your stall number is on the map attached to your confirmation. If you need an electrical outlet, check your location before accepting the booking; only the stalls along the back wall have outlets.",
+        "translation": "学生市場　出店場所の割り当て\n\n出店者は8時から9時に南入口で荷下ろしできます。9時を過ぎると車は入口を通れませんが、徒歩で物品を持ち込めます。出店番号は確認通知に添付された地図にあります。コンセントが必要な場合は、予約を受ける前に位置を確認してください。コンセントがあるのは奥の壁沿いの区画だけです。",
+        "questions": [
+          {
+            "prompt": "What may a stallholder still do after nine?",
+            "options": [
+              "Drive through the south entrance",
+              "Carry supplies into the market on foot",
+              "Choose any stall without checking",
+              "Unload a car next to a stall"
+            ],
+            "answer": 1,
+            "reason": "9時以降の制限は車両に適用され、徒歩の搬入は可能です。"
+          },
+          {
+            "prompt": "Who should check their assigned location especially carefully?",
+            "options": [
+              "Anyone arriving on foot",
+              "First-time customers",
+              "Stallholders needing a power outlet",
+              "Anyone with a printed map"
+            ],
+            "answer": 2,
+            "reason": "電源は奥の壁沿いに限られるので、必要な人は場所を確認します。"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "id": "daily-day5-2",
+        "title": "備品の購入と精算",
+        "seconds": 120,
+        "passage": "Subject: Reimbursement for club supplies\n\nThe club can reimburse purchases listed in its approved budget. Keep the itemized receipt; a card statement alone is not enough. If several members buy supplies, each can submit a separate form. Send forms by Friday to be included in this month's payments. Forms received later will be reviewed next month.",
+        "translation": "件名　クラブ備品の立替精算\n\n承認済みの予算に載っている購入品はクラブで精算できます。品目別のレシートを保管してください。カードの利用明細だけでは足りません。複数の部員が購入した場合は各自が別の申請書を提出できます。今月中の支払いを受けるには金曜までに提出してください。締め切り後の申請は来月に審査します。",
+        "questions": [
+          {
+            "prompt": "What must a member keep?",
+            "options": [
+              "The original budget meeting notes",
+              "A receipt showing individual items",
+              "Every other member's form",
+              "Only a card statement"
+            ],
+            "answer": 1,
+            "reason": "支出の品目がわかるレシートが必要です。"
+          },
+          {
+            "prompt": "What happens when a form arrives after Friday?",
+            "options": [
+              "It must be combined with another form",
+              "It is paid immediately",
+              "It is rejected permanently",
+              "It will be considered next month"
+            ],
+            "answer": 3,
+            "reason": "金曜を過ぎると来月の審査に回ります。"
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "id": "daily-day6-1",
+        "title": "観測講座への持ち物",
+        "seconds": 120,
+        "passage": "Night Sky Workshop — Friday\n\nBring a notebook and a warm layer. You can borrow a red flashlight at the entrance, but the supply is limited. If clouds prevent outdoor viewing, the session will move to Room 12 and begin at the original time. Staff will post a notice at the entrance ten minutes before the session.",
+        "translation": "夜空の観測講座　金曜日\n\nノートと防寒着を持参してください。入口で赤色の懐中電灯を借りられますが、数に限りがあります。雲で屋外観測ができなければ、12号室に場所を移し、予定の時刻に始めます。職員は開始10分前に入口に案内を掲示します。",
+        "questions": [
+          {
+            "prompt": "What is available to borrow in limited numbers?",
+            "options": [
+              "Notebooks",
+              "Red flashlights",
+              "Coats",
+              "Cloud maps"
+            ],
+            "answer": 1,
+            "reason": "赤色の懐中電灯に限りがあります。"
+          },
+          {
+            "prompt": "What changes if outdoor viewing is not possible?",
+            "options": [
+              "The starting time",
+              "The date",
+              "The location",
+              "The list of registered participants"
+            ],
+            "answer": 2,
+            "reason": "開始時刻はそのままで12号室に移ります。"
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "id": "daily-day6-2",
+        "title": "測定データの再提出",
+        "seconds": 120,
+        "passage": "Subject: File format for station data\n\nOur software could not open several spreadsheets submitted yesterday. Please export your readings as a plain CSV file and upload it to the same folder by noon on Monday. Keep the units in the first row. If you already uploaded a CSV file and received a confirmation, there is no need to send it again.",
+        "translation": "件名　観測所データのファイル形式\n\n昨日提出された表計算ファイルの一部をソフトウェアで開けませんでした。測定値を通常のCSVで保存し、月曜正午までに同じフォルダーにアップロードしてください。1行目の単位は残してください。すでにCSVを提出して確認通知を受け取った方は再提出の必要はありません。",
+        "questions": [
+          {
+            "prompt": "Where should students upload a replacement file?",
+            "options": [
+              "To a new course folder",
+              "To the same folder as before",
+              "By replying with an attachment",
+              "To a backup drive at the station"
+            ],
+            "answer": 1,
+            "reason": "提出先は以前と同じフォルダーです。"
+          },
+          {
+            "prompt": "Who can ignore the request to upload again?",
+            "options": [
+              "Anyone who used a spreadsheet",
+              "Anyone who recorded the units on paper",
+              "Anyone who already uploaded a CSV and got confirmation",
+              "Anyone who sent data on Monday before noon"
+            ],
+            "answer": 2,
+            "reason": "CSVをすでに提出し確認を受けた人は再提出不要です。"
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "id": "daily-day7-1",
+        "title": "講演資料の受け取り",
+        "seconds": 120,
+        "passage": "Campus Forum — resources for attendees\n\nThe slides will be available online after the final session. A printed summary is available at the registration desk throughout the day. If you want the speaker's reference list, use the link on the last page of the summary. The desk cannot print additional copies of the slides.",
+        "translation": "キャンパスフォーラム　参加資料について\n\nスライドは最終セッション終了後にオンラインで公開します。印刷した要約は一日を通じて受付にあります。講演者の参考文献一覧が必要な方は、要約の最終ページにあるリンクをご利用ください。受付ではスライドの追加印刷はできません。",
+        "questions": [
+          {
+            "prompt": "What is available from the desk all day?",
+            "options": [
+              "Copies of the full slides",
+              "The speaker's handwritten notes",
+              "A printed summary",
+              "A recording of the final session"
+            ],
+            "answer": 2,
+            "reason": "印刷した要約は受付で終日受け取れます。"
+          },
+          {
+            "prompt": "Where can attendees find the link to the references?",
+            "options": [
+              "On a poster by the exit",
+              "In their booking confirmation",
+              "In the opening slides",
+              "On the final page of the summary"
+            ],
+            "answer": 3,
+            "reason": "参考文献へのリンクは要約の最後にあります。"
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "id": "daily-day7-2",
+        "title": "インタビュー練習会の参加方法",
+        "seconds": 120,
+        "passage": "Subject: Practice interview schedule\n\nCheck in at least ten minutes before your slot. The adviser will spend the first part of the meeting asking quick questions and the final part discussing your answers. You may bring a list of topics, but please leave full written answers at home. If you need a later slot, reply by Thursday so we can adjust the schedule.",
+        "translation": "件名　模擬面接の予定\n\n予約時刻の10分前までに受付を済ませてください。担当者は前半に短い質問をし、後半に回答について話し合います。話題の一覧は持ち込めますが、回答の全文を書いた原稿は持参しないでください。遅い枠に変更したい場合は、日程を調整できるよう木曜までに返信してください。",
+        "questions": [
+          {
+            "prompt": "What happens in the last part of the meeting?",
+            "options": [
+              "The adviser asks all the short questions",
+              "The adviser and student discuss the answers",
+              "The student writes the full answers",
+              "The schedule for Thursday is printed"
+            ],
+            "answer": 1,
+            "reason": "後半は回答を振り返る時間です。"
+          },
+          {
+            "prompt": "What may a student bring?",
+            "options": [
+              "A set of complete written responses",
+              "A copy of another student's notes",
+              "A list of topics",
+              "A printed version of the adviser’s questions"
+            ],
+            "answer": 2,
+            "reason": "話題の一覧は持参できますが、完成した回答原稿は不可です。"
           }
         ]
       }
@@ -275,7 +915,8 @@
               "It repeats the example without adding a new point."
             ]
           }
-        ]
+        ],
+        "day": 1
       },
       {
         "id": "reading-specialization",
@@ -338,6 +979,397 @@
               "The limited value of studying ancient markets",
               "The value of combining different kinds of archaeological evidence"
             ]
+          }
+        ],
+        "day": 1
+      },
+      {
+        "day": 2,
+        "id": "academic-day2",
+        "title": "練習中の成功と翌週の成績",
+        "seconds": 360,
+        "passage": "Two students practice identifying unfamiliar birds. One spends twenty minutes comparing examples of a single species before moving to the next. The other alternates between species from the beginning. During practice, the first student may answer more quickly because the current species is usually predictable. That immediate success can make the method feel more effective.\n\nA later test may require a different skill. When any species can appear, a learner has to decide which group the bird belongs to before choosing a name. Mixing examples can give the learner more practice making that decision. It can also draw attention to differences between species that were less noticeable when each group was studied separately.\n\nHowever, difficulty alone is not a reason to mix everything. A beginner who does not recognize any of the relevant features may need a few clear examples first. One possible design starts with short groups of similar examples, then mixes species and provides feedback. To evaluate these approaches, researchers can compare performance during practice with accuracy on an unfamiliar set of images a week later. The two measures need not favor the same approach.",
+        "translation": "二人の学生が初めて見る鳥の識別を練習します。一人は一種の例を20分比べてから次の種へ進み、もう一人は最初から種を入れ替えながら学びます。前者はどの種が出るか予想しやすいため、練習中は早く答えられるかもしれません。その場でうまくできると、学習法もより効果的に感じられます。\n\n後日のテストでは違う技能が必要かもしれません。どの種も出うるなら、名前を選ぶ前にどのグループに属するかを判断する必要があります。例を混ぜることで、この判断を多く練習できます。それぞれを別々に学ぶと気づきにくい種間の違いにも注意を向けられます。\n\nただし、難しければ何でも混ぜればよいわけではありません。見分ける特徴がまだわからない初心者には、まず少数の明瞭な例が必要かもしれません。似た例を短いまとまりで学んでから種を混ぜ、解答への助言を与える方法もあります。比較するには練習中の成績と、1週間後に初めて見る写真を識別した正確さを測れます。この二つで同じ方法が有利になるとは限りません。",
+        "questions": [
+          {
+            "prompt": "What is the passage primarily about?",
+            "options": [
+              "Why performance during practice can differ from learning measured later",
+              "How to identify a particular bird by its call",
+              "Why photographs are better than seeing birds outdoors",
+              "How many bird species a person can remember"
+            ],
+            "answer": 0,
+            "reason": "練習中の成績と、後日初めて見る例に対応できるかの違いが中心です。"
+          },
+          {
+            "prompt": "Why may the first student answer more quickly in practice?",
+            "options": [
+              "The student receives more detailed feedback",
+              "The current species is easier to predict",
+              "The student uses more pictures",
+              "The examples have no features in common"
+            ],
+            "answer": 1,
+            "reason": "同じ種をまとめて扱うため、その時の種類を予想しやすくなります。"
+          },
+          {
+            "prompt": "What can mixing examples help a learner notice?",
+            "options": [
+              "How long each test took",
+              "Which photograph was taken first",
+              "Differences between species",
+              "Which species is most common outdoors"
+            ],
+            "answer": 2,
+            "reason": "第2段落は別々に学ぶと気づきにくい種間の違いに触れています。"
+          },
+          {
+            "prompt": "What may help a complete beginner?",
+            "options": [
+              "Waiting a week before seeing any examples",
+              "Choosing only the most difficult photographs",
+              "Avoiding feedback until the test",
+              "Studying a few clear examples before mixing species"
+            ],
+            "answer": 3,
+            "reason": "第3段落は特徴を見分けられない初心者には明瞭な例を先に示すと述べています。"
+          },
+          {
+            "prompt": "Why use unfamiliar pictures in the later test?",
+            "options": [
+              "To see whether learning applies beyond the practice examples",
+              "To make the second group finish sooner",
+              "To give both groups identical practice exercises",
+              "To measure whether students remember when they practiced"
+            ],
+            "answer": 0,
+            "reason": "新しい写真を使うと、練習で見た例の記憶だけでなく識別を応用できるかを測れます。"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "id": "academic-day3",
+        "title": "離れた生息地を結ぶ小さな緑地",
+        "seconds": 360,
+        "passage": "In a city, a butterfly may find suitable food in two parks but encounter a broad area with few flowers between them. A small garden in that area can provide a resting or feeding place. Ecologists sometimes call such patches stepping stones because animals can use them while moving between larger habitats.\n\nA patch is useful only if an animal can reach it and find resources when needed. A garden that flowers for two weeks in spring may do little for a species active in late summer. Similarly, a gap that is easy for a strong flier to cross may separate populations of a less mobile species. A simple map of green space therefore tells only part of the story.\n\nTo test whether small gardens help, researchers could compare the movements of a focal species in neighborhoods with and without a chain of patches. They would also need to consider the size of the parks, the plants in the gardens, and local changes in weather. Counting butterflies at a single garden might show that insects visit the patch. It would not by itself show that they are more likely to reach another park.",
+        "translation": "街では二つの公園に適した餌があっても、その間に花がほとんどない広い場所をチョウが横切ることがあります。途中の小さな庭は休息や採餌の場所を提供できます。大きな生息地の間を移動する際に使えることから、生態学者はこうした区画を「飛び石」と呼ぶことがあります。\n\nその区画に到達でき、必要な時期に餌などを見つけられて初めて役立ちます。春の2週間しか花が咲かない庭は、夏の終わりに活動する種にはあまり役立たないかもしれません。また、よく飛べる種なら渡れる空間でも、移動力の弱い種の個体群は隔てられる場合があります。このため、緑地の位置だけが載った地図でわかることには限りがあります。\n\n小さな庭が役立つかを確かめるには、点在する緑地が連なる地区とそうでない地区で、対象種の動きを調べられます。公園の大きさ、庭の植物、局所的な天候の変化も考慮する必要があります。一つの庭でチョウを数えれば、そこを訪れることはわかるかもしれません。それだけで別の公園に届きやすくなったとはいえません。",
+        "questions": [
+          {
+            "prompt": "What does the term stepping stones refer to?",
+            "options": [
+              "Large parks that charge for entry",
+              "Small patches used while traveling between habitats",
+              "Insects that spend most of their lives underground",
+              "Methods for counting flowering plants"
+            ],
+            "answer": 1,
+            "reason": "飛び石とは、大きな生息地の間の移動で使える小さな区画のことです。"
+          },
+          {
+            "prompt": "Why mention a garden that flowers in spring?",
+            "options": [
+              "To identify the best season for all species",
+              "To explain how to enlarge a park",
+              "To illustrate that resources must be available at the right time",
+              "To show that butterflies cannot fly in summer"
+            ],
+            "answer": 2,
+            "reason": "活動時期が夏なら、春だけの花は資源が必要な時期にありません。"
+          },
+          {
+            "prompt": "What does the passage suggest about gaps between habitats?",
+            "options": [
+              "Their effect can vary by a species' ability to move",
+              "Their width can be measured from a butterfly count alone",
+              "They should be equally wide in every experiment",
+              "They mainly affect the strongest fliers"
+            ],
+            "answer": 0,
+            "reason": "同じ幅でも、移動力が弱い種の方が隔てられやすい場合があります。"
+          },
+          {
+            "prompt": "What would the proposed comparison examine most directly?",
+            "options": [
+              "How many workers tend gardens",
+              "Butterfly movement in areas with and without a series of patches",
+              "Which park attracts more human visitors",
+              "How often the north gate is closed"
+            ],
+            "answer": 1,
+            "reason": "緑地の連なりの有無で、対象種の動きが異なるかを比較します。"
+          },
+          {
+            "prompt": "What can a count at one garden show most directly?",
+            "options": [
+              "That nearby parks contain all the same species",
+              "That connecting gardens causes population growth",
+              "That every animal can cross the gap",
+              "That butterflies visit that garden"
+            ],
+            "answer": 3,
+            "reason": "庭への来訪と、別の公園へ移動できたかどうかは別の観察です。"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "id": "academic-day4",
+        "title": "発掘記録から見えないもの",
+        "seconds": 360,
+        "passage": "Artifacts that survive excavation often seem to offer a direct picture of daily life. Imagine a site where archaeologists find many clay bowls but only a few wooden ones. It is tempting to conclude that most families preferred clay. Yet wood generally decays more readily than fired clay in many soils. A wet, oxygen-poor layer may preserve wooden items that would disappear in better-aerated ground.\n\nHow the objects are recovered also matters. If excavators sift soil through a wide mesh, tiny fragments can pass through unnoticed. A finer mesh may recover more of them, but it takes additional time and may be used only in selected areas. A comparison between two sites is therefore more informative when researchers know how the material was recovered at each one.\n\nOne response is to look for several kinds of evidence. A mark left in soil may show where an object once lay, while a preserved handle can suggest how it was made. Experimentally burying modern materials can clarify which traces survive under specific conditions. Together, these approaches help researchers ask whether an apparent pattern reflects people's choices, the processes that preserved the evidence, or both.",
+        "translation": "発掘で残った遺物は日常生活を直接示すように見えます。土器が多く木の器が少ない遺跡では、多くの家庭が土器を好んだと考えたくなります。しかし多くの土壌では、木材は焼いた粘土より腐りやすいものです。湿って酸素が乏しい層では、通気のよい土なら失われる木製品が残る場合があります。\n\n見つけ方も重要です。目の粗いふるいでは小さな破片が通り抜けて見落とされます。目の細かいふるいは多く拾えますが、時間がかかり一部の区画だけで使われることもあります。遺跡を比べるには、各地点でどのように資料が回収されたかがわかる方が有益です。\n\n対処法の一つは複数の証拠を探すことです。土に残った跡は物の位置を、残った取っ手は作り方を示すことがあります。現代の素材を実験的に埋めれば、特定条件下でどんな痕跡が残るかがわかります。こうした方法を合わせて、見かけ上の傾向が、人の選択、保存の過程、または両方を反映するか考えられます。",
+        "questions": [
+          {
+            "prompt": "What assumption does the passage question?",
+            "options": [
+              "That archaeologists can find clay",
+              "That different families made different objects",
+              "That surviving items directly represent past preferences",
+              "That bowls were used in households"
+            ],
+            "answer": 2,
+            "reason": "残った器の比率を人々の好みに直結させる推論を検討しています。"
+          },
+          {
+            "prompt": "Where might wooden objects survive better?",
+            "options": [
+              "In a wet layer with little oxygen",
+              "On a dry shelf near a fire",
+              "In soil that is regularly turned",
+              "In ground exposed to strong winds"
+            ],
+            "answer": 0,
+            "reason": "第1段落は湿って酸素が乏しい層を挙げています。"
+          },
+          {
+            "prompt": "Why might archaeologists use fine mesh only in selected areas?",
+            "options": [
+              "It changes the age of the finds",
+              "Passing soil through it takes more time",
+              "It cannot recover small fragments",
+              "It keeps wooden objects from surviving"
+            ],
+            "answer": 1,
+            "reason": "目の細かいふるいは回収時間が長くなると説明しています。"
+          },
+          {
+            "prompt": "Why mention a mark left in soil?",
+            "options": [
+              "It shows that every object was made locally",
+              "It confirms objects must have been identical",
+              "It challenges the usefulness of excavation",
+              "It illustrates a source of evidence other than intact objects"
+            ],
+            "answer": 3,
+            "reason": "物そのものがない場合にも土の跡が手がかりになりえます。"
+          },
+          {
+            "prompt": "What can experimental burial help determine?",
+            "options": [
+              "Which traces remain in particular conditions",
+              "Which family owned a historic bowl",
+              "The date the reading room opened",
+              "Whether tools had decorative handles"
+            ],
+            "answer": 0,
+            "reason": "素材を埋めて、条件ごとの残り方を確かめる実験です。"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "id": "academic-day5",
+        "title": "値段が変わらなくても需要が動く理由",
+        "seconds": 360,
+        "passage": "A campus dining hall occasionally has a long line even though its prices and menu stay the same. At noon, several large classes end within minutes of one another. Many students arrive in a short interval, while the number of lunches the hall can serve per minute changes little. An average count for the whole day can therefore hide the reason for a queue.\n\nOne response might be to open another counter during the busiest interval. This would raise the rate of service just when more students arrive. Another response would aim to change when or where students collect their meals. A prepaid pickup option at a different location, for instance, might appeal to people who mainly want to collect a meal quickly. Either option could reduce the line, but each would require a different kind of effort from staff.\n\nThe hall can also ask whether people wait, leave without buying food, or return later. A short line is not necessarily evidence of good service if many customers have given up. Recording arrivals and departures alongside actual purchases would give a more complete picture of whether a change helped.",
+        "translation": "大学の食堂では値段も献立も同じなのに、時折長い列ができます。正午には大人数の授業がいくつも数分の間に終わります。短時間に多くの学生が到着する一方、食堂が1分に提供できる食事の数はほぼ変わりません。一日の平均だけでは列ができる理由を隠してしまいます。\n\n最も混む時間帯だけ窓口を増やせば、人が増えるときに提供の速さを上げられます。学生が食事を受け取る時間や場所を変えてもらうという対応もあります。たとえば前払いで別の場所から受け取れるようにすれば、急いで食事を受け取りたい人には魅力的でしょう。どちらも列を短くできる可能性がありますが、職員に求められる作業は異なります。\n\n待つ人、買わずに立ち去る人、後で戻る人についても調べられます。多くの客が諦めた結果なら、列が短くてもサービスが良いとは限りません。実際の購入に加え来店と退店を記録すると、対応が役立ったかをより正確に判断できます。",
+        "questions": [
+          {
+            "prompt": "What causes the line in the opening example?",
+            "options": [
+              "A change in prices",
+              "An unusually large menu",
+              "Many students arrive within a short time",
+              "Staff stop serving lunch at noon"
+            ],
+            "answer": 2,
+            "reason": "提供能力がほぼ一定のまま到着が一時期に集中します。"
+          },
+          {
+            "prompt": "What does an additional counter directly change?",
+            "options": [
+              "The rate at which meals can be served",
+              "The times at which classes finish",
+              "The number of students enrolled",
+              "The cost of a meal"
+            ],
+            "answer": 0,
+            "reason": "窓口を増やすと一定時間に提供できる食事が増えます。"
+          },
+          {
+            "prompt": "Why mention prepaid pickup at another location?",
+            "options": [
+              "To illustrate changing the menu without raising prices",
+              "To show how some customers may be diverted from the peak line",
+              "To suggest measuring how much food was wasted",
+              "To explain why students stop attending class"
+            ],
+            "answer": 1,
+            "reason": "素早い受け取りを希望する人を別の場所へ分散させる案です。"
+          },
+          {
+            "prompt": "When can a short line be misleading?",
+            "options": [
+              "When all customers are served immediately",
+              "When more people use an extra counter",
+              "When everyone returns later as planned",
+              "When people have left without buying anything"
+            ],
+            "answer": 3,
+            "reason": "諦めて帰る人が多くても列は短くなります。"
+          },
+          {
+            "prompt": "What records would help assess a change more fully?",
+            "options": [
+              "Arrivals and departures together with purchases",
+              "Only the daily menu and prices",
+              "The number of tables in nearby classrooms",
+              "The number of different payment cards"
+            ],
+            "answer": 0,
+            "reason": "購入と合わせて来店、退店を調べると待ち列の影響を判断できます。"
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "id": "academic-day6",
+        "title": "気温の平均が隠す違い",
+        "seconds": 360,
+        "passage": "Two places can have the same average temperature and still offer very different conditions for plants. Imagine one valley where daytime and nighttime temperatures are close together, and another where afternoons are warm but nights are cold. An average combines those observations into a single number. It does not tell a gardener whether either place experiences frost.\n\nA researcher might therefore report the daily minimum and maximum as well as the average. Even these statistics can leave out useful information. For some questions, several hours of cold matter more than a brief drop to the same temperature. Measurements taken every hour can show how long a plant was exposed, while a daily minimum only identifies the lowest reading.\n\nThe choice of summary depends on the purpose. A city comparing its climate across decades may value consistent averages, whereas a grower choosing a planting date may need the frequency of nights below a particular threshold. In addition, temperatures taken at a central station can differ from those around a plant close to the ground. A well-chosen statistic still needs a measurement that represents the location of interest.",
+        "translation": "平均気温が同じ二つの場所でも、植物にとっての条件は大きく違うことがあります。昼夜の気温差が小さい谷と、午後は暖かいが夜は冷える谷を考えます。平均は観測値を一つの数値にまとめますが、どちらで霜が降りるかはわかりません。\n\nそこで研究者は平均とともに日ごとの最低・最高気温も報告できます。それでも有用な情報が欠けることがあります。問いによっては、同じ温度まで一瞬冷えるより、数時間にわたり冷える方が重要です。1時間ごとに測れば植物が寒さにさらされた時間がわかりますが、最低気温からは最も低い値しかわかりません。\n\n要約方法は目的によります。数十年単位で気候を比べる都市は一貫した平均値を重視しても、植える日を決める人には、一定の基準を下回る夜の頻度が必要かもしれません。また中央観測所の気温は地面に近い植物の周囲と異なる場合があります。適切な統計を選んでも、対象地点を代表する測定値が必要です。",
+        "questions": [
+          {
+            "prompt": "What does the example of two valleys demonstrate?",
+            "options": [
+              "Identical averages can hide different daily patterns",
+              "Frost always occurs in both valleys",
+              "Every warm afternoon has a warm night",
+              "Averages cannot be calculated in mountains"
+            ],
+            "answer": 0,
+            "reason": "平均が同じでも、昼夜の変化は異なります。"
+          },
+          {
+            "prompt": "What do hourly readings add beyond a daily minimum?",
+            "options": [
+              "A record of the number of plants",
+              "Information about how long cold conditions lasted",
+              "Proof that the station was recently repaired",
+              "The average temperature of an entire decade"
+            ],
+            "answer": 1,
+            "reason": "1時間ごとの測定で低い気温にさらされた時間を推定できます。"
+          },
+          {
+            "prompt": "Which measure could help a grower choose a planting date?",
+            "options": [
+              "The number of station workers",
+              "The exact shape of a valley on a map",
+              "How often nights fall below a given temperature",
+              "The highest reading over several decades"
+            ],
+            "answer": 2,
+            "reason": "植え付けの判断には基準を下回る夜の頻度が役立ちます。"
+          },
+          {
+            "prompt": "Why mention a central weather station?",
+            "options": [
+              "To show all stations measure frost directly",
+              "To describe the best place to put a garden",
+              "To suggest comparing only urban locations",
+              "To illustrate why readings may not represent a particular plant's surroundings"
+            ],
+            "answer": 3,
+            "reason": "中央の観測所と地面近くで測る気温が異なりえます。"
+          },
+          {
+            "prompt": "What is the main recommendation?",
+            "options": [
+              "Choose a summary and measurements suited to the question",
+              "Avoid using averages under any circumstances",
+              "Compare all plants at noon",
+              "Use daily minimums for every analysis"
+            ],
+            "answer": 0,
+            "reason": "問いに合う集計方法と、対象地点を代表する測定が必要です。"
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "id": "academic-day7",
+        "title": "優れた指標が目標を見えにくくするとき",
+        "seconds": 360,
+        "passage": "A university introduces an online service to answer student questions. The service records the time between each question and the first reply, and managers set a goal of replying more quickly. This measure is useful when students need basic directions, since a timely reply can prevent an unnecessary trip. But it is possible to improve the recorded time by sending a short acknowledgment that does not resolve the issue.\n\nA different measure could track how long it takes for the question to be resolved. That approach gets closer to the purpose of the service, but it can be hard to measure when a student never responds again. A manager could sample conversations and ask whether the last message appears to answer the original question. Short follow-up surveys could provide another source of information for cases where the outcome is uncertain.\n\nThe broader problem is that a convenient number can influence behavior once it becomes a target. To reduce that risk, a service can keep a simple response-time measure and review a sample for quality. Using both measures does not remove every difficulty, but it can make shortcomings visible before a faster reply is mistaken for a better result.",
+        "translation": "大学が学生の質問に答えるオンライン窓口を導入します。質問から初回返信までの時間を記録し、担当者はより速く返すことを目標にします。基本的な案内が必要な学生には、迅速な返信で無駄な移動を防げるので有用です。しかし問題を解決しない短い受領通知を送るだけでも、記録上の時間を短縮できます。\n\n質問が解決するまでの時間を測る方法もあります。窓口の目的には近いのですが、学生からその後の返答がなければ測るのは難しくなります。担当者はやり取りを抽出し、最後のメッセージが最初の質問に答えているように見えるか確認できます。結果が不明な場合、短い事後アンケートも情報源になります。\n\nより広い問題は、測りやすい数値を目標にすると、それが人の行動を変えうることです。対策として、簡単な応答時間の指標を残しつつ、一部のやり取りを取り上げて質を確認できます。両方を使っても難しさは残りますが、返信が速くなっただけで成果が向上したと判断する前に、弱点を見つけやすくなります。",
+        "questions": [
+          {
+            "prompt": "Why is the first reply time useful in some cases?",
+            "options": [
+              "Quick directions can save students a trip",
+              "It proves the issue was resolved",
+              "It measures the detail of every reply",
+              "It ensures the same student will write again"
+            ],
+            "answer": 0,
+            "reason": "第1段落は基本的な案内が速いと無駄な移動を防げるとしています。"
+          },
+          {
+            "prompt": "What weakness of the reply-time goal does the author describe?",
+            "options": [
+              "The service cannot store messages",
+              "Staff can meet the goal with a reply that does not answer the question",
+              "Students always send several questions at once",
+              "Quick messages cannot be measured"
+            ],
+            "answer": 1,
+            "reason": "受領通知だけでも初回返信までの時間を短くできます。"
+          },
+          {
+            "prompt": "Why may time to resolution be hard to measure?",
+            "options": [
+              "Staff never know how long the first reply took",
+              "The questions are all about directions",
+              "The student may not reply again",
+              "Managers cannot sample online messages"
+            ],
+            "answer": 2,
+            "reason": "学生から返信がなければ解決したか把握しにくいからです。"
+          },
+          {
+            "prompt": "What role could a follow-up survey play?",
+            "options": [
+              "Replacing the reply to the original question",
+              "Removing timestamps from records",
+              "Training students to write faster",
+              "Adding evidence when the outcome is unclear"
+            ],
+            "answer": 3,
+            "reason": "第2段落で結果が不確かな場合の追加情報源として挙げられています。"
+          },
+          {
+            "prompt": "What approach does the final paragraph recommend?",
+            "options": [
+              "Keep measuring response time and also review answer quality",
+              "Judge the service entirely by its fastest response",
+              "Count only questions that received a second reply",
+              "Stop checking results once a target is met"
+            ],
+            "answer": 0,
+            "reason": "応答時間を残しつつ、サンプルの質も確認する案です。"
           }
         ]
       }
@@ -708,6 +1740,380 @@
           "wind and rain also affect how much insects fly が複数夜観察する理由です。"
         ]
       ]
+    ]
+  },
+  "commuteOrder": {
+    "2": [
+      {
+        "prompt": "Can I join the workshop online?",
+        "before": "You can",
+        "after": ".",
+        "parts": [
+          "if",
+          "approves the change",
+          "the tutor"
+        ],
+        "answer": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "prompt": "Why are we doing another quiz?",
+        "before": "It may help us",
+        "after": ".",
+        "parts": [
+          "the details",
+          "remember",
+          "a week later"
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "prompt": "What do I have to upload?",
+        "before": "Please send",
+        "after": ".",
+        "parts": [
+          "the appointment",
+          "before",
+          "the instructions"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Where can I find the complete text?",
+        "before": "The transcript",
+        "after": ".",
+        "parts": [
+          "attached",
+          "to the email",
+          "is"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      }
+    ],
+    "3": [
+      {
+        "prompt": "Where are we meeting?",
+        "before": "We will meet",
+        "after": ".",
+        "parts": [
+          "before the walk begins",
+          "at the",
+          "north gate"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "prompt": "Does this old map still work?",
+        "before": "It shows both routes",
+        "after": ".",
+        "parts": [
+          "sheet",
+          "the same",
+          "on"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Why is that path closed?",
+        "before": "The ground",
+        "after": ".",
+        "parts": [
+          "slippery",
+          "be too",
+          "may still"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Which entrance should I use?",
+        "before": "The east door",
+        "after": ".",
+        "parts": [
+          "can be reached",
+          "using the stairs",
+          "without"
+        ],
+        "answer": [
+          0,
+          2,
+          1
+        ]
+      }
+    ],
+    "4": [
+      {
+        "prompt": "Can I see the other map?",
+        "before": "Add its",
+        "after": ".",
+        "parts": [
+          "to",
+          "your reservation",
+          "catalogue number"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "prompt": "Where should I leave my bag?",
+        "before": "There is",
+        "after": ".",
+        "parts": [
+          "the reading room",
+          "outside",
+          "a locker"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Can we change the size now?",
+        "before": "The order",
+        "after": ".",
+        "parts": [
+          "has",
+          "been placed",
+          "already"
+        ],
+        "answer": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "prompt": "What if the caption is too long?",
+        "before": "Ask the designer",
+        "after": ".",
+        "parts": [
+          "a shorter version",
+          "whether",
+          "will fit"
+        ],
+        "answer": [
+          1,
+          0,
+          2
+        ]
+      }
+    ],
+    "5": [
+      {
+        "prompt": "Can I unload at ten?",
+        "before": "Vehicles",
+        "after": ".",
+        "parts": [
+          "before nine",
+          "only allowed",
+          "are"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Which stalls have power?",
+        "before": "The only outlets",
+        "after": ".",
+        "parts": [
+          "the back wall",
+          "along",
+          "are"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Can I submit my own form?",
+        "before": "Each member",
+        "after": ".",
+        "parts": [
+          "send",
+          "a separate form",
+          "can"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "prompt": "Will I be paid this month?",
+        "before": "Your form",
+        "after": ".",
+        "parts": [
+          "no later",
+          "than Friday",
+          "must reach us"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      }
+    ],
+    "6": [
+      {
+        "prompt": "Is the lecture canceled if it rains?",
+        "before": "If it rains, the session",
+        "after": ".",
+        "parts": [
+          "take place",
+          "indoors",
+          "will"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "prompt": "What if I forgot my flashlight?",
+        "before": "You can ask for a flashlight",
+        "after": ".",
+        "parts": [
+          "entrance",
+          "at",
+          "the main"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "prompt": "Where should I upload the file?",
+        "before": "Put it",
+        "after": ".",
+        "parts": [
+          "folder",
+          "you used yesterday",
+          "in the same"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "prompt": "Do I have to upload it again?",
+        "before": "You can leave it",
+        "after": ".",
+        "parts": [
+          "received confirmation",
+          "you already",
+          "if"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "7": [
+      {
+        "prompt": "Can I get the slides now?",
+        "before": "They will be",
+        "after": ".",
+        "parts": [
+          "final session",
+          "after the",
+          "posted online"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Where is the reference list?",
+        "before": "There is",
+        "after": ".",
+        "parts": [
+          "on",
+          "the last page",
+          "a link"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "prompt": "How early should I arrive?",
+        "before": "Check in",
+        "after": ".",
+        "parts": [
+          "your slot",
+          "minutes before",
+          "at least ten"
+        ],
+        "answer": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "prompt": "Can I bring notes to the practice interview?",
+        "before": "You may bring",
+        "after": ".",
+        "parts": [
+          "of topics",
+          "to discuss",
+          "a list"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ]
+      }
     ]
   }
 }

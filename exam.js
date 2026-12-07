@@ -44,10 +44,13 @@
       ],
     },
   };
+  const dayNumbers = [1, 2, 3, 4, 5, 6, 7];
+  const initialParams = new URLSearchParams(location.search);
+  const requestedDay = Number(initialParams.get("day"));
   let mode = "shadowing";
   let task = "";
   let variant = 0;
-  let examDay = 1;
+  let studyDay = dayNumbers.includes(requestedDay) ? requestedDay : 1;
   let revision = 0;
   let media = null;
   let interval = null;
@@ -61,8 +64,60 @@
   let offlineRegistration = null;
   let activeRecording = null;
   const packCache = "toefl-commute-v1";
-  const packResources = ["./", "style.css?v=reading-ja", "app.js?v=speaking2", "exam.js?v=reading-ja", "data/exam.json", "data/exam-listening.json",
+  const packVersion = "commute-week";
+  const packResources = ["./", "style.css?v=reading-ja", "app.js?v=speaking2", "exam.js?v=" + packVersion, "data/exam.json", "data/exam-listening.json",
     "data/day01.json", "audio/day01/manifest.json", "audio/exam/manifest.json"];
+
+  function dayCode(number) {
+    return "day" + String(number).padStart(2, "0");
+  }
+
+  function practicePaths(number) {
+    const code = dayCode(number);
+    return ["data/" + code + ".json", "audio/" + code + "/manifest.json"];
+  }
+
+  function commutePlan(key, number) {
+    const plan = commutePlans[key];
+    if (number === 1) return plan;
+    const prefix = dayCode(number) + "-";
+    const ids = key === "commute-am"
+      ? [prefix + "response-01", prefix + "conversation-01", prefix + "academic-01", "daily-day" + number + "-1", "academic-day" + number]
+      : [prefix + "announcement-01", prefix + "academic-02", prefix + "response-02", "daily-day" + number + "-2"];
+    return {...plan, steps: plan.steps.map((step, index) => ({
+      ...step,
+      id: ids[index],
+      label: step.label.endsWith("の講義") ? "学術講義を聞く" : step.kind === "daily" ? "実用文を読む" : step.label,
+    }))};
+  }
+
+  function syncUrl() {
+    const url = new URL(location.href);
+    if (mode === "shadowing") url.searchParams.delete("mode");
+    else url.searchParams.set("mode", mode);
+    if (studyDay > 1 && mode !== "shadowing" && mode !== "writing") url.searchParams.set("day", studyDay);
+    else url.searchParams.delete("day");
+    history.replaceState(null, "", url);
+  }
+
+  function daySelector() {
+    const label = make("label", "学習日", "exam-variant");
+    const select = make("select");
+    select.setAttribute("aria-label", "学習日");
+    dayNumbers.forEach(number => select.add(new Option("Day " + number, number)));
+    select.value = studyDay;
+    select.addEventListener("change", () => {
+      saveCommute();
+      studyDay = Number(select.value);
+      if (commute) commute = readCommute(commute.route, studyDay);
+      variant = 0;
+      syncUrl();
+      void render();
+      view.querySelector('select[aria-label="学習日"]')?.focus();
+    });
+    label.append(select);
+    return label;
+  }
 
   function button(label, fn, primary = false) {
     const element = make("button", label, primary ? "exam-primary" : "");
@@ -147,8 +202,7 @@
 
   function getDailyAudio(number) {
     if (!dailyAudioRequests.has(number)) {
-      const code = "day" + String(number).padStart(2, "0");
-      const request = Promise.all([getJSON("data/" + code + ".json"), getJSON("audio/" + code + "/manifest.json")])
+      const request = Promise.all(practicePaths(number).map(getJSON))
         .then(([day, manifest]) => {
           if (day.day !== number || !day.items.every(item => {
             const files = item.pairs?.flatMap(pair => [pair.questionAudio, pair.answerAudio]) || [item.audio];
@@ -164,15 +218,15 @@
     return dailyAudioRequests.get(number);
   }
 
-  function mediaUrl(path) {
-    const manifest = path.startsWith("audio/exam/") ? audioData.examManifest : audioData.manifest;
+  function mediaUrl(path, bundle = audioData) {
+    const manifest = path.startsWith("audio/exam/") ? bundle.examManifest : bundle.manifest;
     const record = manifest.tracks[path];
     if (!record) throw new Error("Missing audio " + path);
     return path + "?v=" + record.sha256.slice(0, 12);
   }
 
-  function listeningItem(id) {
-    return (audioData.fresh?.items || []).concat(audioData.day.items).find(item => item.id === id);
+  function listeningItem(id, bundle = audioData) {
+    return (bundle.fresh?.items || []).concat(bundle.day.items).find(item => item.id === id);
   }
 
   function setupAudio(path) {
@@ -220,28 +274,14 @@
       return element;
     }));
     const audioMode = mode === "speaking" || mode === "listening";
-    if (audioMode) {
-      const label = make("label", "学習日", "exam-variant");
-      const select = make("select");
-      select.setAttribute("aria-label", "学習日");
-      for (let number = 1; number <= 7; number++) select.add(new Option("Day " + number, number));
-      select.value = examDay;
-      select.addEventListener("change", () => {
-        examDay = Number(select.value);
-        variant = 0;
-        void render();
-        body.querySelector(".exam-variant select")?.focus();
-      });
-      label.append(select);
-      body.append(label);
-    }
+    if (audioMode || mode === "reading") body.append(daySelector());
     const loading = make("p", "教材を読み込み中…");
     body.append(loading);
     try {
       if (!practiceData) practiceData = await getJSON("data/exam.json");
       if (request !== revision) return;
-      const weekDay = audioMode && examDay > 1;
-      const daily = weekDay ? await getDailyAudio(examDay) : audioMode ? await getAudioData(mode === "listening") : null;
+      const weekDay = audioMode && studyDay > 1;
+      const daily = weekDay ? await getDailyAudio(studyDay) : audioMode ? await getAudioData(mode === "listening") : null;
       if (request !== revision) return;
 
       loading.remove();
@@ -251,7 +291,9 @@
         return;
       }
       const items = weekDay ? daily.day.items.filter(item => item.category === task).map(item => [item.id, item.title])
-        : mode === "speaking" ? spokenSets[task] : practiceData[mode][task];
+        : mode === "speaking" ? spokenSets[task]
+        : mode === "reading" ? practiceData.reading[task].filter(item => (item.day || 1) === studyDay)
+        : practiceData[mode][task];
       const selected = items[variant];
       if (!selected) throw new Error("Missing exercise");
       addVariant(items);
@@ -275,8 +317,9 @@
     }
   }
 
-  function readCommute(key) {
-    const steps = commutePlans[key].steps.length;
+  function readCommute(route, number) {
+    const key = number === 1 ? route : route + "-" + dayCode(number);
+    const steps = commutePlans[route].steps.length;
     let saved = null;
     try {
       saved = JSON.parse(localStorage.getItem(key));
@@ -285,7 +328,9 @@
     }
     return {
       key,
-      index: Number.isInteger(saved?.index) && saved.index >= 0 && saved.index < steps ? saved.index : 0,
+      route,
+      day: number,
+      index: Number.isInteger(saved?.index) && saved.index >= 0 && saved.index <= steps ? saved.index : 0,
       remaining: Number.isFinite(saved?.remaining) ? Math.min(1200, Math.max(0, saved.remaining)) : 1200,
       deadline: null,
     };
@@ -316,25 +361,33 @@
     return offlineRegistration;
   }
 
-  function offlineUrls(scope) {
-    const assetUrls = Object.values(commutePlans).flatMap(plan => plan.steps
-      .filter(step => step.kind === "listening")
-      .map(step => mediaUrl(listeningItem(step.id).audio)));
-    return [...packResources, ...new Set(assetUrls)].map(path => new URL(path, scope));
+  async function offlineUrls(scope) {
+    const laterDays = dayNumbers.slice(1);
+    const bundles = await Promise.all([getAudioData(true), ...laterDays.map(getDailyAudio)]);
+    const assetUrls = dayNumbers.flatMap((number, index) => Object.keys(commutePlans).flatMap(route => {
+      const bundle = bundles[index];
+      return commutePlan(route, number).steps.filter(step => step.kind === "listening")
+        .map(step => mediaUrl(listeningItem(step.id, bundle).audio, bundle));
+    }));
+    return [...packResources, ...laterDays.flatMap(practicePaths), ...new Set(assetUrls)].map(path => new URL(path, scope));
   }
 
   function offlineControls() {
     const wrap = make("div", "", "commute-offline");
     if (!("serviceWorker" in navigator) || !("caches" in window)) return wrap;
     const feedback = status();
-    const download = button("朝・夜をオフライン保存", async () => {
+    const scope = new URL("./", location.href);
+    const receipt = new URL("?offline-pack=" + packVersion, scope);
+    const download = button("朝・夜の7日分をオフライン保存", async () => {
       download.disabled = true;
       feedback.textContent = "教材と音声を保存中…";
       try {
         const registration = await workerRegistration();
         const store = await caches.open(packCache + ":" + registration.scope);
-        await store.addAll(offlineUrls(registration.scope).map(url => new Request(url, {cache: "reload"})));
-        feedback.textContent = "保存済み。通信がなくてもこのURLで朝・夜の練習ができます。";
+        const urls = await offlineUrls(registration.scope);
+        await store.addAll(urls.map(url => new Request(url, {cache: "reload"})));
+        await store.put(receipt, new Response(packVersion));
+        feedback.textContent = "保存済み。通信がなくても朝・夜のDay 1〜7を使えます。";
         download.textContent = "オフライン教材を更新";
       } catch {
         feedback.textContent = "保存できませんでした。接続を確認して再試行してください。";
@@ -343,11 +396,9 @@
       }
     });
     wrap.append(download, feedback);
-    const scope = new URL("./", location.href);
-    const entries = offlineUrls(scope).map(url => caches.match(url.href, {cacheName: packCache + ":" + scope.href}));
-    void Promise.all(entries).then(responses => {
-      if (!responses.every(Boolean) || download.disabled) return;
-      feedback.textContent = "オフライン保存済み";
+    void caches.match(receipt, {cacheName: packCache + ":" + scope.href}).then(response => {
+      if (!response || download.disabled) return;
+      feedback.textContent = "朝・夜の7日分を保存済み";
       download.textContent = "オフライン教材を更新";
     }).catch(() => {});
     return wrap;
@@ -366,19 +417,19 @@
 
   async function renderCommute(request) {
     const session = commute;
-    const plan = commutePlans[session.key];
+    const plan = commutePlan(session.route, session.day);
     const step = plan.steps[session.index];
     const controls = byId("commute-controls");
     clearInterval(commuteInterval);
     byId("exam-heading").textContent = plan.title + " · 20分";
     byId("exam-intro").textContent = plan.intro;
-    byId("exam-tasks").replaceChildren();
+    byId("exam-tasks").replaceChildren(daySelector());
     controls.replaceChildren();
     body.append(make("p", "教材を読み込み中…"));
     try {
       const [, dailyAudio] = await Promise.all([
         practiceData ? null : getJSON("data/exam.json").then(data => { practiceData = data; }),
-        getAudioData(true),
+        session.day === 1 ? getAudioData(true) : getDailyAudio(session.day),
       ]);
       if (request !== revision) return;
       audioData = dailyAudio;
@@ -430,9 +481,10 @@
         const review = practiceData.listening[item.category].find(row => row[0] === step.id);
         renderListening(item, review?.[2]);
       } else if (step.kind === "order") {
-        renderOrder(practiceData.writing.order);
+        renderOrder(session.day === 1 ? practiceData.writing.order : practiceData.commuteOrder[session.day]);
       } else {
         const item = practiceData.reading[step.kind].find(entry => entry.id === step.id);
+        if (session.day > 1) body.append(make("h3", item.title));
         renderReading(item);
       }
     } catch {
@@ -924,13 +976,10 @@
     saveCommute();
     clearInterval(commuteInterval);
     mode = next;
-    commute = commutePlans[mode] ? readCommute(mode) : null;
+    commute = Object.hasOwn(commutePlans, mode) ? readCommute(mode, studyDay) : null;
     task = types[mode] ? Object.keys(types[mode])[0] : "";
     variant = 0;
-    const url = new URL(location.href);
-    if (commute || mode === "speaking") url.searchParams.set("mode", mode);
-    else url.searchParams.delete("mode");
-    history.replaceState(null, "", url);
+    syncUrl();
     tabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.study === mode)));
     byId("shadowing-view").hidden = mode !== "shadowing";
     view.hidden = mode === "shadowing";
@@ -947,6 +996,6 @@
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) activeRecording?.stop();
   });
-  const initial = new URLSearchParams(location.search).get("mode");
-  if (commutePlans[initial] || initial === "speaking") selectMode(initial);
+  const initial = initialParams.get("mode");
+  if (Object.hasOwn(commutePlans, initial) || Object.hasOwn(types, initial)) selectMode(initial);
 })();
