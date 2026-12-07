@@ -8,9 +8,9 @@
   <meta name="theme-color" content="#152823" media="(prefers-color-scheme: dark)">
   <title>TOEFL Shadowing</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css?v=reading-ja">
+  <link rel="stylesheet" href="style.css?v=listening-dock">
   <script src="app.js?v=speaking2" defer></script>
-  <script src="exam.js?v=commute-week" defer></script>
+  <script src="exam.js?v=listening-dock" defer></script>
 </head>
 <body>
   <div class="app-frame" id="app-frame">
@@ -158,13 +158,16 @@
       </section>
 
       <section id="exam-view" class="exam-view" aria-labelledby="exam-heading" hidden>
-        <div class="exam-content">
-          <h1 id="exam-heading"></h1>
-          <p id="exam-intro" class="exam-intro"></p>
-          <div id="commute-controls" hidden></div>
-          <div id="exam-tasks" class="exam-tasks" role="group" aria-label="出題形式"></div>
-          <div id="exam-body" class="panel exam-panel"></div>
+        <div id="exam-scroll" class="exam-scroll">
+          <div class="exam-content">
+            <h1 id="exam-heading"></h1>
+            <p id="exam-intro" class="exam-intro"></p>
+            <div id="commute-controls" hidden></div>
+            <div id="exam-tasks" class="exam-tasks" role="group" aria-label="出題形式"></div>
+            <div id="exam-body" class="panel exam-panel"></div>
+          </div>
         </div>
+        <footer class="player-dock listening-dock" id="listening-dock" aria-label="リスニング再生操作" hidden></footer>
       </section>
     </main>
   </div>

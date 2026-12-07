@@ -315,7 +315,8 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
-.exam-view { height: 100%; overflow: auto; overscroll-behavior: contain; padding: 1rem .8rem max(1rem, env(safe-area-inset-bottom)); }
+.exam-view { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100%; min-height: 0; }
+.exam-scroll { overflow: auto; overscroll-behavior: contain; padding: 1rem .8rem max(1rem, env(safe-area-inset-bottom)); }
 .exam-content { max-width: 54rem; margin-inline: auto; }
 .exam-intro { color: var(--muted); margin-top: .45rem; }
 .exam-tasks { margin-block: .75rem; }
@@ -402,6 +403,23 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
   border-top: 1px solid var(--border);
   padding-top: .6rem;
 }
+.listening-dock .dock-content { max-width: 54rem; }
+.listening-captions { display: grid; gap: .3rem; padding-block-end: .4rem; }
+.listening-caption {
+  max-height: min(3lh, 12dvh);
+  padding: .15rem .55rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--tint);
+  line-height: 1.4;
+}
+.listening-caption[lang="en"] { font-family: Georgia, serif; font-size: 1.03rem; }
+.listening-caption[lang="ja"] { font-size: .85rem; }
+.listening-transport { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr); gap: .4rem; }
+.listening-transport button { padding-inline: .25rem; }
+.listening-transport .exam-primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .exam-blank { display: inline-block; }
 .exam-blank input {
   margin-left: .08rem;
@@ -453,5 +471,5 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
   .reading-pane { padding: 1.15rem 1.3rem; }
   .reading-pane .transcript { max-width: 54rem; }
   .player-dock { padding: .3rem 1.3rem .75rem; }
-  .exam-view { padding: 1.35rem 1.3rem; }
+  .exam-scroll { padding: 1.35rem 1.3rem; }
 }

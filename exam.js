@@ -4,6 +4,7 @@
   const tabs = document.querySelectorAll("[data-study]");
   const view = byId("exam-view");
   const body = byId("exam-body");
+  const listeningDock = byId("listening-dock");
   const types = {
     listening: {response: "Choose a Response", conversation: "Conversation", announcement: "Announcement", academic: "Academic Talk"},
     speaking: {repeat: "Listen and Repeat", interview: "Take an Interview"},
@@ -11,7 +12,7 @@
     writing: {order: "Build a Sentence", email: "Write an Email", discussion: "Academic Discussion"},
   };
   const intros = {
-    listening: "音声を一度だけ聞き、話者の目的・要点・根拠をつかみます。答え合わせの後で台本を確認できます。",
+    listening: "音声を一度聞いてから答えます。画面下で英文と日本語訳を開けます。",
     speaking: "初見で声に出してから、台本や回答例と一緒に聞き直せます。面接は質問ごとに45秒です。",
     reading: "時間を測って解き、答えを判断した根拠を本文の中で確認します。",
     writing: "まず制限時間内に書き、最後に回答例とチェック項目で見直します。",
@@ -64,8 +65,8 @@
   let offlineRegistration = null;
   let activeRecording = null;
   const packCache = "toefl-commute-v1";
-  const packVersion = "commute-week";
-  const packResources = ["./", "style.css?v=reading-ja", "app.js?v=speaking2", "exam.js?v=" + packVersion, "data/exam.json", "data/exam-listening.json",
+  const packVersion = "listening-dock";
+  const packResources = ["./", "style.css?v=" + packVersion, "app.js?v=speaking2", "exam.js?v=" + packVersion, "data/exam.json", "data/exam-listening.json",
     "data/day01.json", "audio/day01/manifest.json", "audio/exam/manifest.json"];
 
   function dayCode(number) {
@@ -253,6 +254,8 @@
     stopMedia();
     activeRecording?.dispose();
     activeRecording = null;
+    listeningDock.hidden = true;
+    listeningDock.replaceChildren();
     body.replaceChildren();
     if (mode === "shadowing") return;
     byId("commute-controls").hidden = !commute;
@@ -726,7 +729,7 @@
 
   function listeningTranscript(item) {
     const script = make("details", "", "practice listening-transcript");
-    script.append(make("summary", "英文と日本語訳"));
+    script.append(make("summary", "全文の英文と日本語訳"));
     const lines = make("div", "", "listening-lines");
     lines.tabIndex = 0;
     item.segments.forEach(segment => {
@@ -738,37 +741,105 @@
     return script;
   }
 
+  function listeningCaptions(item, sound) {
+    const captions = make("div", "", "listening-captions");
+    captions.hidden = true;
+    const cues = (item.audio.startsWith("audio/exam/") ? audioData.examManifest : audioData.manifest).tracks[item.audio].cues || [];
+    const englishLine = english("p", "", "listening-caption");
+    const japaneseLine = make("p", "", "listening-caption");
+    japaneseLine.lang = "ja";
+    const lines = [englishLine, japaneseLine];
+    for (const line of lines) {
+      line.hidden = true;
+      line.tabIndex = 0;
+      captions.append(line);
+    }
+    function update() {
+      const cue = cues.findLast(entry => entry[3] <= sound.currentTime) || cues[0];
+      const segment = item.segments[cue?.[0] ?? 0];
+      const texts = [cue ? segment.en.slice(cue[1], cue[2]) : segment.en, segment.ja];
+      lines.forEach((line, index) => {
+        if (line.textContent === texts[index]) return;
+        line.textContent = texts[index];
+        line.scrollTop = 0;
+      });
+    }
+    sound.addEventListener("timeupdate", update);
+    update();
+    const toggles = ["英文", "日本語訳"].map((label, index) => {
+      const toggle = button(label, () => {
+        const line = lines[index];
+        line.hidden = !line.hidden;
+        toggle.setAttribute("aria-pressed", String(!line.hidden));
+        captions.hidden = lines.every(entry => entry.hidden);
+      });
+      toggle.setAttribute("aria-pressed", "false");
+      return toggle;
+    });
+    return {captions, toggles};
+  }
+
   function renderListening(item, reasons) {
     const note = status();
     const content = make("div");
-    const script = listeningTranscript(item);
+    const instruction = make("p", "音声を聞き終えると、設問が表示されます。");
     const time = make("p", "", "exam-clock");
     time.setAttribute("role", "timer");
     const check = choices(item.questions, content, reasons);
+    const sound = setupAudio(item.audio);
+    let phase = "listen";
+    let played = false;
+
+    function updatePlay() {
+      let label = "再生";
+      let name = "音声を1回だけ再生";
+      if (!sound.paused && !sound.ended) label = name = "一時停止";
+      else if (phase === "answer") label = name = "解答中";
+      else if (phase === "review") {
+        label = played && !sound.ended ? "再開" : "もう一度再生";
+        name = label === "再開" ? "再生を再開" : "復習でもう一度聞く";
+      } else if (played) {
+        label = "再開";
+        name = "再生を再開";
+      }
+      control.textContent = label;
+      control.setAttribute("aria-label", name);
+      control.disabled = phase === "answer";
+    }
+    const control = button("再生", () => {
+      if (!sound.paused && !sound.ended) {
+        sound.pause();
+        return;
+      }
+      if (sound.ended) sound.currentTime = 0;
+      play(sound, note, updatePlay);
+    }, true);
+    updatePlay();
+    sound.addEventListener("playing", () => {
+      played = true;
+      updatePlay();
+    });
+    sound.addEventListener("pause", updatePlay);
+
     function finish() {
       clearTimer();
       if (time.textContent !== "時間終了") time.textContent = "回答終了";
       submit.hidden = true;
       check();
-      replay.hidden = false;
-      body.append(nextOrRetry());
+      phase = "review";
+      played = false;
+      updatePlay();
+      body.append(listeningTranscript(item), nextOrRetry());
     }
-    const replay = modelButton("復習でもう一度聞く", item.audio, note);
-    replay.hidden = true;
-    const sound = setupAudio(item.audio);
-    const start = button("音声を1回だけ再生", () => {
-      start.disabled = true;
-      play(sound, note, () => { start.disabled = false; });
-    }, true);
-    sound.addEventListener("pause", () => {
-      if (!sound.ended && sound === media) {
-        start.textContent = "再生を再開";
-        start.disabled = false;
-      }
-    });
     sound.addEventListener("ended", () => {
       if (sound !== media) return;
-      start.hidden = true;
+      if (phase !== "listen") {
+        updatePlay();
+        return;
+      }
+      phase = "answer";
+      updatePlay();
+      instruction.hidden = true;
       content.hidden = false;
       submit.hidden = false;
       countdown(time, item.questions.length * 30, finish);
@@ -776,7 +847,14 @@
     const submit = button("答え合わせ", finish, true);
     content.hidden = true;
     submit.hidden = true;
-    body.append(script, start, replay, note, time, content, submit);
+    const {captions, toggles} = listeningCaptions(item, sound);
+    const transport = make("div", "", "listening-transport");
+    transport.append(toggles[0], control, toggles[1]);
+    const dockContent = make("div", "", "dock-content");
+    dockContent.append(captions, note, transport);
+    listeningDock.append(dockContent);
+    listeningDock.hidden = false;
+    body.append(instruction, time, content, submit);
   }
 
   function attachRecorder(host, config) {
@@ -983,7 +1061,7 @@
     tabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.study === mode)));
     byId("shadowing-view").hidden = mode !== "shadowing";
     view.hidden = mode === "shadowing";
-    view.scrollTop = 0;
+    byId("exam-scroll").scrollTop = 0;
     syncStudyNavigation(mode);
     void render();
   }
