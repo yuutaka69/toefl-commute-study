@@ -14,6 +14,9 @@ const categories = {
 const themes = ["環境科学と身近な話題", "認知心理学と大学生活", "生物学と生態系", "歴史・考古学と芸術",
   "経済学と社会学", "地学と天文学", "分野横断と初見演習"];
 const storageKey = "toefl-shadowing-v1";
+const initialStudyParams = new URLSearchParams(location.search);
+const studyDays = themes.map((_, index) => index + 1);
+const requestedStudyDay = Number(initialStudyParams.get("day"));
 
 function readSettings() {
   try {
@@ -26,6 +29,7 @@ function readSettings() {
 const stored = readSettings();
 const settings = {
   day: Number.isInteger(stored.day) && stored.day >= 1 && stored.day <= 7 ? stored.day : 1,
+  studyDay: [requestedStudyDay, stored.studyDay, stored.day].find(number => studyDays.includes(number)) || 1,
   lessons: stored.lessons && typeof stored.lessons === "object" ? stored.lessons : {},
   rate: ["0.75", "0.9", "1", "1.1", "1.25"].includes(stored.rate) ? stored.rate : "1",
   repeat: ["1", "3", "5", "infinite"].includes(stored.repeat) ? stored.repeat : "1",
@@ -55,7 +59,7 @@ let shadowingLoaded = false;
 const menu = byId("navigation");
 const wideLayout = window.matchMedia("(min-width: 900px)");
 const settingsPanel = byId("playback-settings");
-const initialOtherMode = /^(speaking|commute-(am|pm))$/.test(new URLSearchParams(location.search).get("mode") || "");
+const initialOtherMode = /^(listening|speaking|reading|writing|commute-(am|pm))$/.test(initialStudyParams.get("mode") || "");
 let menuTab = initialOtherMode ? "modes" : "materials";
 
 function updateMenuState() {
@@ -94,12 +98,11 @@ function closeMobileMenu() {
 function syncStudyNavigation(studyMode) {
   const shadowing = studyMode === "shadowing";
   closeMobileMenu();
-  byId("day-shortcut").hidden = !shadowing;
   showMenuTab(shadowing ? "materials" : "modes", shadowing);
 }
 
 function ensureShadowingLoaded() {
-  if (!shadowingLoaded) void loadDay(day);
+  if (!shadowingLoaded || day !== settings.studyDay) void loadDay(settings.studyDay);
 }
 
 function make(tag, content, className) {
@@ -438,22 +441,37 @@ function seekTo(seconds) {
   }
 }
 
-function renderDays() {
-  byId("days").replaceChildren(...themes.map((_, index) => {
-    const number = index + 1;
+function renderDayButtons(container) {
+  container.replaceChildren(...studyDays.map(number => {
     const button = make("button", "Day");
     button.type = "button";
     button.setAttribute("aria-label", "Day " + number);
     button.append(make("span", String(number)));
-    if (day === number) button.setAttribute("aria-current", "true");
+    if (settings.studyDay === number) button.setAttribute("aria-current", "true");
     button.addEventListener("click", () => {
-      if (day !== number) {
-        void loadDay(number);
-        byId("days").children[index].focus();
+      if (setStudyDay(number)) {
+        byId(container.id)?.querySelector('[aria-current="true"]')?.focus({preventScroll: true});
       }
     });
     return button;
   }));
+}
+
+function renderDays() {
+  renderDayButtons(byId("days"));
+  renderDayButtons(byId("mode-days"));
+  byId("day-shortcut").textContent = "Day " + settings.studyDay;
+  byId("day-shortcut").setAttribute("aria-label", "Day " + settings.studyDay + " の学習日を変更");
+}
+
+function setStudyDay(number) {
+  if (settings.studyDay === number || !studyDays.includes(number)) return false;
+  settings.studyDay = number;
+  persist();
+  renderDays();
+  if (menuTab === "materials" || !byId("shadowing-view").hidden) ensureShadowingLoaded();
+  document.dispatchEvent(new Event("studydaychange"));
+  return true;
 }
 
 async function loadDay(number) {
@@ -467,9 +485,6 @@ async function loadDay(number) {
   audio.load();
   stopTimer();
   day = number;
-  renderDays();
-  byId("day-shortcut").textContent = "Day " + day;
-  byId("day-shortcut").setAttribute("aria-label", "Day " + day + " の教材");
   byId("day-title").textContent = "Day " + day + "  " + themes[day - 1];
   items = [];
   byId("materials").replaceChildren();
@@ -572,7 +587,7 @@ byId("menu-toggle").addEventListener("click", () => {
   if (menu.open) menu.close();
   else openMenu();
 });
-byId("day-shortcut").addEventListener("click", () => openMenu("materials"));
+byId("day-shortcut").addEventListener("click", () => openMenu(byId("shadowing-view").hidden ? "modes" : "materials"));
 byId("materials-tab").addEventListener("click", () => showMenuTab("materials"));
 byId("modes-tab").addEventListener("click", () => showMenuTab("modes"));
 byId("menu-close").addEventListener("click", () => {
@@ -660,5 +675,7 @@ audio.addEventListener("ended", () => {
 });
 window.addEventListener("pagehide", persist);
 
+if (studyDays.includes(requestedStudyDay)) persist();
+renderDays();
 showMenuTab(menuTab, !initialOtherMode);
 if (wideLayout.matches) openMenu(menuTab, false);

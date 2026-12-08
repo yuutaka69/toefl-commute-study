@@ -45,13 +45,9 @@
       ],
     },
   };
-  const dayNumbers = [1, 2, 3, 4, 5, 6, 7];
-  const initialParams = new URLSearchParams(location.search);
-  const requestedDay = Number(initialParams.get("day"));
   let mode = "shadowing";
   let task = "";
   let variant = 0;
-  let studyDay = dayNumbers.includes(requestedDay) ? requestedDay : 1;
   let revision = 0;
   let media = null;
   let interval = null;
@@ -65,8 +61,8 @@
   let offlineRegistration = null;
   let activeRecording = null;
   const packCache = "toefl-commute-v1";
-  const packVersion = "listening-dock";
-  const packResources = ["./", "style.css?v=" + packVersion, "app.js?v=speaking2", "exam.js?v=" + packVersion, "data/exam.json", "data/exam-listening.json",
+  const packVersion = "study-day";
+  const packResources = ["./", "style.css?v=" + packVersion, "app.js?v=" + packVersion, "exam.js?v=" + packVersion, "data/exam.json", "data/exam-listening.json",
     "data/day01.json", "audio/day01/manifest.json", "audio/exam/manifest.json"];
 
   function dayCode(number) {
@@ -96,7 +92,7 @@
     const url = new URL(location.href);
     if (mode === "shadowing") url.searchParams.delete("mode");
     else url.searchParams.set("mode", mode);
-    if (studyDay > 1 && mode !== "shadowing" && mode !== "writing") url.searchParams.set("day", studyDay);
+    if (mode !== "shadowing" && mode !== "writing") url.searchParams.set("day", settings.studyDay);
     else url.searchParams.delete("day");
     history.replaceState(null, "", url);
   }
@@ -105,16 +101,10 @@
     const label = make("label", "学習日", "exam-variant");
     const select = make("select");
     select.setAttribute("aria-label", "学習日");
-    dayNumbers.forEach(number => select.add(new Option("Day " + number, number)));
-    select.value = studyDay;
+    studyDays.forEach(number => select.add(new Option("Day " + number, number)));
+    select.value = settings.studyDay;
     select.addEventListener("change", () => {
-      saveCommute();
-      studyDay = Number(select.value);
-      if (commute) commute = readCommute(commute.route, studyDay);
-      variant = 0;
-      syncUrl();
-      void render();
-      view.querySelector('select[aria-label="学習日"]')?.focus();
+      if (setStudyDay(Number(select.value))) view.querySelector('select[aria-label="学習日"]')?.focus();
     });
     label.append(select);
     return label;
@@ -283,6 +273,7 @@
     try {
       if (!practiceData) practiceData = await getJSON("data/exam.json");
       if (request !== revision) return;
+      const studyDay = settings.studyDay;
       const weekDay = audioMode && studyDay > 1;
       const daily = weekDay ? await getDailyAudio(studyDay) : audioMode ? await getAudioData(mode === "listening") : null;
       if (request !== revision) return;
@@ -365,9 +356,9 @@
   }
 
   async function offlineUrls(scope) {
-    const laterDays = dayNumbers.slice(1);
+    const laterDays = studyDays.slice(1);
     const bundles = await Promise.all([getAudioData(true), ...laterDays.map(getDailyAudio)]);
-    const assetUrls = dayNumbers.flatMap((number, index) => Object.keys(commutePlans).flatMap(route => {
+    const assetUrls = studyDays.flatMap((number, index) => Object.keys(commutePlans).flatMap(route => {
       const bundle = bundles[index];
       return commutePlan(route, number).steps.filter(step => step.kind === "listening")
         .map(step => mediaUrl(listeningItem(step.id, bundle).audio, bundle));
@@ -424,9 +415,13 @@
     const step = plan.steps[session.index];
     const controls = byId("commute-controls");
     clearInterval(commuteInterval);
-    byId("exam-heading").textContent = plan.title + " · 20分";
+    byId("exam-heading").textContent = plan.title + " · Day " + session.day + " · 20分";
     byId("exam-intro").textContent = plan.intro;
-    byId("exam-tasks").replaceChildren(daySelector());
+    const picker = make("nav", "", "days commute-days");
+    picker.id = "commute-days";
+    picker.setAttribute("aria-label", "通勤の学習日");
+    renderDayButtons(picker);
+    byId("exam-tasks").replaceChildren(picker);
     controls.replaceChildren();
     body.append(make("p", "教材を読み込み中…"));
     try {
@@ -450,7 +445,14 @@
       }
       if (session.deadline === null) {
         const overview = make("ol", "", "commute-plan");
-        plan.steps.forEach(entry => overview.append(make("li", entry.label + " · " + entry.minutes + "分")));
+        plan.steps.forEach(entry => {
+          const item = entry.kind === "listening" ? listeningItem(entry.id)
+            : entry.kind === "order" ? null : practiceData.reading[entry.kind].find(row => row.id === entry.id);
+          const row = make("li");
+          row.append(make("span", entry.label + " · " + entry.minutes + "分"));
+          if (item) row.append(make("small", item.title));
+          overview.append(row);
+        });
         const label = session.index || session.remaining < 1200 ? "続きから始める" : "通勤練習を始める";
         body.append(overview, button(label, () => {
           session.deadline = Date.now() + session.remaining * 1000;
@@ -1054,7 +1056,7 @@
     saveCommute();
     clearInterval(commuteInterval);
     mode = next;
-    commute = Object.hasOwn(commutePlans, mode) ? readCommute(mode, studyDay) : null;
+    commute = Object.hasOwn(commutePlans, mode) ? readCommute(mode, settings.studyDay) : null;
     task = types[mode] ? Object.keys(types[mode])[0] : "";
     variant = 0;
     syncUrl();
@@ -1067,6 +1069,15 @@
   }
 
   tabs.forEach(tab => tab.addEventListener("click", () => selectMode(tab.dataset.study)));
+  document.addEventListener("studydaychange", () => {
+    if (mode === "shadowing" || mode === "writing") return;
+    saveCommute();
+    if (commute) commute = readCommute(commute.route, settings.studyDay);
+    variant = 0;
+    syncUrl();
+    byId("exam-scroll").scrollTop = 0;
+    void render();
+  });
   window.addEventListener("pagehide", () => {
     activeRecording?.stop();
     saveCommute();
@@ -1074,6 +1085,6 @@
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) activeRecording?.stop();
   });
-  const initial = initialParams.get("mode");
+  const initial = initialStudyParams.get("mode");
   if (Object.hasOwn(commutePlans, initial) || Object.hasOwn(types, initial)) selectMode(initial);
 })();

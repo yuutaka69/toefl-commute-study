@@ -8,9 +8,9 @@
   <meta name="theme-color" content="#152823" media="(prefers-color-scheme: dark)">
   <title>TOEFL Shadowing</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css?v=listening-dock">
-  <script src="app.js?v=speaking2" defer></script>
-  <script src="exam.js?v=listening-dock" defer></script>
+  <link rel="stylesheet" href="style.css?v=study-day">
+  <script src="app.js?v=study-day" defer></script>
+  <script src="exam.js?v=study-day" defer></script>
 </head>
 <body>
   <div class="app-frame" id="app-frame">
@@ -44,6 +44,7 @@
         <ol id="materials" class="materials"></ol>
       </section>
       <section id="mode-menu" class="mode-menu" aria-label="学習モード" hidden>
+        <nav id="mode-days" class="days mode-days" aria-label="学習モードの学習日"></nav>
         <nav id="study-modes" class="study-modes" aria-label="4技能とシャドーイング">
           <button type="button" data-study="shadowing" aria-pressed="true">シャドーイング</button>
           <button type="button" data-study="listening" aria-pressed="false">Listening</button>
