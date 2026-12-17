@@ -56,10 +56,14 @@ let transcriptCues = [];
 let activeCue = null;
 let viewingPractice = false;
 let shadowingLoaded = false;
+let rollingShadowing = false;
 const menu = byId("navigation");
 const wideLayout = window.matchMedia("(min-width: 900px)");
 const settingsPanel = byId("playback-settings");
-const initialOtherMode = /^(listening|speaking|reading|writing|commute-(am|pm))$/.test(initialStudyParams.get("mode") || "");
+const initialDaily = initialStudyParams.get("mode") === "daily" ||
+  (!initialStudyParams.has("mode") && !initialStudyParams.has("day") && navigator.onLine);
+const initialOtherMode = initialDaily ||
+  /^(listening|speaking|reading|writing|commute-(am|pm))$/.test(initialStudyParams.get("mode") || "");
 let menuTab = initialOtherMode ? "modes" : "materials";
 
 function updateMenuState() {
@@ -102,7 +106,7 @@ function syncStudyNavigation(studyMode) {
 }
 
 function ensureShadowingLoaded() {
-  if (!shadowingLoaded || day !== settings.studyDay) void loadDay(settings.studyDay);
+  if (!rollingShadowing && (!shadowingLoaded || day !== settings.studyDay)) void loadDay(settings.studyDay);
 }
 
 function make(tag, content, className) {
@@ -113,8 +117,8 @@ function make(tag, content, className) {
 }
 
 function persist() {
-  settings.day = current?.day ?? settings.day;
-  if (current) {
+  if (!rollingShadowing) settings.day = current?.day ?? settings.day;
+  if (current && !rollingShadowing) {
     settings.lessons[day] = {
       id: current.id, category, question, clip,
       position: resumeAt || (Number.isFinite(audio.currentTime) ? audio.currentTime : 0),
@@ -474,6 +478,33 @@ function setStudyDay(number) {
   return true;
 }
 
+function openRollingShadowing(item, tracks) {
+  if (!rollingShadowing && current) persist();
+  rollingShadowing = true;
+  shadowingLoaded = false;
+  requestNumber += 1;
+  day = settings.studyDay;
+  items = [item];
+  trackManifest = tracks;
+  category = "all";
+  byId("day-status").textContent = "";
+  byId("workspace").hidden = false;
+  selectItem(item);
+}
+
+function closeRollingShadowing() {
+  if (!rollingShadowing) return;
+  audio.pause();
+  audio.removeAttribute("src");
+  audio.load();
+  stopTimer();
+  sourceNumber += 1;
+  rollingShadowing = false;
+  current = null;
+  items = [];
+  byId("workspace").hidden = true;
+}
+
 async function loadDay(number) {
   shadowingLoaded = true;
   if (current) persist();
@@ -587,8 +618,16 @@ byId("menu-toggle").addEventListener("click", () => {
   if (menu.open) menu.close();
   else openMenu();
 });
-byId("day-shortcut").addEventListener("click", () => openMenu(byId("shadowing-view").hidden ? "modes" : "materials"));
-byId("materials-tab").addEventListener("click", () => showMenuTab("materials"));
+byId("day-shortcut").addEventListener("click", () => {
+  if (byId("today-shortcut").getAttribute("aria-pressed") === "true") {
+    document.dispatchEvent(new Event("showlegacy"));
+  }
+  openMenu(byId("shadowing-view").hidden ? "modes" : "materials");
+});
+byId("materials-tab").addEventListener("click", () => {
+  document.dispatchEvent(new Event("showlegacy"));
+  openMenu("materials");
+});
 byId("modes-tab").addEventListener("click", () => showMenuTab("modes"));
 byId("menu-close").addEventListener("click", () => {
   menu.close();

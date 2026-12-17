@@ -61,7 +61,8 @@
   let offlineRegistration = null;
   let activeRecording = null;
   const packCache = "toefl-commute-v1";
-  const packVersion = "study-day";
+  let daily = null;
+  const packVersion = "rolling-1";
   const packResources = ["./", "style.css?v=" + packVersion, "app.js?v=" + packVersion, "exam.js?v=" + packVersion, "data/exam.json", "data/exam-listening.json",
     "data/day01.json", "audio/day01/manifest.json", "audio/exam/manifest.json"];
 
@@ -90,9 +91,8 @@
 
   function syncUrl() {
     const url = new URL(location.href);
-    if (mode === "shadowing") url.searchParams.delete("mode");
-    else url.searchParams.set("mode", mode);
-    if (mode !== "shadowing" && mode !== "writing") url.searchParams.set("day", settings.studyDay);
+    url.searchParams.set("mode", mode);
+    if (mode !== "daily" && mode !== "writing") url.searchParams.set("day", settings.studyDay);
     else url.searchParams.delete("day");
     history.replaceState(null, "", url);
   }
@@ -238,16 +238,71 @@
     });
   }
 
-  async function render() {
-    const request = ++revision;
+  function resetExercise() {
     clearTimer();
+    closeRollingShadowing();
     stopMedia();
     activeRecording?.dispose();
     activeRecording = null;
     listeningDock.hidden = true;
     listeningDock.replaceChildren();
     body.replaceChildren();
+  }
+
+  function showDailyExercise(entry, item, manifest, reasons) {
+    const {record, step} = entry;
+    resetExercise();
+    byId("exam-heading").textContent = record.title;
+    byId("exam-intro").textContent = "";
+    byId("exam-scroll").scrollTop = 0;
+    const shadow = step.section === "Shadowing";
+    byId("shadowing-view").hidden = !shadow;
+    view.hidden = shadow;
+
+    if (shadow) {
+      openRollingShadowing(item, manifest.tracks);
+      return;
+    }
+    if (manifest) audioData = {manifest, examManifest: manifest};
+    if (step.section === "Listening") renderListening(item, reasons, step.targets);
+    else if (record.category === "repeat") renderRepeat(item);
+    else if (record.category === "interview") renderInterviewExercise(item);
+    else if (record.kind === "reading") renderReading(item, record.category, step.targets);
+    else if (record.category === "order") renderOrder([item]);
+    else renderWriting(item);
+  }
+
+  async function renderDaily(request) {
+    byId("shadowing-view").hidden = true;
+    view.hidden = false;
+    byId("exam-heading").textContent = "今日の学習";
+    byId("exam-intro").textContent = "";
+    byId("exam-tasks").replaceChildren();
+    byId("commute-controls").hidden = true;
+    if (!daily) {
+      try {
+        const {createDaily} = await import("./daily.mjs");
+        if (request !== revision) return;
+        daily = createDaily({dashboard: body, toolbar: byId("daily-toolbar"), fetchJSON: getJSON,
+          showDashboard: () => void render(), showExercise: showDailyExercise});
+      } catch {
+        if (request === revision) body.append(make("p", "日替わり学習を読み込めません。"),
+          button("再読み込み", () => void render()));
+        return;
+      }
+    }
+    await daily.render(() => request === revision);
+  }
+
+  async function render() {
+    const request = ++revision;
+    resetExercise();
+    daily?.endActivity();
     if (mode === "shadowing") return;
+    if (mode === "daily") {
+      await renderDaily(request);
+      return;
+    }
     byId("commute-controls").hidden = !commute;
     if (commute) {
       await renderCommute(request);
@@ -519,6 +574,7 @@
   }
 
   function makeTimed(seconds, content, complete, label = "時間を測って始める", initiallyHidden = true) {
+    if (mode === "daily") seconds = Math.min(seconds, 300);
     const time = make("p", "制限時間 " + timeLabel(seconds), "exam-clock");
     time.setAttribute("role", "timer");
     const notice = status();
@@ -535,19 +591,23 @@
       submit.hidden = true;
       time.textContent = expired ? "時間終了" : "練習終了";
       notice.textContent = expired ? "制限時間になりました。" : "";
-      complete();
-      done.hidden = false;
+      complete(expired);
+      if (done) done.hidden = false;
     }
-    const done = nextOrRetry();
-    done.hidden = true;
+    const done = mode === "daily" ? null : nextOrRetry();
     content.hidden = initiallyHidden;
     submit.hidden = true;
-    tools.append(start, submit, done);
+    tools.append(start, submit);
+    if (done) {
+      done.hidden = true;
+      tools.append(done);
+    }
     body.append(time, content, tools, notice);
   }
 
-  function choices(questions, parent, reasons = []) {
-    const entries = questions.map((item, index) => {
+  function choices(questions, parent, reasons = [], targets = []) {
+    const entries = questions.flatMap((item, index) => {
+      if (targets.length && !targets.includes(index)) return [];
       const group = make("fieldset", "", "exam-choice");
       group.append(english("legend", (index + 1) + ". " + item.prompt));
       const inputs = item.options.map((option, optionIndex) => {
@@ -561,25 +621,27 @@
         return input;
       });
       parent.append(group);
-      return {item, group, inputs};
+      return [{item, group, inputs, index}];
     });
     return () => {
       let score = 0;
-      entries.forEach(({item, group, inputs}, index) => {
+      const results = entries.map(({item, group, inputs, index}) => {
         inputs.forEach(input => { input.disabled = true; });
         const correct = inputs[item.answer].checked;
         score += Number(correct);
         inputs[item.answer].parentElement.classList.add("exam-correct");
         const result = make("p", correct ? "正解" : "正解 · " + item.options[item.answer], "exam-result");
         group.append(result, make("p", item.reason || reasons[index] || "", "exam-reason"));
+        return {target: index, correct, unanswered: inputs.every(input => !input.checked)};
       });
       const result = status();
-      result.textContent = "正解 " + score + " / " + questions.length;
+      result.textContent = "正解 " + score + " / " + entries.length;
       parent.prepend(result);
+      return results;
     };
   }
 
-  function cloze(exercise, parent) {
+  function cloze(exercise, parent, targets) {
     const paragraph = english("p", "", "exam-passage");
     const inputs = [];
     exercise.passage.split(/(\{\d+\})/).forEach(part => {
@@ -589,6 +651,10 @@
       }
       const index = Number(part.slice(1, -1));
       const [prefix, answer] = exercise.blanks[index];
+      if (targets.length && !targets.includes(index)) {
+        paragraph.append(prefix + answer);
+        return;
+      }
       const label = make("label", prefix, "exam-blank");
       const input = make("input");
       input.type = "text";
@@ -600,36 +666,39 @@
       input.setAttribute("aria-label", "空欄 " + (index + 1) + " · " + prefix + "で始まる語");
       label.append(input);
       paragraph.append(label);
-      inputs.push({label, input, prefix, answer});
+      inputs.push({label, input, prefix, answer, index});
     });
     parent.append(paragraph);
     return () => {
       let total = 0;
-      inputs.forEach(({label, input, prefix, answer}) => {
+      const results = inputs.map(({label, input, prefix, answer, index}) => {
         const correct = input.value.trim().toLowerCase() === answer.toLowerCase();
         total += Number(correct);
         const word = english("strong", prefix + answer, correct ? "cloze-correct" : "cloze-correction");
         word.title = correct ? "正解" : "入力した文字: " + (input.value.trim() || "未回答");
         label.replaceWith(word);
+        return {target: index, correct, unanswered: !input.value.trim()};
       });
       const result = status();
       result.textContent = "正解 " + total + " / " + inputs.length;
       parent.prepend(result);
+      return results;
     };
   }
 
-  function renderReading(exercise) {
+  function renderReading(exercise, format = task, targets = []) {
     const content = make("div");
     let finish;
-    if (task === "cloze") {
+    if (format === "cloze") {
       content.append(make("p", "文脈と品詞を手がかりに、空欄に足りない文字を入力してください。"));
-      finish = cloze(exercise, content);
+      finish = cloze(exercise, content, targets);
     } else {
       content.append(block(exercise.passage));
-      finish = choices(exercise.questions, content);
+      finish = choices(exercise.questions, content, [], targets);
     }
-    makeTimed(exercise.seconds, content, () => {
-      finish();
+    makeTimed(exercise.seconds, content, expired => {
+      const results = finish();
+      if (mode === "daily") daily.results(results, expired);
       if (exercise.translation) {
         const translation = make("section", "", "reading-translation");
         translation.lang = "ja";
@@ -680,13 +749,15 @@
           (/^[.?!]/.test(item.after) ? "" : " ") + item.after;
         group.append(make("p", correct ? "正解" : "正しい語順", "exam-result"),
           english("p", sentence), make("p", item.reason, "exam-reason"));
-        return Number(correct);
+        return {target: index, correct, unanswered: selected.length < item.parts.length};
       };
     });
-    makeTimed(300, content, () => {
+    makeTimed(300, content, expired => {
+      const results = checkers.map(check => check());
       const result = status();
-      result.textContent = "正解 " + checkers.reduce((sum, check) => sum + check(), 0) + " / " + checkers.length;
+      result.textContent = "正解 " + results.filter(answer => answer.correct).length + " / " + results.length;
       content.prepend(result);
+      if (mode === "daily") daily.results(results, expired);
     });
   }
 
@@ -714,6 +785,9 @@
       draft.readOnly = true;
       content.append(make("h3", "回答例"), block(exercise.example), make("h3", "自己チェック"),
         selfCheck(exercise.checklist));
+      if (mode === "daily") content.append(
+        button("練習を終了", () => daily.results([{target: null, correct: true}])),
+        button("この課題を復習", () => daily.results([{target: null, correct: false}])));
     }, "時間を測って書き始める");
   }
 
@@ -781,13 +855,13 @@
     return {captions, toggles};
   }
 
-  function renderListening(item, reasons) {
+  function renderListening(item, reasons, targets = []) {
     const note = status();
     const content = make("div");
     const instruction = make("p", "音声を聞き終えると、設問が表示されます。");
     const time = make("p", "", "exam-clock");
     time.setAttribute("role", "timer");
-    const check = choices(item.questions, content, reasons);
+    const check = choices(item.questions, content, reasons, targets);
     const sound = setupAudio(item.audio);
     let phase = "listen";
     let played = false;
@@ -825,13 +899,16 @@
 
     function finish() {
       clearTimer();
-      if (time.textContent !== "時間終了") time.textContent = "回答終了";
+      const expired = time.textContent === "時間終了";
+      if (!expired) time.textContent = "回答終了";
       submit.hidden = true;
-      check();
+      const results = check();
+      if (mode === "daily") daily.results(results, expired);
       phase = "review";
       played = false;
       updatePlay();
-      body.append(listeningTranscript(item), nextOrRetry());
+      body.append(listeningTranscript(item));
+      if (mode !== "daily") body.append(nextOrRetry());
     }
     sound.addEventListener("ended", () => {
       if (sound !== media) return;
@@ -844,7 +921,7 @@
       instruction.hidden = true;
       content.hidden = false;
       submit.hidden = false;
-      countdown(time, item.questions.length * 30, finish);
+      countdown(time, (targets.length || item.questions.length) * 30, finish);
     });
     const submit = button("答え合わせ", finish, true);
     content.hidden = true;
@@ -1049,10 +1126,12 @@
 
   function selectMode(next) {
     if (mode === next) {
+      if (mode === "daily") void render();
       closeMobileMenu();
       return;
     }
     audio.pause();
+    closeRollingShadowing();
     saveCommute();
     clearInterval(commuteInterval);
     mode = next;
@@ -1063,13 +1142,21 @@
     tabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.study === mode)));
     byId("shadowing-view").hidden = mode !== "shadowing";
     view.hidden = mode === "shadowing";
+    byId("study-main").classList.toggle("daily-study", mode === "daily");
     byId("exam-scroll").scrollTop = 0;
     syncStudyNavigation(mode);
     void render();
   }
 
   tabs.forEach(tab => tab.addEventListener("click", () => selectMode(tab.dataset.study)));
+  document.addEventListener("showlegacy", () => {
+    if (mode === "daily") selectMode("shadowing");
+  });
   document.addEventListener("studydaychange", () => {
+    if (mode === "daily") {
+      selectMode("shadowing");
+      return;
+    }
     if (mode === "shadowing" || mode === "writing") return;
     saveCommute();
     if (commute) commute = readCommute(commute.route, settings.studyDay);
@@ -1084,7 +1171,9 @@
   });
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) activeRecording?.stop();
+    else if (mode === "daily") daily?.refreshDate();
   });
   const initial = initialStudyParams.get("mode");
-  if (Object.hasOwn(commutePlans, initial) || Object.hasOwn(types, initial)) selectMode(initial);
+  if (initialDaily) selectMode("daily");
+  else if (Object.hasOwn(commutePlans, initial) || Object.hasOwn(types, initial)) selectMode(initial);
 })();

@@ -8,9 +8,9 @@
   <meta name="theme-color" content="#152823" media="(prefers-color-scheme: dark)">
   <title>TOEFL Shadowing</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css?v=study-day">
-  <script src="app.js?v=study-day" defer></script>
-  <script src="exam.js?v=study-day" defer></script>
+  <link rel="stylesheet" href="style.css?v=rolling-1">
+  <script src="app.js?v=rolling-1" defer></script>
+  <script src="exam.js?v=rolling-1" defer></script>
 </head>
 <body>
   <div class="app-frame" id="app-frame">
@@ -20,6 +20,7 @@
           <span class="menu-icon" aria-hidden="true"></span>メニュー
         </button>
         <a class="brand" href="./">TOEFL <span>Shadowing</span></a>
+        <button type="button" class="header-today" id="today-shortcut" data-study="daily" aria-pressed="false">今日の学習</button>
         <button type="button" class="header-day" id="day-shortcut" aria-label="Day 1 の教材">Day 1</button>
       </div>
     </header>
@@ -82,7 +83,8 @@
       </section>
     </dialog>
 
-    <main>
+    <main id="study-main">
+      <div id="daily-toolbar" class="daily-toolbar" hidden></div>
       <section id="shadowing-view" aria-label="シャドーイング">
         <p id="day-status" role="status"></p>
         <section class="player" id="workspace" aria-label="音声プレイヤー" hidden>

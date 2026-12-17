@@ -477,3 +477,46 @@ h1 { font-size: clamp(1.45rem, 5vw, 2.6rem); line-height: 1.25; letter-spacing: 
   .player-dock { padding: .3rem 1.3rem .75rem; }
   .exam-scroll { padding: 1.35rem 1.3rem; }
 }
+
+.header-today {
+  margin-inline-start: auto;
+  background: transparent;
+  color: inherit;
+  padding-inline: .45rem;
+  border-color: #c6e6d450;
+  font-size: .82rem;
+  white-space: nowrap;
+}
+.header-today[aria-pressed="true"] { background: #ffffff26; }
+.header-today + .header-day { margin-inline-start: 0; }
+.daily-study { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.daily-study > section { grid-row: 2; }
+.daily-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+  max-height: 35vh;
+  overflow: auto;
+  padding: .55rem .8rem;
+  border-bottom: 1px solid var(--border);
+}
+.daily-study .exam-panel > ol { padding-inline-start: 1.65rem; }
+.daily-study .exam-panel > ol li + li { margin-top: .4rem; }
+.daily-study .exam-panel > ol button { text-align: start; }
+.daily-study .exam-panel details > div > * { margin-block: .65rem; }
+.daily-study .exam-panel details summary { cursor: pointer; }
+.daily-study [aria-pressed="true"] { border-color: var(--accent); }
+.rolling-form { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .75rem; }
+.rolling-form label { display: inline-flex; align-items: center; gap: .3rem; }
+.rolling-form input, .rolling-form select { font: inherit; padding: .25rem; }
+.rolling-form input[type="number"] { width: 4.3rem; }
+.progress-table { overflow-x: auto; }
+.progress-table table { border-collapse: collapse; width: 100%; }
+.progress-table th, .progress-table td {
+  text-align: start;
+  padding: .35rem .55rem;
+  border-bottom: 1px solid var(--border);
+  min-width: 4rem;
+}
+.progress-table td:first-child { white-space: nowrap; }
